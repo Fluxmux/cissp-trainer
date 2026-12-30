@@ -1,0 +1,242 @@
+[
+  {
+    "id": "D1-0001",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security concepts",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "An online bank adds a mechanism so that a customer cannot later credibly deny having authorized a funds transfer. Which security property does this mechanism primarily provide?",
+    "options": {
+      "A": "Nonrepudiation",
+      "B": "Confidentiality",
+      "C": "Availability",
+      "D": "Authorization"
+    },
+    "answer": "A",
+    "explanation": "Nonrepudiation produces evidence that binds an action to the party who performed it, typically through digital signatures tied to a verified identity plus reliable logging. The customer therefore cannot plausibly deny having authorized the transfer.",
+    "distractor_rationales": {
+      "B": "Confidentiality prevents unauthorized disclosure. It does nothing to prove who performed an action.",
+      "C": "Availability keeps the service accessible when needed. It does not create proof of who authorized a transaction.",
+      "D": "Authorization decides what an authenticated subject may do. It does not by itself produce evidence that binds the action to the customer."
+    },
+    "references_topic": "Nonrepudiation",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0002",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Policies, standards, procedures, and guidelines",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which type of governance document is mandatory and specifies uniform requirements, such as a required minimum encryption key length, that support a higher-level policy?",
+    "options": {
+      "A": "Guideline",
+      "B": "Standard",
+      "C": "Procedure",
+      "D": "Policy"
+    },
+    "answer": "B",
+    "explanation": "Standards are mandatory documents that set specific, uniform technical or operational requirements, such as minimum key lengths, so that a policy is implemented consistently across the organization.",
+    "distractor_rationales": {
+      "A": "Guidelines are recommendations. They are advisory, not mandatory.",
+      "C": "Procedures are step-by-step instructions for performing a task. They describe how to do something rather than setting uniform parameter requirements.",
+      "D": "The policy is the higher-level statement of management intent that the standard supports, so it cannot be the supporting document."
+    },
+    "references_topic": "Security policy framework hierarchy",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0003",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Business continuity and BIA",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "During a business impact analysis, a payroll team states that payroll processing can be down for no more than 48 hours before penalties and employee hardship become unacceptable. Which metric has the team just described?",
+    "options": {
+      "A": "Recovery point objective (RPO)",
+      "B": "Mean time between failures (MTBF)",
+      "C": "Maximum tolerable downtime (MTD)",
+      "D": "Work recovery time (WRT)"
+    },
+    "answer": "C",
+    "explanation": "Maximum tolerable downtime (also called the maximum tolerable period of disruption) is the longest a business function can be unavailable before the consequences become unacceptable. The recovery time objective plus the work recovery time must fit within it.",
+    "distractor_rationales": {
+      "A": "RPO is the maximum acceptable amount of data loss, measured in time. It does not describe how long the function can be down.",
+      "B": "MTBF measures how long a system or component runs between failures. It is a reliability figure, not a business tolerance for disruption.",
+      "D": "WRT is the time needed after systems are restored to verify data and resume work. It is one component that must fit inside the MTD."
+    },
+    "references_topic": "Business impact analysis recovery metrics",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0004",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security governance and roles",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A retailer's new CISO finds that security projects stall. Each has funding, a project manager in IT, and a monthly report to the CIO, but the business units say the projects are not theirs. What should the CISO do FIRST?",
+    "options": {
+      "A": "Align each project with a framework and its list of controls",
+      "B": "Brief the unit heads on the risks that each project reduces",
+      "C": "Ask the CIO to rank the projects by the risk they reduce",
+      "D": "Form a group of unit heads to choose and sponsor projects"
+    },
+    "answer": "D",
+    "explanation": "The projects have money, managers, and reports. What they lack is a business owner. A steering group gives unit heads a say in priorities and makes them sponsors, so governance sits with the business. A framework organizes the work, and a briefing informs people, but neither makes anyone accountable. Ranking by the CIO keeps the choice inside IT, which is how the problem began.",
+    "distractor_rationales": {
+      "A": "Structure without ownership: a framework organizes the work, but the units would still see it as IT's.",
+      "B": "Informs without deciding: a briefing helps the unit heads understand, but it gives them no role in the choice.",
+      "C": "Wrong role: ranking by risk is sound, but it keeps the decision inside IT."
+    },
+    "references_topic": "Security governance alignment with business strategy",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0005",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk assessment and analysis",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A regional distributor values a warehouse management server at $200,000. A flood would destroy 40% of its value, and floods of that severity are expected once every 20 years. What is the annualized loss expectancy (ALE) for this risk?",
+    "options": {
+      "A": "$4,000",
+      "B": "$80,000",
+      "C": "$10,000",
+      "D": "$16,000"
+    },
+    "answer": "A",
+    "explanation": "Single loss expectancy = asset value x exposure factor = $200,000 x 0.40 = $80,000. The annualized rate of occurrence is 1/20 = 0.05. ALE = SLE x ARO = $80,000 x 0.05 = $4,000.",
+    "distractor_rationales": {
+      "B": "$80,000 is the single loss expectancy for one flood. It has not been annualized.",
+      "C": "$10,000 applies the ARO to the full asset value and ignores the 40% exposure factor.",
+      "D": "$16,000 uses an ARO of 0.2 (once every 5 years) instead of 0.05."
+    },
+    "references_topic": "Quantitative risk analysis (SLE, ARO, ALE)",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0006",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Due care and due diligence",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A clinic's risk assessment reported that its backups had never been tested. Leadership received the report and took no action. Six months later, ransomware struck, and the backups could not be restored. What did leadership MOST clearly fail to show?",
+    "options": {
+      "A": "Due diligence in finding the risks to its backup data",
+      "B": "Due care in handling the risks to its backup data",
+      "C": "Separation of duties in running its backup systems",
+      "D": "Risk transfer for the losses that its backups left"
+    },
+    "answer": "B",
+    "explanation": "Due diligence is finding out about a risk. Due care is acting reasonably once it is known. The assessment did the first job, and leadership then left a known risk alone for six months. Separation of duties limits what one person can do, which was not the problem. Insurance might have paid for part of the loss, but choosing not to insure is not what made the backups fail.",
+    "distractor_rationales": {
+      "A": "Already done: the assessment found the risk and reported it, so the failure came later.",
+      "C": "Wrong control: dividing the work among administrators would not have made anyone act on the report.",
+      "D": "Partial: insurance could cover some of the cost, but it would not answer the duty to act on a known risk."
+    },
+    "references_topic": "Due care versus due diligence",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0007",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Threat modeling",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "While threat modeling a payment API with STRIDE, the team identifies that an attacker could change the transaction amount in a request while it is in transit, because the request body has no integrity protection. Under which STRIDE category does this threat belong?",
+    "options": {
+      "A": "Spoofing",
+      "B": "Repudiation",
+      "C": "Tampering",
+      "D": "Elevation of privilege"
+    },
+    "answer": "C",
+    "explanation": "Tampering is the unauthorized modification of data in transit or at rest. The matching countermeasures are integrity controls such as message authentication codes or digital signatures.",
+    "distractor_rationales": {
+      "A": "Spoofing is pretending to be another identity. The attacker here changes data rather than impersonating someone.",
+      "B": "Repudiation is denying an action when the system cannot prove otherwise. That is not what is described.",
+      "D": "Elevation of privilege means gaining capabilities beyond those authorized. Changing a field value is data modification, not privilege gain."
+    },
+    "references_topic": "STRIDE threat classification",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0008",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Supply chain risk management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A SaaS provider will store a company's customer data. The provider's SOC 2 Type II report ended 14 months ago and leaves out the data center it rents. What should the company do before it signs the contract?",
+    "options": {
+      "A": "Get a bridge letter, and add a right to audit the provider",
+      "B": "Get a current report, and a questionnaire from the provider",
+      "C": "Get a bridge letter, and a separate report on the data center",
+      "D": "Get a current report, and a separate one on the data center"
+    },
+    "answer": "D",
+    "explanation": "There are two gaps: the report is old, and it does not cover the data center. A current report closes the first, and a report on the data center closes the second. A bridge letter is the provider's own statement, usually for a gap of a few months, so it is weak support for 14. An audit right helps only after signing. A questionnaire is self-reported and tests nothing.",
+    "distractor_rationales": {
+      "A": "Leaves both gaps: the letter is the provider's own word, and an audit right gives no assurance before signing.",
+      "B": "Closes one gap: the report would be current, but the data center would rest on the provider's own answers.",
+      "C": "Closes one gap: a bridge letter is the provider's own statement and usually covers a few months, not 14."
+    },
+    "references_topic": "Third-party assurance and SOC report scope",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0009",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Professional ethics",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "During an authorized assessment, a security consultant discovers that the client is knowingly storing patient data in violation of law and intends to hide this from regulators. The client asks the consultant to leave it out of the report. Under the priority order of a typical professional security code of ethics, which duty should weigh MOST in the consultant's decision?",
+    "options": {
+      "A": "Protecting society, the common good, and public trust",
+      "B": "Acting honorably, honestly, and within the law",
+      "C": "Providing diligent, competent, and confidential service to the client",
+      "D": "Advancing and protecting the security profession"
+    },
+    "answer": "A",
+    "explanation": "When duties conflict, the higher-ranked duty prevails. Protecting society and public trust ranks first, above acting honorably and legally, serving the client, and advancing the profession. Hiding an ongoing legal violation that harms patients conflicts directly with that first duty.",
+    "distractor_rationales": {
+      "B": "Honesty and legality also apply here, but that duty ranks second. The question asks which duty weighs most.",
+      "C": "Duty to the client ranks below duties to society and to honesty. It cannot justify concealing wrongdoing.",
+      "D": "Protecting the profession ranks lowest of the four duties."
+    },
+    "references_topic": "Professional code of ethics canons",
+    "version": "0.1"
+  },
+  {
+    "id": "D1-0010",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk response and control selection",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A company faces a risk with an ALE of $50,000. Control X costs $30,000 per year and reduces the ALE to $15,000. Control Y costs $12,000 per year and reduces the ALE to $30,000. Based solely on cost-benefit analysis, which option provides the greatest annual value?",
+    "options": {
+      "A": "Control X, with a net annual value of $5,000",
+      "B": "Control Y, with a net annual value of $8,000",
+      "C": "Control X, because it produces the lowest residual ALE",
+      "D": "Neither, because each control costs more than the loss it removes"
+    },
+    "answer": "B",
+    "explanation": "Safeguard value = (ALE before - ALE after) - annual cost of the safeguard. Control X: ($50,000 - $15,000) - $30,000 = $5,000. Control Y: ($50,000 - $30,000) - $12,000 = $8,000. Control Y delivers more net value.",
+    "distractor_rationales": {
+      "A": "Control X does have positive value, but $5,000 is less than Control Y's $8,000.",
+      "C": "The lowest residual risk is not the same as the best value. X's extra risk reduction costs more than it saves.",
+      "D": "Both controls remove more loss than they cost: X removes $35,000 for $30,000 and Y removes $20,000 for $12,000."
+    },
+    "references_topic": "Cost-benefit analysis of safeguards",
+    "version": "0.1"
+  }
+]

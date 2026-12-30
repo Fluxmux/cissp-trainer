@@ -1,0 +1,794 @@
+[
+  {
+    "id": "D4-0066",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "OSI and TCP/IP models",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "At which OSI layer does a traditional network switch forward frames using MAC addresses?",
+    "options": {
+      "A": "Layer 7, application",
+      "B": "Layer 3, network",
+      "C": "Layer 1, physical",
+      "D": "Layer 2, data link"
+    },
+    "answer": "D",
+    "explanation": "A traditional switch learns MAC addresses and forwards frames at the data link layer. Layer 3 switches add routing, but basic switching is a layer 2 function.",
+    "distractor_rationales": {
+      "A": "The application layer serves user applications; it does not forward frames.",
+      "B": "The network layer routes packets using IP addresses.",
+      "C": "The physical layer carries raw bits, like a hub."
+    },
+    "references_topic": "Switches at the data link layer",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0067",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "IP networking and addressing",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A workstation reports the IPv4 address 169.254.23.7 and cannot reach any network resources. What does this MOST likely mean?",
+    "options": {
+      "A": "DHCP failed, so it assigned itself a link-local address",
+      "B": "It has been assigned a public address by the internet service provider",
+      "C": "It is using a private address from the 172.16.0.0/12 range",
+      "D": "It is connected to an IPv6-only network"
+    },
+    "answer": "A",
+    "explanation": "Addresses in 169.254.0.0/16 are self-assigned link-local addresses that hosts use when DHCP does not respond.",
+    "distractor_rationales": {
+      "B": "169.254.0.0/16 is not routable public space.",
+      "C": "169.254 is not part of the 172.16.0.0/12 private range.",
+      "D": "The address shown is IPv4."
+    },
+    "references_topic": "Link-local addresses",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0068",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "What is the BEST way to protect email in transit between the company's mail servers and its partners' mail servers, given that attackers on the network path have forced deliveries to fall back to cleartext before?",
+    "options": {
+      "A": "Require S/MIME encryption for every message employees send",
+      "B": "Require TLS for server-to-server delivery, with policies such as MTA-STS",
+      "C": "Use opportunistic STARTTLS on the company's mail servers",
+      "D": "Publish SPF, DKIM, and DMARC records for the company's domain"
+    },
+    "answer": "B",
+    "explanation": "Enforcing TLS between mail servers encrypts messages in transit, and policies such as MTA-STS stop attackers from forcing a downgrade to cleartext.",
+    "distractor_rationales": {
+      "A": "S/MIME protects content end to end, but it needs certificates for every partner recipient and does not scale for all mail.",
+      "C": "Opportunistic TLS can be stripped by an attacker who forces a fallback to plaintext. Required TLS with MTA-STS prevents that.",
+      "D": "These records authenticate the sender's domain. They do not encrypt mail in transit."
+    },
+    "references_topic": "TLS for email transport",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0069",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Guest devices and payroll servers sit in separate VLANs on the same switches. A tester on the guest VLAN still opened a payroll server's sign-in page, and the core router shows the traffic passing normally. What should change?",
+    "options": {
+      "A": "Give the payroll VLAN a new number and a new subnet",
+      "B": "Encrypt the trunk links that carry the VLANs",
+      "C": "Add filtering rules where the VLANs meet",
+      "D": "Require 802.1X sign-in on the payroll server ports"
+    },
+    "answer": "C",
+    "explanation": "VLANs split one switched network into separate broadcast domains. Once a router joins them, traffic passes unless a rule stops it, which is what the tester found. Renumbering the payroll VLAN changes its address, but the router would carry guest traffic to the new one too. A VLAN separates; a filter at the routing point decides what may cross.",
+    "distractor_rationales": {
+      "A": "The router would learn the new subnet and keep passing guest traffic to it.",
+      "B": "Encrypted trunks stop someone from reading the links between switches. This traffic was routed normally, not intercepted.",
+      "D": "802.1X checks the device that plugs in to a port. The servers would pass, and guests could still reach them."
+    },
+    "references_topic": "Purpose of VLANs",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0070",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the term for an attacker gaining unauthorized access to contacts, messages, or files on a device over Bluetooth?",
+    "options": {
+      "A": "Bluejacking",
+      "B": "War driving",
+      "C": "Radio jamming",
+      "D": "Bluesnarfing"
+    },
+    "answer": "D",
+    "explanation": "Bluesnarfing is data theft over a Bluetooth connection, typically exploiting weak pairing or vulnerable devices.",
+    "distractor_rationales": {
+      "A": "Bluejacking sends unsolicited messages but does not steal data.",
+      "B": "War driving searches for Wi-Fi networks while moving around.",
+      "C": "Jamming disrupts radio signals rather than stealing data."
+    },
+    "references_topic": "Bluesnarfing",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0071",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Staff use a banned file-sharing app that switches to port 443 and changes its server addresses daily. The stateful firewall must keep allowing normal web use on that port. Which firewall capability would BEST stop the app?",
+    "options": {
+      "A": "Recognizing each application by its traffic, whatever the port",
+      "B": "Blocking a list of the app's known server addresses",
+      "C": "Tracking the state of every outbound web connection",
+      "D": "Limiting outbound traffic to a short list of ports"
+    },
+    "answer": "A",
+    "explanation": "Web use and the banned app share port 443, so a port rule cannot tell them apart, and the daily changes defeat an address list. A next-generation firewall identifies the application from the traffic itself, sometimes after decrypting it, so it can block one and allow the other. Stateful tracking only confirms that a connection is valid. When port and address no longer identify traffic, use application awareness.",
+    "distractor_rationales": {
+      "B": "The addresses change every day, so the list is always out of date.",
+      "C": "The current firewall already does this. The app's connections are valid, so they pass.",
+      "D": "Port 443 must stay open for normal web use, and the app uses it too."
+    },
+    "references_topic": "Next-generation firewalls",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0072",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "What should the final rule in a firewall rule base BEST be?",
+    "options": {
+      "A": "Allow established and related return traffic only",
+      "B": "Deny all traffic not explicitly allowed by earlier rules",
+      "C": "Allow all traffic from internal addresses to any destination",
+      "D": "Log and alert on all traffic, then allow it"
+    },
+    "answer": "B",
+    "explanation": "A default deny at the end means only traffic that a rule explicitly permits gets through.",
+    "distractor_rationales": {
+      "A": "Allowing return traffic is usually an early rule. The final rule should deny anything not already allowed.",
+      "C": "Allowing all internal traffic outbound invites exfiltration and malware callbacks.",
+      "D": "Logging everything and then allowing it is a default-allow posture."
+    },
+    "references_topic": "Implicit deny",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0073",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Transmission media",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "New network cable will run above a drop ceiling, in the space that returns air to the ventilation system. Four products meet the speed requirement. Which property should decide the purchase?",
+    "options": {
+      "A": "Shielding against interference from ceiling lights",
+      "B": "A tough outer layer that resists cutting",
+      "C": "A jacket rated for low smoke and flame spread",
+      "D": "Extra capacity for faster equipment later"
+    },
+    "answer": "C",
+    "explanation": "Air from this space moves through the whole building, so a burning cable could carry smoke and toxic fumes to people far from the fire. Plenum-rated cable has a jacket that limits both smoke and flame spread. Shielding against the lights may give a cleaner signal, but it does nothing for the people inside. When life safety is in question, it comes before performance.",
+    "distractor_rationales": {
+      "A": "Interference can cause errors, which is a performance problem. It does not put people at risk.",
+      "B": "A tough layer slows tampering, but it may still burn and give off heavy smoke.",
+      "D": "Spare capacity saves money later. It does not make the cable safe in an air space."
+    },
+    "references_topic": "Plenum-rated cable",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0074",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Voice, video, and collaboration",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "An employee receives a phone call from someone claiming to be from IT support who asks for the employee's password to \"fix a mailbox problem.\" What type of attack is this?",
+    "options": {
+      "A": "Smishing",
+      "B": "Whaling",
+      "C": "Pharming",
+      "D": "Vishing"
+    },
+    "answer": "D",
+    "explanation": "Vishing is voice phishing: using phone calls to trick people into revealing credentials or other sensitive information.",
+    "distractor_rationales": {
+      "A": "Smishing uses text messages.",
+      "B": "Whaling targets senior executives, usually by email.",
+      "C": "Pharming redirects users to fake websites, often through DNS manipulation."
+    },
+    "references_topic": "Vishing",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0075",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the term for an attack in which the attacker secretly intercepts and possibly alters traffic between two parties who believe they are talking directly?",
+    "options": {
+      "A": "On-path attack",
+      "B": "Flooding attack",
+      "C": "Phishing attack",
+      "D": "Replay attack"
+    },
+    "answer": "A",
+    "explanation": "In an on-path attack, also called a man-in-the-middle attack, the attacker sits between the two parties, relaying and possibly changing messages without their knowledge.",
+    "distractor_rationales": {
+      "B": "A flooding attack overwhelms a service so that others cannot use it.",
+      "C": "Phishing uses deceptive messages to trick people into acting.",
+      "D": "A replay attack sends captured messages again later. It does not relay a live conversation."
+    },
+    "references_topic": "On-path attacks",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0076",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "OSI and TCP/IP models",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An attacker predicts TCP sequence numbers to inject packets into an established session between two hosts. At which OSI layer does this attack operate?",
+    "options": {
+      "A": "Network layer",
+      "B": "Transport layer",
+      "C": "Data link layer",
+      "D": "Presentation layer"
+    },
+    "answer": "B",
+    "explanation": "TCP sequence numbers are part of the transport layer protocol, so manipulating them to hijack a session is a transport layer attack.",
+    "distractor_rationales": {
+      "A": "The network layer handles IP addressing, not TCP sequencing.",
+      "C": "The data link layer handles frames and MAC addresses.",
+      "D": "The presentation layer handles formatting and encryption of data."
+    },
+    "references_topic": "TCP session hijacking",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0077",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "OSI and TCP/IP models",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "As data moves down the stack for transmission, which sequence of protocol data units is correct?",
+    "options": {
+      "A": "Frame, packet, segment, bits",
+      "B": "Packet, segment, frame, then bits",
+      "C": "Segment, packet, frame, bits",
+      "D": "Bits, frame, packet, segment"
+    },
+    "answer": "C",
+    "explanation": "The transport layer creates segments, the network layer wraps them into packets, the data link layer wraps packets into frames, and the physical layer sends bits.",
+    "distractor_rationales": {
+      "A": "This order is reversed at the top.",
+      "B": "Segments are created before packets.",
+      "D": "This is the order when receiving data, moving up the stack."
+    },
+    "references_topic": "Encapsulation and PDUs",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0078",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "IP networking and addressing",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A branch office wants to remove its firewall because its internet router already performs NAT. What is the BEST response from the security manager?",
+    "options": {
+      "A": "Approve it, provided that the router's NAT logs are reviewed",
+      "B": "Approve it, provided that internal addresses stay private",
+      "C": "Refuse it, because NAT exposes internal hosts to scanning",
+      "D": "Refuse it, because NAT does not inspect or filter by rule"
+    },
+    "answer": "D",
+    "explanation": "The security manager is judging whether one control can replace another. NAT translates addresses; it does not inspect traffic or enforce rules about what is allowed, so the firewall stays. Reviewing NAT logs detects problems later but blocks nothing. Private addressing is what NAT already gives, not a filter. Refusing because NAT exposes hosts reaches the right decision for a false reason.",
+    "distractor_rationales": {
+      "A": "Detective in place of preventive: reading logs does not block unwanted traffic.",
+      "B": "Mistakes hiding for filtering: private addresses do not control what traffic is allowed.",
+      "C": "Right decision, false reason: NAT tends to hide internal hosts, not expose them."
+    },
+    "references_topic": "NAT is not a firewall",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0079",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Some browsers began sending DNS queries over HTTPS directly to public resolvers, bypassing the company's DNS filtering and logging. What is the BEST response?",
+    "options": {
+      "A": "Point managed browsers at the company resolver; block unapproved DoH",
+      "B": "Block the public resolvers' IP addresses at the firewall",
+      "C": "Log DoH traffic volume at the web proxy for later investigation",
+      "D": "Train employees not to change the DNS settings in their browsers"
+    },
+    "answer": "A",
+    "explanation": "Encrypted DNS is valuable, but it should go to the company's own resolver, where filtering and logging still apply. Managed settings and blocking unapproved DoH endpoints achieve this.",
+    "distractor_rationales": {
+      "B": "DoH endpoints change and share addresses with other services. Browser policy plus endpoint blocking is more reliable.",
+      "C": "Logging volume does not restore filtering or show which domains were looked up.",
+      "D": "Some browsers enable DoH by default, so training does not stop it. Managed policy does."
+    },
+    "references_topic": "DNS over HTTPS and enterprise filtering",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0080",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Converged and multilayer protocols",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which WAN technology forwards traffic using short labels instead of full IP lookups and is commonly used by carriers to keep customer traffic separate?",
+    "options": {
+      "A": "Network Address Translation (NAT) overload",
+      "B": "Multiprotocol Label Switching (MPLS)",
+      "C": "Spanning Tree Protocol",
+      "D": "Dynamic Host Configuration Protocol"
+    },
+    "answer": "B",
+    "explanation": "MPLS forwards packets by label, and carriers use it to build separate virtual networks for customers. It separates traffic but does not encrypt it.",
+    "distractor_rationales": {
+      "A": "NAT translates addresses.",
+      "C": "Spanning Tree prevents layer 2 loops.",
+      "D": "DHCP assigns addresses to hosts."
+    },
+    "references_topic": "MPLS",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0081",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A retailer's card processing systems share a flat network with every other system, so assessors treat the whole network as in scope for PCI DSS. What BEST reduces the scope?",
+    "options": {
+      "A": "Encrypting card data at rest in the card processing database",
+      "B": "Putting the card systems on their own VLAN with no filtering",
+      "C": "Isolating the cardholder data environment with filtered segmentation",
+      "D": "Running quarterly vulnerability scans across the whole network"
+    },
+    "answer": "C",
+    "explanation": "Proper segmentation separates systems that handle card data from everything else, so only the isolated environment and its connected systems remain in scope.",
+    "distractor_rationales": {
+      "A": "Encryption at rest protects stored data but does not change which systems can reach the card environment.",
+      "B": "A VLAN without filtering still lets every system reach the card environment, so scope does not shrink.",
+      "D": "Scans find vulnerabilities but do not reduce which systems are in scope."
+    },
+    "references_topic": "Segmentation to reduce compliance scope",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0082",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Visitors need internet access in the company's lobby and meeting rooms. What is the BEST design?",
+    "options": {
+      "A": "Give visitors the corporate Wi-Fi passphrase and change it every quarter",
+      "B": "A guest SSID on the corporate VLAN with a daily password",
+      "C": "A captive portal on the corporate Wi-Fi for visitors",
+      "D": "A separate guest SSID on an isolated network with internet-only access"
+    },
+    "answer": "D",
+    "explanation": "A separate guest network with client isolation and no route to internal systems gives visitors internet access without exposing corporate resources.",
+    "distractor_rationales": {
+      "A": "A shared passphrase puts visitors on the corporate network, anyone who knows it can derive keys and decrypt traffic, and it cannot be revoked per person.",
+      "B": "A guest SSID on the corporate VLAN still puts visitors on the internal network.",
+      "C": "A portal on the corporate network still gives visitors internal reach once they pass it."
+    },
+    "references_topic": "Guest wireless isolation",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0083",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A port operator wants to run remote-controlled cranes over a carrier's public 5G service, with no new radio equipment on site. The cranes need an agreed low delay and separation from the carrier's other customers. What should the operator request?",
+    "options": {
+      "A": "A network slice reserved for the cranes",
+      "B": "A private 5G network on the operator's site",
+      "C": "A private access point name for crane traffic",
+      "D": "A VPN from each crane to the control room"
+    },
+    "answer": "A",
+    "explanation": "The operator needs an agreed delay and separation, on equipment the carrier already runs. A network slice is a logical network with its own performance and isolation on shared infrastructure. A private access point name keeps crane traffic apart on its way to the operator, but it does not reserve performance. When one shared 5G network must behave like several, ask for a slice.",
+    "distractor_rationales": {
+      "B": "It could meet both needs, but it puts new radio equipment on site, which the operator has ruled out.",
+      "C": "It controls where the traffic goes, not how quickly it gets there.",
+      "D": "It keeps the traffic private, but it cannot promise a delay, and encryption adds a little."
+    },
+    "references_topic": "5G network slicing",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0084",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "SDN, SD-WAN, and virtual networks",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company is replacing private circuits at 60 branches with ordinary internet links. Traffic must go directly from site to site and stay confidential, and two engineers must be able to change policy everywhere within a day. Which approach fits BEST?",
+    "options": {
+      "A": "IPsec tunnels set up by hand on each branch router",
+      "B": "SD-WAN with encrypted tunnels for branches",
+      "C": "Two internet providers per branch with automatic failover",
+      "D": "A VPN hub at headquarters that carries all branch traffic"
+    },
+    "answer": "B",
+    "explanation": "Internet links need encryption, and two engineers cannot reconfigure 60 routers one by one in a day. SD-WAN builds encrypted tunnels directly between sites and applies policy from one central point. Hand-built IPsec tunnels protect the traffic equally well, but each policy change means editing every router. When two designs give the same protection, choose the one the staff can run.",
+    "distractor_rationales": {
+      "A": "The encryption is sound, but every policy change would be repeated by hand on 60 routers.",
+      "C": "Failover keeps branches online. It does not make the traffic confidential.",
+      "D": "It encrypts traffic and is simple to manage, but every message detours through headquarters instead of going directly."
+    },
+    "references_topic": "SD-WAN security features",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0085",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A vendor troubleshooting an application asks for an any-to-any firewall rule. The work will take two weeks, and the vendor needs to reach two servers on known ports. What is the BEST response?",
+    "options": {
+      "A": "Approve it for two weeks, and log all of the vendor's traffic",
+      "B": "Approve any port to the two servers for two weeks",
+      "C": "Approve the known ports to the two servers for two weeks",
+      "D": "Approve the known ports to the two servers, with no end date"
+    },
+    "answer": "C",
+    "explanation": "A firewall rule should allow what the work needs and nothing more. The vendor loses nothing here, because the rule covers everything they need to reach. Logging an any-to-any rule shows damage after it happens. Opening any port exposes services that the vendor will not use. A rule with no end date is easily forgotten and can stay for years.",
+    "distractor_rationales": {
+      "A": "The end date and the logs help, but the rule opens every system for two weeks.",
+      "B": "This limits the servers but exposes services on them that the vendor does not need.",
+      "D": "The rule is narrow enough, but it would stay open after the work is finished."
+    },
+    "references_topic": "Narrow, time-limited firewall rules",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0086",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Transmission media",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "An assessor plugs a laptop into a wall jack in the public lobby and gets an address on the corporate network. What is the BEST fix?",
+    "options": {
+      "A": "Enable port security that allows one MAC address per jack",
+      "B": "Add a camera that records anyone using the lobby wall jacks",
+      "C": "Put a lock on the network closet that serves the lobby's wall jacks",
+      "D": "Disable unused switch ports and require 802.1X on public jacks"
+    },
+    "answer": "D",
+    "explanation": "Unused jacks should be disconnected or disabled at the switch, and any jack that must stay active in a public area should require port authentication.",
+    "distractor_rationales": {
+      "A": "An attacker can unplug a device and copy its MAC address. A MAC address is not proof of identity.",
+      "B": "A camera records a connection but does not prevent it.",
+      "C": "The jack itself is in the lobby. Locking the closet does not stop someone plugging in."
+    },
+    "references_topic": "Disabling unused network jacks",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0087",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Remote access and VPN",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Auditors from an outside firm need two internal web applications for three weeks. Their firm locks its laptops, so they cannot install software or change network settings. Which remote access method fits BEST?",
+    "options": {
+      "A": "A TLS VPN portal reached through an ordinary browser",
+      "B": "An IPsec VPN using the laptop's built-in client",
+      "C": "A split-tunnel VPN client for those two servers",
+      "D": "A remote desktop program on each auditor's laptop"
+    },
+    "answer": "A",
+    "explanation": "The laptops are locked, so anything that needs an installed client or a changed setting is out. A TLS VPN portal runs over HTTPS in the browser and can offer just the two applications. The built-in IPsec client needs no installation, but someone must still add a connection profile. When the device cannot be changed, choose access that needs only a browser.",
+    "distractor_rationales": {
+      "B": "The client is already there, but adding the connection changes the laptop's network settings.",
+      "C": "Limiting the tunnel to two servers is sensible, but the client must be installed first.",
+      "D": "The program would have to be installed, and it would open a whole desktop for the sake of two applications."
+    },
+    "references_topic": "TLS VPNs",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0088",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Voice, video, and collaboration",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "The company's phone bill shows thousands of dollars of international calls made overnight through its PBX. What is the BEST way to stop it from recurring?",
+    "options": {
+      "A": "Change the PBX administrator password and keep the settings",
+      "B": "Limit international dialing, reset voicemail PINs, and alert on anomalies",
+      "C": "Block all outbound calls through the PBX outside business hours",
+      "D": "Dispute the charges with the carrier as fraudulent calls"
+    },
+    "answer": "B",
+    "explanation": "Toll fraud often abuses weak voicemail PINs or open dialing permissions. Restricting destinations, strengthening PINs, and monitoring call patterns stop and detect it.",
+    "distractor_rationales": {
+      "A": "Fraud often comes through weak voicemail PINs or open dialing rules, which a new admin password does not fix.",
+      "C": "An after-hours block reduces exposure but disrupts legitimate calls and leaves daytime fraud possible.",
+      "D": "Disputing the bill may recover money, but the PBX stays open to the next attack."
+    },
+    "references_topic": "Toll fraud",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0089",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Several workstations suddenly receive a default gateway that points to an unknown laptop. Which switch feature BEST prevents this?",
+    "options": {
+      "A": "Spanning Tree Protocol loop guard enabled on all of the uplinks",
+      "B": "Dynamic ARP inspection on all access ports",
+      "C": "DHCP snooping that trusts only authorized DHCP server ports",
+      "D": "Port security limiting one MAC per access port"
+    },
+    "answer": "C",
+    "explanation": "A rogue DHCP server can hand out a malicious gateway to intercept traffic. DHCP snooping allows DHCP offers only from trusted ports.",
+    "distractor_rationales": {
+      "A": "Loop guard protects against loops caused by unidirectional links or lost BPDUs. It does not address rogue DHCP.",
+      "B": "DAI depends on DHCP snooping bindings. A rogue DHCP server is stopped by DHCP snooping itself.",
+      "D": "Limiting MACs does not stop a single laptop from answering DHCP requests."
+    },
+    "references_topic": "Rogue DHCP servers",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0090",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A content delivery network has 30 sites, and none can absorb more than a tenth of the largest attacks it expects. The attacks come from infected devices spread across every region. Which design BEST keeps any single site from being overwhelmed?",
+    "options": {
+      "A": "A separate IP address for each site, rotated through DNS",
+      "B": "Longer caching of pages at each of the sites",
+      "C": "A country filter at the origin's own firewall",
+      "D": "The same IP address announced from all of the sites"
+    },
+    "answer": "D",
+    "explanation": "No single site is big enough, so the attack must be divided. With anycast, every site announces the same address, and routing takes each infected device to a nearby site, so each site handles only its own region's share. Rotating addresses through DNS spreads ordinary visitors, but an attacker can aim everything at one address. When an attack comes from everywhere, absorb it everywhere.",
+    "distractor_rationales": {
+      "A": "Rotation spreads visitors who look up the name. An attacker can skip DNS and flood one site's address.",
+      "B": "Caching cuts work for the origin. The flood would still land on whichever site it targets.",
+      "C": "This acts after the delivery sites have already taken the traffic, so it cannot protect them."
+    },
+    "references_topic": "Anycast routing at the edge",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0091",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company is turning off TLS 1.0 on its public web servers. Two partners that send orders daily can change nothing on their side for six months. What is the BEST approach?",
+    "options": {
+      "A": "Turn it off, and serve the partners from an isolated gateway for now",
+      "B": "Leave it on under a documented exception that ends in six months",
+      "C": "Turn it off, and move the partners to a secure file transfer service",
+      "D": "Leave it on behind a web application firewall that alerts on its use"
+    },
+    "answer": "A",
+    "explanation": "The manager has to reduce risk at a cost the business can bear. An isolated gateway protects the public servers now and limits the exception to two partners. A documented exception is good governance, but it leaves the public servers weak for six months. A file transfer service needs changes the partners cannot make. A firewall can watch old connections, but the weak protocol stays.",
+    "distractor_rationales": {
+      "B": "Governance without risk reduction: a dated exception is common practice, but it exposes the public servers for six months to serve two partners.",
+      "C": "Not feasible: the partners cannot change how they send orders for six months.",
+      "D": "Detective in place of preventive: the weak protocol is still open to anyone."
+    },
+    "references_topic": "Retiring old TLS versions",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0092",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Converged and multilayer protocols",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "IP phones and PCs share wall ports, with phones placed on a voice VLAN. A tester unplugs a phone, clones its MAC address on a laptop, and reaches the voice VLAN. What BEST prevents this?",
+    "options": {
+      "A": "Use a separate voice VLAN for each floor of the building",
+      "B": "Authenticate devices with 802.1X before the voice VLAN",
+      "C": "Enable port security that locks each port to the phone's MAC",
+      "D": "Encrypt all voice traffic with SRTP on every one of the phones"
+    },
+    "answer": "B",
+    "explanation": "Assigning the voice VLAN only after the device authenticates as a phone keeps laptops from joining it. 802.1X, ideally with certificates on the phones, is stronger than MAC-based checks, which a cloned address defeats.",
+    "distractor_rationales": {
+      "A": "More VLANs do not stop a laptop on a phone's port from joining them.",
+      "C": "A laptop that clones the phone's MAC address passes the lock. Authentication is needed.",
+      "D": "SRTP protects call contents but does not stop a laptop reaching the voice VLAN."
+    },
+    "references_topic": "Securing voice VLAN access",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0093",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Domain administrators use the same workstation for email, web browsing, and managing domain controllers. What is the BEST improvement?",
+    "options": {
+      "A": "Run email and browsing in a sandbox on the same workstation",
+      "B": "Give admins separate admin accounts on the same workstation",
+      "C": "Give admins dedicated hardened workstations with no email or web browsing",
+      "D": "Require MFA every time an admin opens a management tool"
+    },
+    "answer": "C",
+    "explanation": "Email and browsing are common infection paths. Dedicated privileged access workstations in a separate management zone keep admin credentials away from those risks.",
+    "distractor_rationales": {
+      "A": "Sandboxing helps, but a compromise of the workstation can still reach the admin sessions.",
+      "B": "Separate accounts help, but malware on a shared workstation can capture the admin credentials.",
+      "D": "MFA protects the sign-in, but malware on the workstation can hijack sessions after it."
+    },
+    "references_topic": "Privileged access workstations",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0094",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A utility is deploying 5,000 smart meters that connect over a cellular carrier network. The meters should reach only the utility's head-end servers. Which design BEST achieves this?",
+    "options": {
+      "A": "Give each meter a public IP address and a firewall rule on the head-end",
+      "B": "Encrypt meter traffic with TLS over the carrier's public APN",
+      "C": "Use the consumer APN with a firewall allowlist at the head-end",
+      "D": "Use a private APN with no internet breakout and a VPN to the utility"
+    },
+    "answer": "D",
+    "explanation": "A private APN keeps meter traffic off the public internet and routes it only to the utility, where a VPN and filtering further restrict it.",
+    "distractor_rationales": {
+      "A": "Public addresses expose every meter to internet scanning.",
+      "B": "TLS protects the data, but the meters still sit on a network that reaches the internet.",
+      "C": "Meters on the consumer APN share an open carrier network with outbound internet access, and the head-end rule protects only one side."
+    },
+    "references_topic": "Private APNs for IoT",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0095",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "SDN, SD-WAN, and virtual networks",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Network engineers push configuration changes to the SDN controller directly from their laptops using personal API tokens. What is the BEST improvement?",
+    "options": {
+      "A": "Push changes through a reviewed pipeline that alone holds scoped credentials",
+      "B": "Log every API call made with engineers' tokens for later review",
+      "C": "Require MFA before each engineer's personal API token can be used",
+      "D": "Restrict personal tokens to the engineers' office network"
+    },
+    "answer": "A",
+    "explanation": "A pipeline with review, testing, and tightly scoped credentials makes every change approved, recorded, and repeatable, and removes powerful tokens from laptops.",
+    "distractor_rationales": {
+      "B": "Logging records changes but does not review them before they reach the network.",
+      "C": "MFA protects the tokens, but changes still skip review and go straight from laptops.",
+      "D": "Network restriction narrows where tokens work, but unreviewed changes still go live."
+    },
+    "references_topic": "Controlling network-as-code changes",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0096",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Remote access and VPN",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Contractors need access to one internal web application and must never join the internal network, but the current VPN gives them access to the whole network. What is the BEST solution?",
+    "options": {
+      "A": "Give contractors the same full VPN but ask them to use only the one application",
+      "B": "Use zero trust network access that publishes only that application to them",
+      "C": "A VPN profile with a firewall rule for that one application",
+      "D": "A jump host that contractors reach over the full VPN"
+    },
+    "answer": "B",
+    "explanation": "Zero trust network access grants per-application access after verifying identity and context, so contractors never land on the internal network.",
+    "distractor_rationales": {
+      "A": "Relying on contractors to limit themselves is not a control.",
+      "C": "A filtered VPN still puts contractors on the internal network at the network layer, and it grants access by network path, not per request.",
+      "D": "The full VPN still exposes the whole network on the way to the jump host."
+    },
+    "references_topic": "Zero trust network access",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0097",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "An organization learns that another network briefly announced its IP prefixes, drawing its traffic away. What is the BEST long-term control?",
+    "options": {
+      "A": "Announce more-specific prefixes each time a hijack happens",
+      "B": "Encrypt all of the organization's DNS records with DNSSEC",
+      "C": "Publish RPKI route origin authorizations and ask providers to validate",
+      "D": "Monitor BGP announcements and alert on any hijack of the prefixes"
+    },
+    "answer": "C",
+    "explanation": "RPKI lets the organization cryptographically state which networks may originate its prefixes. Providers that validate routes can reject announcements from any other network. It does not stop every hijack, such as a forged path that ends at the right network, so monitoring is still useful.",
+    "distractor_rationales": {
+      "A": "More-specific announcements can win traffic back during an incident, but they react after the fact.",
+      "B": "DNSSEC protects DNS answers, not routing announcements.",
+      "D": "Monitoring detects hijacks, but RPKI lets other networks reject the false routes."
+    },
+    "references_topic": "BGP hijacking and RPKI",
+    "version": "0.4"
+  },
+  {
+    "id": "D4-0098",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A marketing subdomain still has a DNS CNAME pointing to a CDN resource that was deleted months ago. What risk does this create, and what is the fix?",
+    "options": {
+      "A": "Cache poisoning of the subdomain; deploy DNSSEC on the zone",
+      "B": "Email spoofing from the subdomain; publish an SPF record for it",
+      "C": "Certificate misissuance; add a CAA record to the domain",
+      "D": "Subdomain takeover by whoever claims the resource; remove dangling records"
+    },
+    "answer": "D",
+    "explanation": "If an attacker can create a resource with the same name at the provider, the subdomain will serve their content. Removing DNS records when resources are deleted closes the gap.",
+    "distractor_rationales": {
+      "A": "The record is valid, so DNSSEC would sign it. The danger is that anyone can claim the deleted resource.",
+      "B": "Spoofing is a separate email risk. The dangling CNAME lets someone serve content on the subdomain.",
+      "C": "CAA limits which CAs may issue. It does not stop someone taking over the resource the CNAME points to."
+    },
+    "references_topic": "Dangling DNS and subdomain takeover",
+    "version": "0.4"
+  }
+]

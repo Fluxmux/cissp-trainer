@@ -1,0 +1,770 @@
+[
+  {
+    "id": "D4-0099",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "OSI and TCP/IP models",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which OSI layer is responsible for data formatting, character encoding, compression, and encryption?",
+    "options": {
+      "A": "Presentation layer",
+      "B": "Session layer",
+      "C": "Transport layer",
+      "D": "Data link and physical layers"
+    },
+    "answer": "A",
+    "explanation": "The presentation layer (layer 6) translates data between the application and the network formats, including encoding, compression, and encryption.",
+    "distractor_rationales": {
+      "B": "The session layer manages dialogs between applications.",
+      "C": "The transport layer provides end-to-end delivery.",
+      "D": "The data link and physical layers handle frames and bits on the local link."
+    },
+    "references_topic": "OSI presentation layer",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0100",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "IP networking and addressing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "How long is an IPv6 address?",
+    "options": {
+      "A": "32 bits",
+      "B": "128 bits",
+      "C": "64 bits",
+      "D": "1,024 bits"
+    },
+    "answer": "B",
+    "explanation": "IPv6 addresses are 128 bits long, which provides a vastly larger address space than IPv4's 32 bits.",
+    "distractor_rationales": {
+      "A": "32 bits is the length of an IPv4 address.",
+      "C": "64 bits is the typical length of the interface identifier within an IPv6 address.",
+      "D": "1,024 bits is far longer than any IP address."
+    },
+    "references_topic": "IPv6 address length",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0101",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Staff read one mailbox on both a phone and a laptop, and folders and read marks must match on each. A scan shows passwords crossing the network in cleartext when the devices fetch mail. Which protocol should replace the current one?",
+    "options": {
+      "A": "POP3 over TLS, using port 995",
+      "B": "SMTP with STARTTLS on port 587",
+      "C": "IMAP over TLS on port 993",
+      "D": "SMTP over TLS, port 465"
+    },
+    "answer": "C",
+    "explanation": "The devices are fetching mail, so the fix must be a retrieval protocol with encryption. IMAP keeps folders and read marks on the server, so both devices match, and port 993 wraps it in TLS. POP3 over TLS also hides the password, but it is built to download messages, not to share folders and read marks. Match the protocol to the job, then pick its encrypted form.",
+    "distractor_rationales": {
+      "A": "It protects the password, but it has no shared folders or read marks, so the two devices would not match.",
+      "B": "This encrypts mail that a device sends. It does not fetch messages from a mailbox.",
+      "D": "This is also for sending mail. Fetching would stay in cleartext."
+    },
+    "references_topic": "IMAP over TLS",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0102",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Malware spread from one application server to eleven others in the same data center over a week. The sensor at the internet edge recorded nothing unusual. Where would a new sensor BEST reveal this kind of spread?",
+    "options": {
+      "A": "On the link between the company and its cloud provider",
+      "B": "Outside the firewall, facing the internet provider",
+      "C": "Behind the VPN gateway that remote staff connect to",
+      "D": "On the switches that join internal systems"
+    },
+    "answer": "D",
+    "explanation": "The malware moved sideways, from server to server, and never crossed the internet edge. This is east-west traffic, so a sensor must watch the internal switches that carry it. A sensor behind the VPN gateway sees remote staff coming in, which is north-south traffic. Ask which path the attacker's traffic takes, then place the sensor on that path.",
+    "distractor_rationales": {
+      "A": "The spread stayed inside one data center, so it did not use the cloud link.",
+      "B": "This is the same blind spot as the current sensor, one step farther out.",
+      "C": "It would show traffic arriving from remote staff, not traffic from one server to the next."
+    },
+    "references_topic": "East-west traffic",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0103",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A penetration tester recovered a small office's Wi-Fi passphrase within hours by brute-forcing the access point's eight-digit setup PIN. Which change BEST prevents this?",
+    "options": {
+      "A": "Disable Wi-Fi Protected Setup (WPS) on the access point",
+      "B": "Change the Wi-Fi passphrase to a much longer one",
+      "C": "Switch the access point's encryption from TKIP to AES",
+      "D": "Enable MAC address filtering on the access point"
+    },
+    "answer": "A",
+    "explanation": "The WPS PIN design lets attackers guess it in two halves, which makes brute force quick and reveals the passphrase. Turning WPS off removes that path.",
+    "distractor_rationales": {
+      "B": "WPS gives up the passphrase whatever its length, so a longer one does not help.",
+      "C": "AES is the better cipher, but the setup PIN still hands over the passphrase.",
+      "D": "MAC filtering is easily bypassed and does not close the WPS weakness."
+    },
+    "references_topic": "Disabling Wi-Fi Protected Setup",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0104",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which mobile generation first added mutual authentication, so the phone also verifies the network and fake base stations are harder to use?",
+    "options": {
+      "A": "2G (GSM)",
+      "B": "3G (UMTS)",
+      "C": "4G (LTE)",
+      "D": "5G (NR)"
+    },
+    "answer": "B",
+    "explanation": "GSM authenticated only the phone to the network. 3G added mutual authentication, and later generations kept and strengthened it.",
+    "distractor_rationales": {
+      "A": "GSM lacked network authentication, which enabled fake base stations.",
+      "C": "LTE kept mutual authentication, but 3G introduced it.",
+      "D": "5G also authenticates the network, but it did not introduce the feature."
+    },
+    "references_topic": "Mutual authentication in cellular networks",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0105",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Remote access and VPN",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "Employees often work from hotel and airport Wi-Fi. What is the BEST protection for their corporate traffic?",
+    "options": {
+      "A": "Use only networks that require a password to join",
+      "B": "Use only HTTPS websites while on public networks",
+      "C": "An always-on VPN that connects before any traffic is sent",
+      "D": "Turn on the laptop's host firewall before connecting"
+    },
+    "answer": "C",
+    "explanation": "An always-on VPN encrypts traffic from the start, so users on untrusted networks do not have to remember to connect.",
+    "distractor_rationales": {
+      "A": "A shared hotel password does not stop other guests or a rogue access point seeing traffic.",
+      "B": "HTTPS protects some traffic, but other applications and DNS remain exposed.",
+      "D": "A host firewall blocks inbound connections but does not protect outbound traffic on the network."
+    },
+    "references_topic": "Always-on VPN for travelers",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0106",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Voice, video, and collaboration",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "The finance team receives a call in what sounds exactly like the CEO's voice, urgently requesting a wire transfer. What should the team do?",
+    "options": {
+      "A": "Make the transfer only if the CEO's assistant agrees",
+      "B": "Ask the caller to confirm their date of birth before sending money",
+      "C": "Ask the caller a question only the real CEO would know",
+      "D": "Verify through a call-back to a known number before any transfer"
+    },
+    "answer": "D",
+    "explanation": "Voices can be cloned convincingly. An independent verification step using known contact details defeats impersonation regardless of how real the voice sounds.",
+    "distractor_rationales": {
+      "A": "The assistant may be deceived by the same caller, and approval is not tied to out-of-band verification through a separate known channel.",
+      "B": "Personal details are often public or easy to find.",
+      "C": "Answers can be researched, and a cloned voice can be paired with stolen facts. Call back on a known number."
+    },
+    "references_topic": "Deepfake voice fraud",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0107",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Malware changes a user's local hosts file so that the bank's real domain name resolves to an attacker's server. What is this attack called?",
+    "options": {
+      "A": "Pharming",
+      "B": "Phishing",
+      "C": "War dialing",
+      "D": "Bluejacking"
+    },
+    "answer": "A",
+    "explanation": "Pharming redirects users to a fake site even when they type the correct address, by tampering with name resolution such as the hosts file or DNS.",
+    "distractor_rationales": {
+      "B": "Phishing tricks users into clicking deceptive links; pharming redirects correct addresses.",
+      "C": "War dialing searches for modems by calling phone numbers.",
+      "D": "Bluejacking sends unsolicited Bluetooth messages."
+    },
+    "references_topic": "Pharming",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0108",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "OSI and TCP/IP models",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "At which OSI layer does ICMP, used by ping and traceroute, operate?",
+    "options": {
+      "A": "Transport layer",
+      "B": "Network layer",
+      "C": "Application layer",
+      "D": "Physical layer"
+    },
+    "answer": "B",
+    "explanation": "ICMP carries error and diagnostic messages for IP and is part of the network layer, even though it is carried inside IP packets.",
+    "distractor_rationales": {
+      "A": "ICMP does not use transport layer ports like TCP or UDP.",
+      "C": "Ping is an application, but ICMP itself is a network layer protocol.",
+      "D": "The physical layer carries bits."
+    },
+    "references_topic": "ICMP at the network layer",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0109",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "IP networking and addressing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A network segment must support 500 hosts. What is the smallest subnet that fits?",
+    "options": {
+      "A": "/24",
+      "B": "/22",
+      "C": "/23",
+      "D": "/25"
+    },
+    "answer": "C",
+    "explanation": "A /23 leaves 9 host bits, giving 512 addresses and 510 usable hosts, which fits 500. A /24 provides only 254.",
+    "distractor_rationales": {
+      "A": "A /24 has only 254 usable hosts.",
+      "B": "A /22 fits but is larger than needed, with 1,022 usable hosts.",
+      "D": "A /25 has only 126 usable hosts."
+    },
+    "references_topic": "Sizing a subnet for hosts",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0110",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Converged and multilayer protocols",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "In a storage area network, which pair of controls limits which servers can see and access particular storage volumes?",
+    "options": {
+      "A": "Spanning Tree and link aggregation",
+      "B": "DHCP snooping and dynamic ARP inspection",
+      "C": "Port mirroring and NetFlow export",
+      "D": "Zoning and LUN masking"
+    },
+    "answer": "D",
+    "explanation": "Zoning controls which devices can talk to each other in the fabric, and LUN masking controls which servers can see specific volumes.",
+    "distractor_rationales": {
+      "A": "These manage loops and link bundling on Ethernet.",
+      "B": "These protect Ethernet networks from rogue DHCP and ARP spoofing.",
+      "C": "These copy or summarize traffic for monitoring."
+    },
+    "references_topic": "Fibre Channel zoning and LUN masking",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0111",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Converged and multilayer protocols",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Building automation controllers that manage HVAC and lighting sit on the same flat network as employee laptops. What should be done FIRST?",
+    "options": {
+      "A": "Move them to a segment allowing only required management traffic",
+      "B": "Change all of the controllers' default passwords to long, strong ones",
+      "C": "Install an IDS to watch all of the controllers' network traffic",
+      "D": "Put the controllers on a separate SSID for wireless use"
+    },
+    "answer": "A",
+    "explanation": "Building systems often use weak protocols and are hard to patch. Segmenting them and allowing only required traffic greatly reduces the chance that laptop malware can reach them.",
+    "distractor_rationales": {
+      "B": "New passwords help, but the controllers stay reachable from every laptop on the flat network.",
+      "C": "Monitoring detects attacks but does not reduce the controllers' exposure.",
+      "D": "An SSID is only the name of a wireless network. It separates nothing unless it maps to its own VLAN with access rules."
+    },
+    "references_topic": "Building automation on the corporate network",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0112",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company isolates its most critical control system with an air gap. Which risk remains MOST significant?",
+    "options": {
+      "A": "Compromise of the vendor's update server",
+      "B": "Malware carried in on removable media or maintenance laptops",
+      "C": "Insiders photographing control screens with phones",
+      "D": "Electromagnetic emanations read from outside the site"
+    },
+    "answer": "B",
+    "explanation": "Air-gapped systems still receive updates and data through USB drives and technician laptops, which can carry malware across the gap.",
+    "distractor_rationales": {
+      "A": "A poisoned update matters only when it is carried across the gap, which is the removable-media risk.",
+      "C": "Photography leaks information but does not compromise the control system.",
+      "D": "Emanation attacks are possible but far rarer than malware carried in on media."
+    },
+    "references_topic": "Limits of air gaps",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0113",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Warehouse scanners keep losing Wi-Fi. A capture shows disconnect frames that carry the access point's address, but the access point never sent them. All of the equipment is recent. Which change BEST stops the disconnections?",
+    "options": {
+      "A": "Intrusion detection that alerts on forged frames",
+      "B": "A new and longer Wi-Fi passphrase for the scanners",
+      "C": "Protected management frames turned on for every device",
+      "D": "Moving the scanners to a less crowded channel"
+    },
+    "answer": "C",
+    "explanation": "The frames are forged, so the scanners need a way to tell a real disconnect message from a fake one. Protected management frames (802.11w) add an integrity check, and a forged message is ignored. Intrusion detection would report the attack, but the scanners would still drop. When forged control messages cause an outage, authenticate the messages instead of only watching for them.",
+    "distractor_rationales": {
+      "A": "It tells staff that an attack is under way. The scanners would still obey the forged frames.",
+      "B": "The attacker is not joining the network. Older disconnect frames need no passphrase, so a new one changes nothing.",
+      "D": "Crowding causes slow or lost traffic, not forged frames. The attacker can follow to the new channel."
+    },
+    "references_topic": "Protected management frames",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0114",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A bank learns that attackers are intercepting SMS one-time codes through weaknesses in carrier signaling networks. What is the BEST response?",
+    "options": {
+      "A": "Send codes only to numbers registered over a year ago",
+      "B": "Make the SMS codes longer, such as ten digits instead of six",
+      "C": "Make each SMS code expire after 60 seconds",
+      "D": "Move customers to app-based or phishing-resistant authentication"
+    },
+    "answer": "D",
+    "explanation": "SMS depends on carrier networks the bank does not control. Authenticator apps or phishing-resistant methods remove reliance on SMS delivery.",
+    "distractor_rationales": {
+      "A": "Number age does not stop SIM swaps or interception in the carrier's signaling network, which targets any number regardless of age.",
+      "B": "Longer codes are intercepted just as easily.",
+      "C": "Codes intercepted in real time are used within seconds, so a short expiry does not help."
+    },
+    "references_topic": "Weaknesses of SMS one-time codes",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0115",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "SDN, SD-WAN, and virtual networks",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A data center has 300 switches, and each works out its own forwarding paths. The company wants one place that sees the whole network and decides every path, so traffic can be rerouted in seconds. Which approach fits BEST?",
+    "options": {
+      "A": "A central controller that directs simple switches",
+      "B": "Scripts that push settings to all switches each night",
+      "C": "Firewalls and routers run as virtual machines",
+      "D": "Choosing links by application at branch sites"
+    },
+    "answer": "A",
+    "explanation": "One place must decide every path, so the decision has to leave the individual switches. Software-defined networking moves that control plane to a central controller, and the switches only forward traffic as told. Nightly scripts change settings from one place, but each switch still works out its own paths. Ask where the forwarding decision is made: one central point means software-defined networking.",
+    "distractor_rationales": {
+      "B": "The scripts are central, but the decisions are not, and a nightly run cannot reroute traffic in seconds.",
+      "C": "This is network function virtualization. It changes what the functions run on, not where paths are decided.",
+      "D": "This describes SD-WAN, which steers traffic between sites, not across switches in a data center."
+    },
+    "references_topic": "Control and data plane separation",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0116",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which device separates broadcast domains by default?",
+    "options": {
+      "A": "Hub",
+      "B": "Router",
+      "C": "Unmanaged switch",
+      "D": "Repeater"
+    },
+    "answer": "B",
+    "explanation": "Routers do not forward broadcasts between interfaces, so each interface is its own broadcast domain.",
+    "distractor_rationales": {
+      "A": "A hub repeats everything to every port.",
+      "C": "A switch without VLANs forwards broadcasts to all ports.",
+      "D": "A repeater regenerates signals without separating domains."
+    },
+    "references_topic": "Routers and broadcast domains",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0117",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "The company's NAC requires an agent, but printers, cameras, and badge readers cannot run one. What is the BEST approach for these devices?",
+    "options": {
+      "A": "Admit them by MAC address to the main user network",
+      "B": "Replace every printer, camera, and badge reader with a model that runs the agent",
+      "C": "Profile them and admit them to restricted segments by device type",
+      "D": "Require each device to log in through a captive portal"
+    },
+    "answer": "C",
+    "explanation": "Agentless profiling identifies device types from their network behavior and places them in restricted segments. MAC-based admission is weak alone, so the restriction matters.",
+    "distractor_rationales": {
+      "A": "MAC addresses are easily spoofed, and the main network gives these devices far more reach than they need.",
+      "B": "Replacement is costly and often impossible.",
+      "D": "Headless devices such as printers, cameras, and badge readers typically cannot complete a captive portal login."
+    },
+    "references_topic": "NAC for devices without agents",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0118",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Transmission media",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "What is the term for a signal on one wire pair interfering with the signal on a nearby pair in the same cable?",
+    "options": {
+      "A": "Attenuation",
+      "B": "Latency",
+      "C": "Jitter",
+      "D": "Crosstalk"
+    },
+    "answer": "D",
+    "explanation": "Crosstalk is interference between adjacent pairs. Twisting pairs and shielding reduce it.",
+    "distractor_rationales": {
+      "A": "Attenuation is loss of signal strength over distance.",
+      "B": "Latency is delay in transmission.",
+      "C": "Jitter is variation in delay between packets."
+    },
+    "references_topic": "Crosstalk",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0119",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Transmission media",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company links two buildings across a public street with a point-to-point wireless bridge. What is the MOST important protection for this link?",
+    "options": {
+      "A": "Strong encryption and authentication on the bridge traffic",
+      "B": "Directional antennas aimed tightly at each other between the buildings",
+      "C": "Hiding the bridge's network name from broadcasts",
+      "D": "A licensed frequency band reserved for the company"
+    },
+    "answer": "A",
+    "explanation": "Radio signals can be received by anyone in the path. Strong encryption and authentication protect the traffic, and fiber is an alternative where possible.",
+    "distractor_rationales": {
+      "B": "Narrow beams reduce interception but do not stop it. Encryption protects the traffic.",
+      "C": "A hidden name is easily discovered and protects nothing.",
+      "D": "A licensed band reduces interference but does not stop eavesdropping."
+    },
+    "references_topic": "Wireless bridges between buildings",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0120",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Remote access and VPN",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A scan shows that several servers expose Remote Desktop Protocol (RDP) directly to the internet. Administrators connect from home and while traveling, so their addresses change often. What is the BEST fix?",
+    "options": {
+      "A": "Allow RDP from a list of the administrators' addresses",
+      "B": "Close RDP to the internet, and use a gateway with MFA",
+      "C": "Leave RDP on the internet, with MFA and account lockout",
+      "D": "Allow RDP from the countries where administrators work"
+    },
+    "answer": "B",
+    "explanation": "A remote desktop gateway or VPN gives administrators one hardened entry point that checks MFA before anything reaches the servers. It works from any address, which a fixed list does not. MFA on each server is worth having, but the service would still face the internet, where a flaw in it can be attacked before sign-in.",
+    "distractor_rationales": {
+      "A": "A list would suit fixed addresses. These change often, so the list would block administrators or grow too wide.",
+      "C": "MFA helps against stolen passwords, but a flaw in the exposed service can be attacked before anyone signs in.",
+      "D": "Attackers can easily use addresses in an allowed country."
+    },
+    "references_topic": "Exposed remote desktop",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0121",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Voice, video, and collaboration",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Video meetings are recorded automatically, and recordings of confidential board discussions are kept forever and viewable by the whole company. What is the BEST fix?",
+    "options": {
+      "A": "Turn off automatic recording for every meeting in the company",
+      "B": "Encrypt all of the stored recordings at rest in the cloud",
+      "C": "Set retention and access controls for recordings based on sensitivity",
+      "D": "Delete every recording once it is more than a year old"
+    },
+    "answer": "C",
+    "explanation": "Recordings are data and need classification, retention limits, and access restricted to those who need them.",
+    "distractor_rationales": {
+      "A": "Blocking all recording loses legitimate value. Controls should match sensitivity.",
+      "B": "Encryption at rest does nothing about the whole company being able to view them.",
+      "D": "A flat one-year deletion still leaves board recordings visible to everyone in the meantime."
+    },
+    "references_topic": "Protecting meeting recordings",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0122",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A web server becomes unresponsive, although traffic volume is low. Logs show many connections that send HTTP headers very slowly and never finish. Which mitigation is MOST effective?",
+    "options": {
+      "A": "Increase the server's internet bandwidth to absorb the attack",
+      "B": "Block each attacking IP address at the perimeter firewall",
+      "C": "Enable SYN cookies on the web server's network stack",
+      "D": "Tighten connection timeouts, or front the server with a reverse proxy"
+    },
+    "answer": "D",
+    "explanation": "Low-and-slow attacks such as Slowloris exhaust connection slots, not bandwidth. Shorter timeouts, connection limits, and a buffering reverse proxy defeat them.",
+    "distractor_rationales": {
+      "A": "Bandwidth is not the bottleneck.",
+      "B": "Slow attacks need few addresses, and blocking chases them one by one.",
+      "C": "SYN cookies protect the TCP handshake. This attack completes the handshake and then stalls."
+    },
+    "references_topic": "Low-and-slow denial of service",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0123",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "What is the MAIN security benefit of running a web application firewall at the CDN edge?",
+    "options": {
+      "A": "Malicious requests are blocked before they reach the origin",
+      "B": "Traffic between the CDN and the origin servers is encrypted",
+      "C": "The origin server's IP address is hidden from attackers",
+      "D": "Static content loads faster for users who are far from the origin"
+    },
+    "answer": "A",
+    "explanation": "An edge WAF filters attacks close to their source, protecting origin capacity and applications, while origin security still matters.",
+    "distractor_rationales": {
+      "B": "Encryption of that leg is a separate setting, not a WAF benefit.",
+      "C": "The origin address is hidden only if the origin accepts traffic solely from the CDN and the address has not leaked. The WAF's benefit is blocking malicious requests.",
+      "D": "Speed is a CDN benefit, not a security one."
+    },
+    "references_topic": "Edge web application firewalls",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0124",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Staff in one office use the company's web applications over plain HTTP. A tester on the office network captured passwords and customer data from the traffic. What is the BEST fix?",
+    "options": {
+      "A": "Require a VPN to reach the applications from outside",
+      "B": "Use TLS on the applications, with internal CA certificates",
+      "C": "Require MFA when staff sign in to the applications",
+      "D": "Put the applications on a separate, firewalled segment"
+    },
+    "answer": "B",
+    "explanation": "The tester could read the traffic because it was not encrypted. TLS fixes that inside the office, and certificates from an internal CA let browsers confirm each server. MFA protects the accounts but not the data on the wire. A separate segment is good design, but staff traffic must still cross the office network to get there.",
+    "distractor_rationales": {
+      "A": "A VPN protects remote access. This traffic was captured inside the office.",
+      "C": "MFA makes a stolen password less useful, but the customer data would still cross the network in cleartext.",
+      "D": "This limits who can reach the servers, but staff traffic still crosses the office network in cleartext."
+    },
+    "references_topic": "Encrypting internal traffic",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0125",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company segmented its network two years ago and has made hundreds of firewall rule changes since. The security team needs to show that forbidden traffic between segments is still blocked in practice. Which evidence is STRONGEST?",
+    "options": {
+      "A": "A line-by-line review of the rules between the segments",
+      "B": "Change tickets that show who approved each new rule",
+      "C": "Results of test connections tried between the segments",
+      "D": "Firewall logs of denied traffic from the past two years"
+    },
+    "answer": "C",
+    "explanation": "Trying the connections shows what the network really does. A rule review is worth doing, but it can miss a route around the firewall or a rule that behaves differently than it reads. Approved tickets show that changes were authorized, not that they were right. Logs of denied traffic cannot show traffic that took another path. Repeat the tests after major changes.",
+    "distractor_rationales": {
+      "A": "A review shows what the rules say. It can miss a second route or a forgotten device.",
+      "B": "Tickets show that changes were approved, not that they left the boundaries intact.",
+      "D": "Logs show what the firewall stopped, not what got through or went around it."
+    },
+    "references_topic": "Validating segmentation",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0126",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A wireless site survey shows the corporate network is usable from the public parking lot. What is the BEST response?",
+    "options": {
+      "A": "Install cameras and guard patrols covering the parking lot",
+      "B": "Switch to WPA3 and leave power and placement unchanged",
+      "C": "Hide the SSID so that people in the parking lot cannot see it",
+      "D": "Adjust power and antenna placement, and keep strong 802.1X authentication"
+    },
+    "answer": "D",
+    "explanation": "Tuning coverage reduces exposure, but radio cannot be perfectly contained, so strong authentication and encryption remain the real protection.",
+    "distractor_rationales": {
+      "A": "Physical monitoring cannot stop someone using the network from inside a car.",
+      "B": "WPA3 strengthens encryption, but the signal still invites attempts. Reduce the leak and keep strong authentication.",
+      "C": "Hidden SSIDs are easily discovered."
+    },
+    "references_topic": "RF leakage and strong authentication",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0127",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "SDN, SD-WAN, and virtual networks",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A company stretches VXLAN overlays between two data centers over a leased Ethernet link. Several applications on the overlays cannot use TLS. Which measure BEST keeps the carrier from reading the traffic?",
+    "options": {
+      "A": "Encrypting from site to site with IPsec or MACsec",
+      "B": "Requiring TLS in the applications that support it",
+      "C": "Leasing a private MPLS circuit from the same carrier",
+      "D": "Giving each tenant its own VXLAN network identifier"
+    },
+    "answer": "A",
+    "explanation": "VXLAN separates tenants but does not encrypt. IPsec or MACsec between the sites protects everything that crosses the carrier's network, whatever each application supports. TLS is still worth using where it works, but here it leaves gaps. MPLS circuits and VXLAN identifiers both separate traffic, and separation does not stop the carrier from reading it.",
+    "distractor_rationales": {
+      "B": "TLS protects the applications that can use it. Traffic from the others would stay readable.",
+      "C": "A private circuit keeps customers apart, but the carrier can still read what crosses it.",
+      "D": "Identifiers keep tenants apart. They are labels, and they do not encrypt anything."
+    },
+    "references_topic": "Encrypting overlay traffic",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0128",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Voice, video, and collaboration",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Employees have installed dozens of third-party bots and integrations in the collaboration platform, some with permission to read every channel. What is the BEST control?",
+    "options": {
+      "A": "Allow integrations from vendors with a SOC 2 report",
+      "B": "Require approval for integrations and grant the minimum scopes needed",
+      "C": "Review the full list of installed integrations once a year",
+      "D": "Block integrations from reading channels marked confidential"
+    },
+    "answer": "B",
+    "explanation": "Integrations can see and export data. An approval process with least-privilege scopes, plus periodic review, keeps useful tools while limiting exposure.",
+    "distractor_rationales": {
+      "A": "A SOC 2 report does not limit what a bot can read.",
+      "C": "An annual review leaves broad access in place for most of the year.",
+      "D": "Labels help, but unlabeled channels stay exposed, and over-broad scopes remain."
+    },
+    "references_topic": "Governing collaboration app integrations",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0129",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A retailer's website was taken down by a large DDoS attack, and it took hours to arrange help from its ISP. What is the BEST preparation for next time?",
+    "options": {
+      "A": "Buy a larger internet connection to absorb any future attack",
+      "B": "Add more web servers behind the existing load balancer",
+      "C": "Pre-arrange upstream scrubbing or a DDoS service, with a tested runbook",
+      "D": "Block traffic from the countries where the last attack came from"
+    },
+    "answer": "C",
+    "explanation": "Large attacks must be absorbed upstream. Contracts and runbooks agreed in advance let mitigation start in minutes.",
+    "distractor_rationales": {
+      "A": "Attacks can exceed any single connection.",
+      "B": "More servers do not help when the internet link itself is flooded.",
+      "D": "Botnet sources are distributed and can be spoofed, so geographic blocking is ineffective and also blocks legitimate customers."
+    },
+    "references_topic": "Preparing for DDoS attacks",
+    "version": "1.0"
+  },
+  {
+    "id": "D4-0130",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A tester sends a request with a crafted header that the application reflects into the page. The CDN ignores that header when building cache keys, so it caches the poisoned page and serves it to everyone. What is the BEST fix?",
+    "options": {
+      "A": "Purge the CDN cache whenever poisoning is reported",
+      "B": "Shorten cache lifetimes to one minute across the whole site",
+      "C": "Add a WAF rule blocking that particular header value",
+      "D": "Stop reflecting unkeyed headers, or include them in the cache key"
+    },
+    "answer": "D",
+    "explanation": "Cache poisoning exploits inputs that affect the response but not the cache key. Either the application stops trusting those inputs or the cache keys on them.",
+    "distractor_rationales": {
+      "A": "Purging cleans up after each attack while the flaw remains.",
+      "B": "Short lifetimes reduce but do not remove exposure.",
+      "C": "Blocking one value invites variations. The application must stop reflecting unkeyed input."
+    },
+    "references_topic": "Web cache poisoning",
+    "version": "1.0"
+  }
+]

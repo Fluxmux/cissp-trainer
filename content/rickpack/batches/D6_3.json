@@ -1,0 +1,722 @@
+[
+  {
+    "id": "D6-0031",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Assessment strategy",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which type of assessment gives outside stakeholders, such as customers and regulators, the MOST independent assurance?",
+    "options": {
+      "A": "An assessment by an independent external firm",
+      "B": "A self-assessment completed by the system owners themselves",
+      "C": "A review performed by the team that built and runs the system",
+      "D": "An internal checklist completed by the IT department each quarter"
+    },
+    "answer": "A",
+    "explanation": "A qualified external firm is organizationally independent of the system owners and follows professional standards, so its opinion carries the most weight with outside parties.",
+    "distractor_rationales": {
+      "B": "System owners assessing themselves have a clear conflict of interest.",
+      "C": "A review by the team that built the system lacks organizational independence and carries a self-review threat, so outside parties give it less assurance.",
+      "D": "An internal checklist is useful for readiness but lacks independence."
+    },
+    "references_topic": "Third-party assessments",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0032",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Vulnerability assessment",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What does a CVSS base score measure?",
+    "options": {
+      "A": "The dollar value of the asset that has the vulnerability",
+      "B": "The intrinsic severity of a vulnerability, independent of any one environment",
+      "C": "How many systems in the organization currently have the vulnerability installed",
+      "D": "Whether a patch for the vulnerability has been deployed across the enterprise"
+    },
+    "answer": "B",
+    "explanation": "The base score rates characteristics of the vulnerability itself, such as attack vector and impact. Environmental context must be added to prioritize it for a specific organization.",
+    "distractor_rationales": {
+      "A": "Asset value is business context, not part of the base score.",
+      "C": "The count of affected systems comes from scan results, not CVSS.",
+      "D": "Patch status is tracked in vulnerability management tooling, not in the score."
+    },
+    "references_topic": "CVSS base score",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0033",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Penetration testing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "In which type of penetration test do testers start with no knowledge of the target's internal architecture, source code, or credentials?",
+    "options": {
+      "A": "White-box testing",
+      "B": "Gray-box testing",
+      "C": "Black-box testing",
+      "D": "Crystal-box testing"
+    },
+    "answer": "C",
+    "explanation": "Black-box testers begin with no inside knowledge, like an outside attacker. This is realistic but can spend much of the time on discovery.",
+    "distractor_rationales": {
+      "A": "White-box testers receive full details such as architecture and source code.",
+      "B": "Gray-box testers receive partial information, such as user credentials.",
+      "D": "Crystal-box is another name for white-box testing."
+    },
+    "references_topic": "Black-box testing",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0034",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Log review",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Authentication logs show 4,000 failed logins against a single account from one IP address within ten minutes. Which attack pattern does this MOST likely show?",
+    "options": {
+      "A": "Password spraying across many different user accounts",
+      "B": "Credential stuffing with passwords leaked from other sites",
+      "C": "A user who forgot their password and kept guessing at it",
+      "D": "A brute-force attack against one account"
+    },
+    "answer": "D",
+    "explanation": "Thousands of rapid attempts against one account from one source is a classic brute-force pattern.",
+    "distractor_rationales": {
+      "A": "Password spraying tries a few passwords across many accounts to avoid lockouts.",
+      "B": "Credential stuffing usually tries leaked pairs across many accounts. Thousands of tries on one account is brute force.",
+      "C": "A person cannot make 4,000 attempts in ten minutes by hand."
+    },
+    "references_topic": "Brute-force pattern in logs",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0035",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Synthetic transactions and RUM",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which monitoring approach captures performance and errors from the actual sessions of people using a website?",
+    "options": {
+      "A": "Real user monitoring",
+      "B": "Synthetic transaction monitoring from scripted test agents",
+      "C": "Static application security testing of the source code",
+      "D": "Vulnerability scanning of the hosting servers"
+    },
+    "answer": "A",
+    "explanation": "Real user monitoring collects data from real sessions, showing what users actually experience.",
+    "distractor_rationales": {
+      "B": "Synthetic monitoring uses scripted transactions rather than real users.",
+      "C": "Static testing analyzes code, not live sessions.",
+      "D": "Vulnerability scanning looks for weaknesses, not user experience."
+    },
+    "references_topic": "Real user monitoring",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0036",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Code review and testing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which testing technique analyzes source code for security flaws without running the application?",
+    "options": {
+      "A": "Dynamic application security testing against a staging site",
+      "B": "Static application security testing",
+      "C": "Fuzz testing with malformed inputs sent to a running service",
+      "D": "Real user monitoring on the production site"
+    },
+    "answer": "B",
+    "explanation": "Static testing examines source code, bytecode, or binaries at rest, so it can run early in development before the application is deployed.",
+    "distractor_rationales": {
+      "A": "Dynamic testing requires a running application.",
+      "C": "Fuzzing sends inputs to running software.",
+      "D": "Real user monitoring observes live usage, not code."
+    },
+    "references_topic": "Static application security testing",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0037",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Backup and recovery verification",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "Which provides the MOST reliable evidence that backups can meet a critical system's recovery time objective?",
+    "options": {
+      "A": "Backup software reporting that every scheduled job finished with a success status",
+      "B": "A vendor statement describing how fast its storage platform can restore data",
+      "C": "A timed full restore of the system in a test environment",
+      "D": "The backup administrator's estimate based on the size of the data"
+    },
+    "answer": "C",
+    "explanation": "Only an actual restore, timed from start to a working system, shows whether recovery fits within the RTO.",
+    "distractor_rationales": {
+      "A": "A successful job status does not prove that data can be restored or how long it takes.",
+      "B": "Vendor figures are generic and do not reflect this environment.",
+      "D": "An estimate is not evidence."
+    },
+    "references_topic": "Verifying RTO with timed restores",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0038",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Audits and SOC reports",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A vendor publishes a SOC 3 report on its website. What does this report leave out that a SOC 2 Type II report on the same service would include?",
+    "options": {
+      "A": "The service auditor's opinion",
+      "B": "The trust services categories covered",
+      "C": "The vendor's written assertion",
+      "D": "The auditor's tests and their results"
+    },
+    "answer": "D",
+    "explanation": "A SOC 3 report is a short, general-use report based on the same Trust Services Criteria as SOC 2. It gives the opinion but not the detailed tests and results, so it can be shared publicly. A customer who needs that detail asks for the SOC 2 Type II report, usually under a nondisclosure agreement.",
+    "distractor_rationales": {
+      "A": "A SOC 3 report includes the auditor's opinion. That is its main value to the public.",
+      "B": "A SOC 3 report names the categories that were examined, such as security or availability.",
+      "C": "A SOC 3 report includes the vendor's assertion about its controls, just as a SOC 2 report does."
+    },
+    "references_topic": "SOC 3 reports",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0039",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Reporting and remediation",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "A penetration test report will go to business system owners who are not technical. What is the BEST way to write each finding?",
+    "options": {
+      "A": "State the impact, the affected asset, and a clear fix",
+      "B": "Include the raw tool output, so that owners see the evidence",
+      "C": "Give the CVSS score, so that owners can rank the findings",
+      "D": "Describe the exploit steps, so that owners can repeat the test"
+    },
+    "answer": "A",
+    "explanation": "Owners act on findings they understand. Plain wording about the impact, the asset, and the fix lets an owner decide what to do. The client then assigns someone to do the work and sets a due date. Technical evidence can go in an appendix.",
+    "distractor_rationales": {
+      "B": "Raw output is evidence for technical staff. Most business owners cannot tell from it what is at stake.",
+      "C": "A score helps with sorting, but it does not explain the impact on the business or how to fix the flaw.",
+      "D": "Exploit steps help the technical team confirm a fix. They do not tell a business owner why it matters."
+    },
+    "references_topic": "Writing actionable findings",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0040",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Vulnerability assessment",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A scanner flags a Linux web server as vulnerable because of its web server version string. The distribution vendor states that the fix was backported into the installed package without changing the version. What should the analyst do?",
+    "options": {
+      "A": "Upgrade to the newest upstream release immediately, even though it is unsupported by the vendor",
+      "B": "Check the vendor's advisory and mark it a false positive if the fix is present",
+      "C": "Disable the scanner check permanently for all servers in the organization",
+      "D": "Report the finding to leadership as a critical risk that must be fixed now"
+    },
+    "answer": "B",
+    "explanation": "Version-based checks often misfire when vendors backport fixes. Confirming the installed package against the vendor advisory separates real exposure from false positives.",
+    "distractor_rationales": {
+      "A": "Moving to an unsupported build adds risk and may not be needed.",
+      "C": "Disabling the check everywhere hides real findings on other systems.",
+      "D": "Escalating an unvalidated finding wastes attention and erodes trust in reports."
+    },
+    "references_topic": "Validating scanner findings",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0041",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Penetration testing",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "During an authorized penetration test, testers find web shells and staging files that they did not create, suggesting a real attacker is already present. What should they do FIRST?",
+    "options": {
+      "A": "Continue testing so the final report shows how far a real attacker could go",
+      "B": "Remove the web shells and staging files themselves to protect the client quickly",
+      "C": "Stop the affected work and notify the client's designated contact right away",
+      "D": "Note the evidence in an appendix of the final report due in two weeks"
+    },
+    "answer": "C",
+    "explanation": "Evidence of a live compromise changes the situation from a test to an incident. The rules of engagement should require immediate notification so the client can start incident response.",
+    "distractor_rationales": {
+      "A": "Continuing could interfere with evidence and delays the client's response.",
+      "B": "Removing artifacts destroys evidence and exceeds the testers' authority.",
+      "D": "Waiting two weeks gives the real attacker more time."
+    },
+    "references_topic": "Discovering a real compromise during testing",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0042",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Log review",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A user's account signs in from a home broadband address in Chicago and, twenty minutes later, from one in Singapore. Neither address belongs to a VPN or a mobile carrier. What does this MOST likely indicate?",
+    "options": {
+      "A": "A clock synchronization fault between the sign-in servers",
+      "B": "A phone that switched from one mobile carrier to another",
+      "C": "An employee who travels often to meet with customers",
+      "D": "A compromised credential that calls for an investigation"
+    },
+    "answer": "D",
+    "explanation": "Nobody can travel that far in twenty minutes. VPNs, proxies, and mobile roaming often cause false alarms of this kind, so an analyst checks for them first. With those ruled out, the likely explanation is that someone else has the user's credentials or session.",
+    "distractor_rationales": {
+      "A": "Clock errors can distort the timing, but the servers would have to disagree by most of a day to explain this trip.",
+      "B": "Roaming can make a phone appear to be in another country, but neither address belongs to a mobile carrier.",
+      "C": "Even a frequent traveler cannot get from Chicago to Singapore in twenty minutes."
+    },
+    "references_topic": "Impossible travel",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0043",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Synthetic transactions and RUM",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "What is the main advantage of synthetic transaction monitoring over real user monitoring?",
+    "options": {
+      "A": "It can detect failures before real users hit them",
+      "B": "It records the exact experience of every real customer session on every device",
+      "C": "It costs less because it needs no test accounts at all",
+      "D": "It captures errors from every browser type that customers use"
+    },
+    "answer": "A",
+    "explanation": "Scripted transactions run on a schedule, even when traffic is low, so broken logins or checkouts can be caught before customers are affected.",
+    "distractor_rationales": {
+      "B": "Recording real sessions is what real user monitoring does.",
+      "C": "Synthetic monitoring needs test accounts and scripts. Its advantage is catching failures early.",
+      "D": "Capturing real browsers is what real user monitoring does."
+    },
+    "references_topic": "Proactive detection with synthetic monitoring",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0044",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Interface testing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A team wants to find out how its public API handles unexpected, malformed, and oversized inputs before attackers try them. Which technique fits BEST?",
+    "options": {
+      "A": "Static analysis of the API's source code for flaws",
+      "B": "Fuzz testing the API endpoints",
+      "C": "Synthetic monitoring of the API's normal login transaction every five minutes",
+      "D": "A credentialed vulnerability scan of the API servers"
+    },
+    "answer": "B",
+    "explanation": "Fuzzing sends large volumes of malformed and unexpected inputs to an interface to expose crashes, error leaks, and input-handling flaws.",
+    "distractor_rationales": {
+      "A": "Static analysis reads code but does not show how the running API handles malformed input.",
+      "C": "Synthetic monitoring exercises normal paths, not malformed input.",
+      "D": "A scan finds known flaws in the servers, not how the API handles unexpected input."
+    },
+    "references_topic": "API fuzzing",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0045",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Misuse cases and coverage analysis",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which coverage measure shows whether both the true and the false outcome of every decision in the code were exercised by tests?",
+    "options": {
+      "A": "Statement coverage",
+      "B": "Function coverage",
+      "C": "Branch coverage",
+      "D": "Requirements traceability coverage"
+    },
+    "answer": "C",
+    "explanation": "Branch (decision) coverage checks that each decision has been evaluated both ways. Statement coverage can reach 100% while an entire false path is never tested.",
+    "distractor_rationales": {
+      "A": "Statement coverage counts lines executed and can miss untested branches.",
+      "B": "Function coverage only shows which functions were called.",
+      "D": "Requirements traceability maps tests to requirements, not to code decisions."
+    },
+    "references_topic": "Branch coverage",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0046",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Interface testing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Testers examining a company's IoT product found an exposed debug header on the circuit board that gives a root shell. What is the BEST remediation?",
+    "options": {
+      "A": "Cover the debug header with epoxy during manufacturing",
+      "B": "Change the root password on the debug shell to a stronger value",
+      "C": "Restrict the debug shell to a non-root user account",
+      "D": "Disable or lock the debug interface in production firmware"
+    },
+    "answer": "D",
+    "explanation": "Debug interfaces such as UART or JTAG are needed during development but should be disabled or authenticated in production so physical access does not give full control.",
+    "distractor_rationales": {
+      "A": "Epoxy can be removed. The interface itself must be disabled in production firmware.",
+      "B": "A shared password on every unit is likely to be discovered and reused.",
+      "C": "A non-root shell still gives an attacker a foothold to escalate from."
+    },
+    "references_topic": "Physical debug interfaces",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0047",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Breach and attack simulation",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A security leader wants the offensive testers and the detection engineers to work side by side, adjusting detections as each technique is tried. Which exercise BEST fits?",
+    "options": {
+      "A": "A purple team exercise",
+      "B": "A black-box penetration test by an outside firm with no notice to the defenders",
+      "C": "A red team engagement where the defenders are not told about the exercise",
+      "D": "An annual compliance audit of the SOC's documented procedures"
+    },
+    "answer": "A",
+    "explanation": "Purple teaming combines attack and defense in real time, so each technique immediately feeds detection tuning.",
+    "distractor_rationales": {
+      "B": "A no-notice black-box test does not involve the defenders.",
+      "C": "A covert red team tests defenders but does not collaborate with them during the exercise.",
+      "D": "A compliance audit reviews documents rather than testing detections."
+    },
+    "references_topic": "Purple team exercises",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0048",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Security process data and metrics",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which metric measures activity rather than risk reduction?",
+    "options": {
+      "A": "Share of critical internet-facing vulnerabilities fixed within the agreed deadline",
+      "B": "Number of awareness emails sent this quarter",
+      "C": "Phishing simulation click rate trend across the last four quarters",
+      "D": "Median time to contain confirmed incidents compared with the prior year"
+    },
+    "answer": "B",
+    "explanation": "Counting emails sent shows effort, not whether behavior or exposure changed. The other metrics track outcomes tied to risk.",
+    "distractor_rationales": {
+      "A": "Remediation within deadline for exposed critical findings tracks reduced exposure.",
+      "C": "Click-rate trends measure behavior change.",
+      "D": "Time to contain measures how well incidents are limited."
+    },
+    "references_topic": "Vanity metrics",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0049",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Backup and recovery verification",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A test restore completes successfully, but several restored files turn out to have been encrypted by ransomware before the backup ran. What should be added to backup verification?",
+    "options": {
+      "A": "Restoring to a different server to confirm portability",
+      "B": "Keeping an extra copy of each backup in the cloud",
+      "C": "Integrity and malware checks on restored data, plus several restore points",
+      "D": "Comparing each backup's file sizes with the previous night's backups"
+    },
+    "answer": "C",
+    "explanation": "A restore can succeed technically while returning bad data. Checking integrity, scanning restored content, and keeping multiple restore points make it possible to find and recover a clean version.",
+    "distractor_rationales": {
+      "A": "Portability matters, but the restored files are still encrypted. Content checks are needed.",
+      "B": "Another copy of encrypted files is still encrypted.",
+      "D": "Size changes can hint at a problem, but they do not verify content or give clean restore points."
+    },
+    "references_topic": "Integrity checks on restored data",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0050",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Reporting and remediation",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A system owner disputes a penetration test finding rated high, arguing the server is internal only. What is the BEST way to resolve this?",
+    "options": {
+      "A": "Lower the rating to medium as a compromise with the owner",
+      "B": "Keep the high rating without discussion because the testers are the subject experts",
+      "C": "Ask the testers to retest the server from the internet",
+      "D": "Re-rate it using the agreed method and context, and record the owner's decision"
+    },
+    "answer": "D",
+    "explanation": "A consistent rating method that includes context such as exposure settles disputes on evidence, and documenting the risk owner's decision creates accountability.",
+    "distractor_rationales": {
+      "A": "Negotiating a rating without the agreed method undermines the process.",
+      "B": "Refusing to consider context can overstate risk and damage trust.",
+      "C": "An internet retest checks one assumption, but internal attackers matter too. Re-rate with the method and context."
+    },
+    "references_topic": "Resolving disputed findings",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0051",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Audits and SOC reports",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "A cloud provider's SOC 2 report uses the carve-out method for the data center company it relies on. What does this mean for customers?",
+    "options": {
+      "A": "The data center's controls are excluded, so customers need separate assurance about them",
+      "B": "The auditor fully tested the data center company's controls as part of this report",
+      "C": "The data center company is not involved in delivering the provider's service at all",
+      "D": "The customer must audit the provider's own controls directly"
+    },
+    "answer": "A",
+    "explanation": "Under the carve-out method, the subservice organization's controls are outside the report's scope. Customers must obtain assurance about them another way, such as the subservice organization's own report.",
+    "distractor_rationales": {
+      "B": "Testing the subservice organization's controls describes the inclusive method.",
+      "C": "The data center is still part of service delivery; it is just excluded from scope.",
+      "D": "The provider's own controls are in the report. Only the carved-out data center needs separate assurance."
+    },
+    "references_topic": "Carve-out method",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0052",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Audits and SOC reports",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A vendor's latest SOC 2 Type II report covers a period that ended two months ago. The next report is not due for several months. What should the customer request to cover the gap?",
+    "options": {
+      "A": "A SOC 1 Type II report that covers the same service",
+      "B": "A bridge letter that covers the time since the report",
+      "C": "A SOC 3 report that covers the same period",
+      "D": "A security questionnaire filled in by the vendor"
+    },
+    "answer": "B",
+    "explanation": "A bridge (gap) letter is the vendor's statement about whether the audited controls have changed since the report period ended. The auditor does not check it, so customers usually accept it for a short gap, often up to about three months. A longer gap calls for a new report or other evidence.",
+    "distractor_rationales": {
+      "A": "SOC 1 covers controls that matter to financial reporting, so it does not extend the assurance about security.",
+      "C": "A SOC 3 report for the same period ends on the same date, so the gap remains.",
+      "D": "A questionnaire describes controls in general. It does not say whether the audited controls have changed since the report."
+    },
+    "references_topic": "Bridge letters",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0053",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Assessment strategy",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "What is the BEST reason to run an internal self-assessment before an external audit?",
+    "options": {
+      "A": "To replace the external audit if the self-assessment result is favorable",
+      "B": "To give the external auditors a conclusion they are required to accept",
+      "C": "To find and fix gaps before the independent evidence is collected",
+      "D": "To reduce the number of controls that are in the scope of the audit"
+    },
+    "answer": "C",
+    "explanation": "A readiness self-assessment surfaces control gaps early, when fixing them is cheaper and before they appear as audit findings.",
+    "distractor_rationales": {
+      "A": "A self-assessment cannot substitute for independent assurance.",
+      "B": "External auditors form their own opinion independently.",
+      "D": "Scope is set by the audit objective, not by a self-assessment."
+    },
+    "references_topic": "Readiness self-assessment",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0054",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Misuse cases and coverage analysis",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A threat model notes that a shopper could change the price field in the checkout request. The web page already checks the price with JavaScript before it sends the request. Which test BEST reflects this threat?",
+    "options": {
+      "A": "Type a negative price on the page and expect an error message",
+      "B": "Check out normally and expect the total to match the catalog",
+      "C": "Replay an old checkout request and expect the server to refuse it",
+      "D": "Edit the price in transit and expect the server to refuse it"
+    },
+    "answer": "D",
+    "explanation": "The threat is an altered request, so the test has to send one. Checks in the browser help honest shoppers, but anyone can change a request with a proxy tool. The expected result is that the server looks up the price itself and refuses the order or corrects the total.",
+    "distractor_rationales": {
+      "A": "This tests the script in the browser. An attacker skips the page and edits the request itself.",
+      "B": "This confirms normal behavior. The threat is a request that was changed on purpose.",
+      "C": "This tests for replayed orders, which is a different threat. The price in the old request is unchanged."
+    },
+    "references_topic": "Abuse cases from threat models",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0055",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Vulnerability assessment",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "The asset inventory lists 1,200 servers, but the monthly vulnerability scan reports results for only 800. What should the team do FIRST?",
+    "options": {
+      "A": "Reconcile the scan scope against the inventory",
+      "B": "Scan the 400 missing servers manually this week",
+      "C": "Buy additional scanner licenses for more servers",
+      "D": "Remove the 400 unscanned servers from the inventory"
+    },
+    "answer": "A",
+    "explanation": "A third of the environment is unassessed. Reconciling scope finds unreachable networks, credential failures, or missing ranges so every server is covered.",
+    "distractor_rationales": {
+      "B": "A one-off scan does not find why they were missed, so the gap returns.",
+      "C": "Licenses may not be the cause. Reconcile first to find out why servers are missing.",
+      "D": "Deleting records hides the gap without knowing whether the servers exist."
+    },
+    "references_topic": "Scan coverage against inventory",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0056",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Penetration testing",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company plans a penetration test of its application, which runs on virtual machines at a public cloud provider. The provider's published policy lets customers test their own machines without asking. The plan also includes a denial-of-service test and a payment API that another company runs. What should happen before testing begins?",
+    "options": {
+      "A": "Start as planned, because the policy already covers the company's own machines",
+      "B": "Check the policy on denial-of-service tests, and get the API owner's consent",
+      "C": "Get the provider's written consent for the whole plan, including the payment API",
+      "D": "Take the payment API out, and run the denial-of-service test under the policy"
+    },
+    "answer": "B",
+    "explanation": "Each target needs permission from whoever has the authority to give it. The provider's policy gives permission for some tests on the company's machines, so its limits have to be read. The API belongs to someone else, so its owner has to agree in writing. Testing without that permission can break contracts and the law.",
+    "distractor_rationales": {
+      "A": "The policy covers the virtual machines. It may still restrict denial-of-service tests, and it does not cover another company's API.",
+      "C": "The provider can consent for its own platform. It cannot consent for the company that runs the API.",
+      "D": "This solves the API problem, but many providers restrict denial-of-service tests even on a customer's own machines."
+    },
+    "references_topic": "Authorization for testing hosted systems",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0057",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Log review",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A domain controller's security log shows an event that the audit log was cleared at 2:13 a.m. by an administrator account. No maintenance was scheduled. What should the analyst do?",
+    "options": {
+      "A": "Ask the administrator by email why the log was cleared",
+      "B": "Restore the cleared log from backup and close the alert",
+      "C": "Treat it as a possible compromise and investigate with the central log copies",
+      "D": "Disable the administrator account and close the alert"
+    },
+    "answer": "C",
+    "explanation": "Clearing logs is a common way for attackers to cover their tracks. Copies already forwarded to a central system let the analyst reconstruct what happened before the log was cleared.",
+    "distractor_rationales": {
+      "A": "If the account is compromised, asking tips off the attacker. Investigate with the central copies first.",
+      "B": "Restoring the log is useful, but closing the alert drops a likely sign of compromise.",
+      "D": "Disabling the account may be part of containment, but the event needs investigation, not closure."
+    },
+    "references_topic": "Cleared security logs",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0058",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Security process data and metrics",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Mean time to remediate vulnerabilities fell from 40 days to 12 in one quarter. Most of the change came from tickets that teams closed as \"risk accepted,\" and nobody has checked whether those decisions were justified. What is the BEST response?",
+    "options": {
+      "A": "Count the accepted risks as open tickets until the flaw itself is fixed",
+      "B": "Require a director to approve each accepted risk from now on",
+      "C": "Track the number of critical flaws still open instead of the time",
+      "D": "Report fixes and accepted risks separately, and sample the closures"
+    },
+    "answer": "D",
+    "explanation": "The number improved because of how tickets were closed, not because flaws were fixed. Separate figures show how fast teams really fix things and how much risk they are accepting. A sample of closures shows whether the acceptances had a good reason and the right approval, and the unjustified ones are reopened.",
+    "distractor_rationales": {
+      "A": "This stops the gaming, but it also reports properly approved exceptions as failures.",
+      "B": "Better approval helps with later tickets. The metric would still mix fixes with accepted risks, and the past closures would stay unchecked.",
+      "C": "Tickets closed as accepted would drop out of this count as well, so it can be gamed in the same way."
+    },
+    "references_topic": "Metric gaming",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0059",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Code review and testing",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A new static analysis tool reported 4,000 findings on its first run. Most are old or false, and developers now close its reports unread. What is the BEST way to make the tool useful again?",
+    "options": {
+      "A": "Baseline the backlog and show only new, reliable findings",
+      "B": "Train the developers and name a champion in each team",
+      "C": "Fix the critical findings first and defer the others",
+      "D": "Replace it with a tool that has fewer false positives"
+    },
+    "answer": "A",
+    "explanation": "The cause is noise: developers cannot see what matters. Setting the backlog aside and reporting only new, reliable findings makes each report worth reading. Training and champions help when people lack skill, but here the reports are the problem. Working through critical findings leaves the next run as noisy as the last. A different tool would also need tuning before anyone trusted it.",
+    "distractor_rationales": {
+      "B": "Solves a skills gap: trained developers would still receive reports full of noise.",
+      "C": "Point fix: it reduces the backlog but does not change what the next report looks like.",
+      "D": "Technology ahead of process: a new tool that nobody tunes gives a similar first run."
+    },
+    "references_topic": "Managing SAST noise",
+    "version": "0.3"
+  },
+  {
+    "id": "D6-0060",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Breach and attack simulation",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "The board asks whether a determined adversary could reach payment data. The company already runs automated breach and attack simulation every day. What is the BEST next step?",
+    "options": {
+      "A": "Increase the frequency of breach and attack simulation from daily to hourly",
+      "B": "Commission an objective-based red team exercise targeting the payment data",
+      "C": "Run a credentialed vulnerability scan of the payment environment",
+      "D": "Commission a compliance audit of the payment environment"
+    },
+    "answer": "B",
+    "explanation": "Automated simulation checks known techniques against specific controls. A red team emulates a creative, goal-driven adversary and answers whether the objective can be reached.",
+    "distractor_rationales": {
+      "A": "Running the same automated checks more often does not test adversary creativity.",
+      "C": "A vulnerability scan lists weaknesses but does not show whether an attacker could chain them.",
+      "D": "A compliance audit checks controls against a standard, not whether a determined adversary could reach the data."
+    },
+    "references_topic": "Red team versus automated simulation",
+    "version": "0.3"
+  }
+]

@@ -1,0 +1,794 @@
+[
+  {
+    "id": "D7-0098",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Investigations and evidence",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which principle states that a person who commits a crime leaves something behind at the scene and takes something away?",
+    "options": {
+      "A": "The best evidence rule",
+      "B": "The prudent person rule",
+      "C": "The principle of least privilege",
+      "D": "Locard's exchange principle"
+    },
+    "answer": "D",
+    "explanation": "Locard's exchange principle underpins forensic work: every contact leaves traces, including digital ones such as logs and artifacts.",
+    "distractor_rationales": {
+      "A": "The best evidence rule prefers original documents.",
+      "B": "The prudent person rule describes reasonable care by management.",
+      "C": "Least privilege limits access rights."
+    },
+    "references_topic": "Locard's exchange principle",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0099",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Digital forensics",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Where might a forensic examiner find fragments of old data at the end of a file's last disk cluster?",
+    "options": {
+      "A": "Slack space",
+      "B": "Unallocated clusters left after a quick format",
+      "C": "The page file used for virtual memory",
+      "D": "Alternate data streams attached to the file"
+    },
+    "answer": "A",
+    "explanation": "When a file does not fill its last cluster, the leftover space, called slack space, can still hold data from earlier files.",
+    "distractor_rationales": {
+      "B": "Unallocated space also holds old data, but not at the end of a file's own last cluster.",
+      "C": "The page file can hold memory fragments, not the tail end of a file's cluster.",
+      "D": "Alternate data streams are hidden parts of a file, not leftover space at its end."
+    },
+    "references_topic": "File slack space",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0100",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Logging and monitoring",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What information does NetFlow-style flow data provide?",
+    "options": {
+      "A": "The full contents of every packet, including any attachments and file transfers",
+      "B": "Metadata about connections, such as addresses, ports, and volumes",
+      "C": "The full URLs and headers of each web request",
+      "D": "The names of the users logged in to each host"
+    },
+    "answer": "B",
+    "explanation": "Flow records summarize who talked to whom, when, on which ports, and how much data moved, without storing packet contents.",
+    "distractor_rationales": {
+      "A": "Full packet capture records contents; flow data does not.",
+      "C": "Flow data records connection metadata, not request contents.",
+      "D": "Standard flow records show addresses, ports, and volumes. They do not include user identity unless it is enriched from other sources."
+    },
+    "references_topic": "Flow data",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0101",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Configuration management",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which is a widely used, consensus-based source of secure configuration guidance for operating systems and applications?",
+    "options": {
+      "A": "The OWASP Top 10 list of web application security risks",
+      "B": "The Common Vulnerabilities and Exposures list of known flaws",
+      "C": "CIS Benchmarks",
+      "D": "The MITRE ATT&CK matrix of adversary techniques"
+    },
+    "answer": "C",
+    "explanation": "CIS Benchmarks give detailed hardening settings for many platforms, and organizations often base their baselines on them.",
+    "distractor_rationales": {
+      "A": "The OWASP Top 10 describes web risks, not configuration settings.",
+      "B": "CVE lists vulnerabilities.",
+      "D": "ATT&CK catalogs attacker behavior."
+    },
+    "references_topic": "CIS Benchmarks",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0102",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Resource and media protection",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "Which protection is MOST important for backup tapes stored in an off-site vault?",
+    "options": {
+      "A": "Rotating the tapes back on-site every week for checks",
+      "B": "Storing the tapes in a fireproof safe at the main office",
+      "C": "Shrink-wrapping each tape before it goes to the vault",
+      "D": "Controlled access and suitable environmental conditions"
+    },
+    "answer": "D",
+    "explanation": "Stored media needs restricted access and stable temperature and humidity so it is both secure and readable when needed.",
+    "distractor_rationales": {
+      "A": "Frequent trips add transport risk and defeat keeping a copy off-site.",
+      "B": "Keeping them at the main office defeats protection against site loss.",
+      "C": "Wrapping helps against dust but not against theft or poor storage conditions."
+    },
+    "references_topic": "Protecting stored backup media",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0103",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Detective and preventive controls",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the main advantage of anomaly-based intrusion detection over signature-based detection?",
+    "options": {
+      "A": "It can detect new attacks that have no known signature",
+      "B": "It never produces false positives once it has been tuned and installed",
+      "C": "It needs no baseline of normal activity to work",
+      "D": "It is always cheaper to deploy and maintain"
+    },
+    "answer": "A",
+    "explanation": "Anomaly detection flags deviations from a learned baseline, so it can catch novel attacks, although it tends to produce more false positives.",
+    "distractor_rationales": {
+      "B": "Anomaly detection often produces more false positives.",
+      "C": "It depends on a baseline of normal activity.",
+      "D": "Cost varies and is not the main advantage."
+    },
+    "references_topic": "Signature and anomaly detection",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0104",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Patch and vulnerability management",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A critical patch was installed on a server last week, and the change record confirms that it was the correct server. A scan run yesterday, with current signatures, still reports the flaw. The server has been running without interruption for 60 days. What is the MOST likely cause?",
+    "options": {
+      "A": "The server's firewall is blocking the scanner",
+      "B": "The server has not been rebooted to complete the patch",
+      "C": "The patch was installed on a different server",
+      "D": "The scan used an outdated vulnerability signature set"
+    },
+    "answer": "B",
+    "explanation": "Many patches replace files on disk, but the old code stays in memory until the service or the server restarts. Sixty days without a restart means that the vulnerable version is probably still running. Checking a patch includes confirming the restart and scanning again.",
+    "distractor_rationales": {
+      "A": "A blocked scanner usually reports nothing at all, not a specific unpatched flaw.",
+      "C": "The change record confirms the correct server was patched.",
+      "D": "The scan used current signatures. Old signatures also tend to miss new flaws, not report fixed ones."
+    },
+    "references_topic": "Verifying patch installation",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0105",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Change management",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "Who should approve a normal change to a production system?",
+    "options": {
+      "A": "The engineer who will implement the change",
+      "B": "The system owner alone, without wider review",
+      "C": "The change advisory board or designated change authority",
+      "D": "The security team, for every production change"
+    },
+    "answer": "C",
+    "explanation": "Approval by a change authority, independent of the implementer, makes sure risk, testing, and backout plans are reviewed before the change.",
+    "distractor_rationales": {
+      "A": "Self-approval removes independent review.",
+      "B": "Owners propose and support changes, but normal changes need review by the change authority.",
+      "D": "Security reviews some changes, but approval belongs to the change authority."
+    },
+    "references_topic": "Who approves normal changes",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0106",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Backup and recovery strategies",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which backup type gives the fastest and simplest restore?",
+    "options": {
+      "A": "Incremental backups taken every day since the last full backup",
+      "B": "Differential backups taken since the last full backup",
+      "C": "A mix of weekly differential and daily incremental backups",
+      "D": "A full backup"
+    },
+    "answer": "D",
+    "explanation": "A full backup contains everything, so a restore needs only one set. Incremental and differential schemes save backup time but require more sets to restore.",
+    "distractor_rationales": {
+      "A": "Incrementals require the full backup plus every incremental.",
+      "B": "Differentials require the full backup plus the latest differential.",
+      "C": "Mixed schemes require several sets."
+    },
+    "references_topic": "Full backup restore speed",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0107",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Investigations and evidence",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Files were deleted from a server. Investigators learn that one suspect was refused a promotion the week before. When they weigh means, opportunity, and motive, what does this fact support?",
+    "options": {
+      "A": "Motive, the reason to act",
+      "B": "Means, the ability to act",
+      "C": "Opportunity, the chance to act",
+      "D": "Proof, the evidence of the act"
+    },
+    "answer": "A",
+    "explanation": "Motive is why someone would act, means is whether they could, and opportunity is whether they had the chance. Looking at all three helps investigators narrow a list of suspects. It does not prove who did it. That takes evidence such as logs and forensic findings.",
+    "distractor_rationales": {
+      "B": "Means would be the skill or access needed, such as an administrator password.",
+      "C": "Opportunity would be the chance to do it, such as being logged in when the files were deleted.",
+      "D": "A grievance suggests a reason. It does not show that this person deleted the files."
+    },
+    "references_topic": "Means, opportunity, and motive",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0108",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Digital forensics",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Investigators seize a suspect's smartphone that is still powered on. What should they do to protect the evidence?",
+    "options": {
+      "A": "Turn on airplane mode by unlocking the phone with the suspect's help",
+      "B": "Place it in a signal-blocking Faraday bag and keep it powered",
+      "C": "Plug it into an office computer to back it up right away",
+      "D": "Remove the SIM card and battery at once"
+    },
+    "answer": "B",
+    "explanation": "A Faraday bag blocks network signals, preventing remote wipe or new data. Keeping the phone powered, for example with a power bank, preserves volatile data and avoids a return to a locked, fully encrypted state.",
+    "distractor_rationales": {
+      "A": "Relying on the suspect and interacting with the phone risks alteration.",
+      "C": "Syncing to an office computer changes data and is not forensically sound.",
+      "D": "Most phones have non-removable batteries, and powering off returns an encrypted phone to a locked state, losing volatile data."
+    },
+    "references_topic": "Isolating seized mobile devices",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0109",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "SIEM, SOAR, and threat intelligence",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A salesperson who normally opens 20 customer records a day opens 3,000 on a Sunday night. The login is valid, no malware is involved, and nothing leaves the network. Which capability is MOST likely to flag this?",
+    "options": {
+      "A": "Signature-based scanning of files on the salesperson's laptop",
+      "B": "Automated playbooks that run once an incident is confirmed",
+      "C": "Analytics that compare activity with each user's baseline",
+      "D": "Content inspection of data sent to outside destinations"
+    },
+    "answer": "C",
+    "explanation": "Nothing here matches a signature or crosses the network boundary. The one clue is that the behavior is unusual for this person. User and entity behavior analytics (UEBA) learns a baseline for each user and flags large departures from it. Data loss prevention would act if the records were sent out, but they were not. When access is valid but the pattern is wrong, think behavior.",
+    "distractor_rationales": {
+      "A": "Signature scanning finds known malware, and none is involved here.",
+      "B": "Playbooks speed up the response after something is detected. They do not notice the unusual activity.",
+      "D": "Content inspection acts on data that is leaving. These records were opened but not sent anywhere."
+    },
+    "references_topic": "User and entity behavior analytics",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0110",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Configuration management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "During an outage, an engineer changed a server's configuration directly to restore service. What should happen afterward?",
+    "options": {
+      "A": "Close the incident ticket, since service is restored",
+      "B": "Revert the change immediately, even if the outage returns",
+      "C": "Email the team about the change and leave it in place",
+      "D": "Record it and update the baseline or configuration code, or revert it"
+    },
+    "answer": "D",
+    "explanation": "Emergency changes must still be recorded and reviewed. The baseline or infrastructure code should be updated or the change reversed, or drift will creep in.",
+    "distractor_rationales": {
+      "A": "Closing without recording leaves an undocumented change that will cause drift or confusion.",
+      "B": "Blind reversion could restart the outage.",
+      "C": "An email is not a record. The change must be documented and either adopted into the baseline or reverted."
+    },
+    "references_topic": "Reconciling emergency configuration changes",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0111",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Foundational security operations",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "A master encryption key is divided so that three custodians each hold one part, and no single custodian knows the whole key. What is this control called?",
+    "options": {
+      "A": "Split knowledge",
+      "B": "Job rotation",
+      "C": "Mandatory vacation",
+      "D": "Least privilege"
+    },
+    "answer": "A",
+    "explanation": "Split knowledge ensures no one person has the complete secret. It is often paired with dual control, which requires several people to act together.",
+    "distractor_rationales": {
+      "B": "Job rotation moves people between roles.",
+      "C": "Mandatory vacation forces time away to expose fraud.",
+      "D": "Least privilege limits rights, but does not split a secret."
+    },
+    "references_topic": "Split knowledge",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0112",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Foundational security operations",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "The security team promises customers that critical vulnerabilities will be patched within 7 days, but the internal IT operations team has no commitment to that timeline. What is the BEST fix?",
+    "options": {
+      "A": "Report missed deadlines to customers every quarter",
+      "B": "Agree an operational level agreement that supports the commitment",
+      "C": "Have the security team track every server's patch status each week",
+      "D": "Buy more patching tools for the operations team"
+    },
+    "answer": "B",
+    "explanation": "External service commitments depend on internal teams. An operational level agreement defines what each internal team must deliver to meet them.",
+    "distractor_rationales": {
+      "A": "Reporting misses does not make the commitment achievable.",
+      "C": "Tracking shows the gap but does not commit operations to the timeline.",
+      "D": "Tools help, but without an agreed commitment there is no obligation to meet seven days."
+    },
+    "references_topic": "Operational level agreements",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0113",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Resource and media protection",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A drive from a system processing Secret data is needed in an Unclassified lab. What is the correct handling?",
+    "options": {
+      "A": "Overwrite it once with zeros, then reuse it in the lab",
+      "B": "Encrypt the drive and then move it into the lab",
+      "C": "Reuse it after an approved purge, or else destroy it",
+      "D": "Reuse it after a supervisor signs off on the transfer"
+    },
+    "answer": "C",
+    "explanation": "Moving media to a lower classification takes a method that the classification rules approve for that type of media, with a record that it was done. Many programs do not accept a purge for Secret media, especially for solid-state drives, and require physical destruction. If in doubt, destroy the drive and use a new one in the lab.",
+    "distractor_rationales": {
+      "A": "A single overwrite protects against simple recovery tools. It is not approved for moving media from Secret to Unclassified.",
+      "B": "Encryption does not remove the Secret data already on the drive.",
+      "D": "A signature does not remove classified data."
+    },
+    "references_topic": "Reusing media across classification levels",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0114",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Incident management",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "A hacking group publicly announces it will attack companies in the retailer's industry next week. For the retailer, what is this announcement?",
+    "options": {
+      "A": "An indicator that an incident has already occurred",
+      "B": "A confirmed incident requiring containment",
+      "C": "A false positive from the intrusion detection system",
+      "D": "A precursor that an incident may occur"
+    },
+    "answer": "D",
+    "explanation": "A precursor suggests an incident may happen in the future. An indicator suggests one may have occurred or be under way.",
+    "distractor_rationales": {
+      "A": "Nothing has happened yet, so it is not an indicator.",
+      "B": "There is no confirmed incident.",
+      "C": "The announcement is not an IDS alert."
+    },
+    "references_topic": "Precursors and indicators",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0115",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Detective and preventive controls",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A security team plants a fake administrator credential in a configuration file that no legitimate process uses. What is the purpose?",
+    "options": {
+      "A": "To trigger an alert if anyone tries to use it",
+      "B": "To test whether secret scanners find credentials in files",
+      "C": "To show auditors that an admin account is documented",
+      "D": "To lock out attackers who try to read the file"
+    },
+    "answer": "A",
+    "explanation": "A honeytoken has no legitimate use, so any attempt to use it signals an intruder with high confidence.",
+    "distractor_rationales": {
+      "B": "Scanner testing is a different purpose. This is a honeytoken meant to alert on use.",
+      "C": "A fake credential documents nothing. It exists to catch whoever uses it.",
+      "D": "A honeytoken does not block anything. It alerts when used."
+    },
+    "references_topic": "Honeytokens",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0116",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Change management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "An audit found that a network change had removed a firewall rule that protected a database. The change had followed the normal approval process. Which process change would BEST prevent a repeat?",
+    "options": {
+      "A": "Compare the firewall rules with a baseline after each change",
+      "B": "Add a security reviewer to the approval of such changes",
+      "C": "Have a second engineer check each change as it is made",
+      "D": "Require a tested rollback plan before a change is approved"
+    },
+    "answer": "B",
+    "explanation": "The process worked as designed and still let the change through, so the approval stage is where the gap is. A security reviewer can see the effect on a protective rule before anything is changed. A comparison with the baseline finds the loss afterward. A second engineer confirms that the change matches the plan, and here the plan was wrong. A rollback plan speeds recovery, not prevention.",
+    "distractor_rationales": {
+      "A": "Detective in place of preventive: the database is exposed until the comparison runs.",
+      "C": "Wrong stage: the change was made as approved, so a second engineer would confirm it.",
+      "D": "Corrective in place of preventive: rollback helps only once someone notices the problem."
+    },
+    "references_topic": "Post-implementation reviews",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0117",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Backup and recovery strategies",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Backups were encrypted, but the only copy of the encryption key was on the backup server, which ransomware also encrypted. What should the design include?",
+    "options": {
+      "A": "Store the key on a file server in the same domain",
+      "B": "Derive the key from the backup admin's password",
+      "C": "Key escrow or storage separate from the backup system",
+      "D": "A second copy of the key saved on the same backup server"
+    },
+    "answer": "C",
+    "explanation": "Keys must survive the loss of the systems they protect. Storing them in a separate key management service or escrow keeps backups recoverable.",
+    "distractor_rationales": {
+      "A": "Ransomware spreading through the domain can encrypt that server too.",
+      "B": "A password-derived key is weak and depends on one person.",
+      "D": "A copy on the same server is lost with it."
+    },
+    "references_topic": "Protecting backup encryption keys",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0118",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Disaster recovery",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "After a data center loss, teams restore the order system first, because the business impact analysis ranks it highest. It does not start, because authentication and DNS are still down. What should the disaster recovery plan have specified?",
+    "options": {
+      "A": "A shorter recovery time objective for the order system",
+      "B": "A second recovery team to work on the other systems",
+      "C": "A recovery order that follows the business ranking",
+      "D": "A recovery order that follows technical dependencies"
+    },
+    "answer": "D",
+    "explanation": "Most applications need core services such as networking, DNS, and authentication, so those come back first even though no customer asks for them. After that, the business ranking decides which applications follow. A plan should map these dependencies, and a recovery test should confirm that the map is right.",
+    "distractor_rationales": {
+      "A": "A shorter target does not help. The system cannot start without the services it needs.",
+      "B": "More people help, but without an order they would not know that authentication and DNS come first.",
+      "C": "The teams did follow the business ranking. It does not show what each system needs in order to start."
+    },
+    "references_topic": "Recovery sequencing",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0119",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "DR plan testing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company wants to confirm that its emergency contact list is current and that people can be reached quickly. Which test fits BEST?",
+    "options": {
+      "A": "A call tree test that actually contacts everyone on the list",
+      "B": "A full-interruption test that shuts down the primary data center",
+      "C": "A parallel test that processes live transactions at the recovery site alongside production",
+      "D": "A tabletop exercise that walks through the plan"
+    },
+    "answer": "A",
+    "explanation": "A notification test exercises the communication plan itself, revealing wrong numbers and slow responses without disrupting operations.",
+    "distractor_rationales": {
+      "B": "Full interruption is disruptive and not needed for this goal.",
+      "C": "A parallel test focuses on system recovery.",
+      "D": "A tabletop discusses the plan but does not check that people can be reached."
+    },
+    "references_topic": "Call tree tests",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0120",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Physical security operations",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which is primarily a detective physical control?",
+    "options": {
+      "A": "A locked door on the server room",
+      "B": "Monitored CCTV cameras with intrusion alarms",
+      "C": "A fence around the parking lot",
+      "D": "Bollards in front of the building's main entrance doors"
+    },
+    "answer": "B",
+    "explanation": "Monitored cameras and alarms detect and alert on events. Locks, fences, and bollards mainly prevent or delay entry.",
+    "distractor_rationales": {
+      "A": "A lock is preventive.",
+      "C": "A fence is preventive or deterrent.",
+      "D": "Bollards are preventive."
+    },
+    "references_topic": "Detective physical controls",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0121",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Physical security operations",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An employee realizes on Monday morning that their access badge was lost on Friday, but waits until Tuesday afternoon to notify security. Which control would MOST directly reduce the window of unauthorized use?",
+    "options": {
+      "A": "Badges that expire automatically once every year",
+      "B": "A photo on each badge so that guards can check it",
+      "C": "Immediate reporting of lost badges, with prompt deactivation",
+      "D": "A weekly report of badge use for each employee"
+    },
+    "answer": "C",
+    "explanation": "The faster a lost badge is reported and deactivated, the shorter the window for misuse. Clear reporting requirements and an easy process make this happen.",
+    "distractor_rationales": {
+      "A": "Yearly expiry does nothing for a badge lost on Friday and still active on Tuesday.",
+      "B": "Photos help only where guards check them. Unattended readers still accept the badge.",
+      "D": "A weekly report finds misuse after the fact."
+    },
+    "references_topic": "Reporting lost badges",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0122",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Personnel safety",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "A chemical spill on the highway next to the office releases toxic fumes. Emergency services tell nearby businesses to keep people indoors. What is this response called?",
+    "options": {
+      "A": "Full evacuation to the assembly point",
+      "B": "Lockdown against an active intruder",
+      "C": "Invoking the disaster recovery site",
+      "D": "Shelter in place"
+    },
+    "answer": "D",
+    "explanation": "Shelter in place keeps people indoors, often with ventilation shut down, when going outside would be more dangerous.",
+    "distractor_rationales": {
+      "A": "Evacuating would expose people to the fumes.",
+      "B": "Lockdown responds to a threat inside or near the building, such as an intruder.",
+      "C": "DR invocation is about IT recovery, not personal safety."
+    },
+    "references_topic": "Shelter in place",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0123",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Investigations and evidence",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "An investigation needs logs held by a SaaS provider that the company cannot access directly, and the provider deletes them after 30 days. What should the company do FIRST?",
+    "options": {
+      "A": "Send a preservation request through counsel, per the contract terms",
+      "B": "Ask the provider's support desk informally to keep the logs for the time being",
+      "C": "Collect the company's own endpoint logs and skip the provider",
+      "D": "Wait for a court subpoena before contacting the provider"
+    },
+    "answer": "A",
+    "explanation": "Time-limited evidence must be preserved quickly. A formal preservation request, backed by the contract or legal process, asks the provider to retain the logs, and chain of custody still has to be kept for them to be admissible.",
+    "distractor_rationales": {
+      "B": "An informal request may not be honored or documented. A formal preservation request through counsel creates a documented, legally grounded request.",
+      "C": "Endpoint logs help, but they do not replace the provider's records.",
+      "D": "A subpoena takes time, and the logs may be deleted first. Preserve now."
+    },
+    "references_topic": "Preserving cloud evidence",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0124",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Logging and monitoring",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A review finds that cloud API audit logging is enabled in only two of the company's eight cloud regions, and an attacker created resources in an unmonitored region. What is the BEST fix?",
+    "options": {
+      "A": "Turn on logging in the region the attacker used",
+      "B": "Enable audit logging in all regions centrally and alert if it is disabled",
+      "C": "Review the two monitored regions' logs more frequently",
+      "D": "Ask engineers to report any cloud resources they create in other regions themselves"
+    },
+    "answer": "B",
+    "explanation": "Attackers use blind spots. Organization-wide logging that cannot be turned off locally, with alerts on changes, closes them.",
+    "distractor_rationales": {
+      "A": "That fixes one region and leaves five others blind.",
+      "C": "More review of monitored regions does not cover the gap.",
+      "D": "Manual self-reporting is unreliable and unenforceable, and it is not a technical detective control for resources an attacker creates."
+    },
+    "references_topic": "Organization-wide cloud audit logging",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0125",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "SIEM, SOAR, and threat intelligence",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "After a log source changed its format, several SIEM detections silently stopped working for months, even though the source kept sending the same volume of events. What is the BEST prevention?",
+    "options": {
+      "A": "Alert whenever a log source's event volume drops sharply",
+      "B": "Review each detection rule by hand once a year",
+      "C": "Treat detections as code and test them with sample events",
+      "D": "Add more detection rules so that any missing ones matter much less"
+    },
+    "answer": "C",
+    "explanation": "Detections should be version-controlled and tested automatically against known-bad events, so a broken rule is noticed quickly.",
+    "distractor_rationales": {
+      "A": "Volume alerts catch some failures, but here the volume stayed steady while parsing broke.",
+      "B": "Annual reviews let failures last for months.",
+      "D": "More rules do not fix broken ones."
+    },
+    "references_topic": "Testing detections",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0126",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Incident management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Ransomware has encrypted key systems, and the attackers demand payment. Who should decide whether to pay, and on what basis?",
+    "options": {
+      "A": "The CISO alone, based on how quickly systems can be restored",
+      "B": "The cyber insurer, based on the cost of the ransom",
+      "C": "The incident response firm, based on its experience",
+      "D": "Senior management and counsel, weighing law, sanctions, and recovery"
+    },
+    "answer": "D",
+    "explanation": "Paying ransom has legal, sanctions, ethical, and business implications. Senior leaders should decide with legal advice and a clear view of recovery alternatives.",
+    "distractor_rationales": {
+      "A": "The CISO advises, but the decision carries legal and business weight for senior management.",
+      "B": "The insurer may have a say on coverage, but the decision belongs to the company's leadership.",
+      "C": "Advisers inform the decision. Leadership makes it with counsel."
+    },
+    "references_topic": "Ransom payment decisions",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0127",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Patch and vulnerability management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "During a holiday change freeze, a flaw in the company's public web servers is being widely exploited. The risk has been rated critical, and a tested patch is ready. What should the operations manager do NEXT?",
+    "options": {
+      "A": "Seek emergency approval to deploy the patch",
+      "B": "Assess the risk and brief the change board",
+      "C": "Patch one server and watch it for two days",
+      "D": "Block the attack pattern until the freeze ends"
+    },
+    "answer": "A",
+    "explanation": "The risk is known and the patch is tested, so what is missing is permission to change production. Emergency approval gives speed and a record while the freeze stays in place for other work. Assessing the risk repeats a finished step. Patching one server skips approval and leaves the others exposed. Blocking the pattern helps for hours, not weeks, when a tested patch is ready.",
+    "distractor_rationales": {
+      "B": "Right action, wrong sequence: the risk has already been rated critical.",
+      "C": "Right action without authorization: it breaks the freeze and leaves most servers exposed.",
+      "D": "Point fix: patterns can be bypassed, and a tested patch would sit unused."
+    },
+    "references_topic": "Patching during change freezes",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0128",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Disaster recovery",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "During a DR test, the company failed over to its cloud recovery region and found it lacked the logging, WAF, and monitoring used in production. What is the BEST fix?",
+    "options": {
+      "A": "Record the gap as an accepted risk for the DR region",
+      "B": "Build equivalent security controls into DR and test them",
+      "C": "Copy production logs to the DR region every week",
+      "D": "Plan to add the missing controls during an actual disaster if needed"
+    },
+    "answer": "B",
+    "explanation": "Attackers often strike during disruption. The recovery environment must carry the same security controls, and DR tests should verify them.",
+    "distractor_rationales": {
+      "A": "The DR region runs production during a disaster, so it needs the same protection.",
+      "C": "Copying logs does not provide WAF protection or live monitoring in the DR region.",
+      "D": "There is no time to build controls during a disaster."
+    },
+    "references_topic": "Security controls in the DR environment",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0129",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "DR plan testing",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A DR test met every system's recovery time, but the business still could not operate because a SaaS provider it depends on was not included. What is the BEST improvement?",
+    "options": {
+      "A": "Declare the test a success, since every internal system met its target",
+      "B": "Keep a list of the SaaS provider's support contacts",
+      "C": "Include critical third-party dependencies in DR planning and tests",
+      "D": "Rely on the SaaS provider's published uptime SLA"
+    },
+    "answer": "C",
+    "explanation": "Recovery is measured by the business process, not individual systems. Tests should include critical providers, with contacts, failover options, and workarounds.",
+    "distractor_rationales": {
+      "A": "System targets met, but the business goal was not.",
+      "B": "Contacts help, but the dependency still needs planning and testing.",
+      "D": "An SLA describes the provider's target, not how the company keeps operating without it."
+    },
+    "references_topic": "Including third parties in DR tests",
+    "version": "1.0"
+  },
+  {
+    "id": "D7-0130",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Personnel safety",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Technicians often work alone overnight at remote substations with poor phone coverage. What is the BEST safety control?",
+    "options": {
+      "A": "Give each lone technician a satellite phone to use in emergencies",
+      "B": "Send each technician a safety reminder before every shift",
+      "C": "Have technicians call the control room when they finish",
+      "D": "Satellite-linked man-down alarm with missed check-in escalation"
+    },
+    "answer": "D",
+    "explanation": "Lone worker programs use regular check-ins, escalation when someone does not respond, and alarms that summon help automatically. Where phone coverage is poor, they need a link that works there, such as satellite.",
+    "distractor_rationales": {
+      "A": "A phone helps only if the technician can use it. An incapacitated worker needs automatic escalation.",
+      "B": "Reminders do not get help to someone who is injured.",
+      "C": "A call at the end does not raise an alarm if something happens during the shift."
+    },
+    "references_topic": "Lone worker safety",
+    "version": "1.0"
+  }
+]

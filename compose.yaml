@@ -1,0 +1,18 @@
+name: cissp-trainer
+services:
+  app:
+    build: .
+    image: cissp-trainer
+    restart: unless-stopped
+    ports:
+      # Only this computer can connect. There is no login: read "Use it on your other devices" in the README first.
+      - "${CISSP_BIND:-127.0.0.1}:${CISSP_PORT:-8790}:8790"
+    environment:
+      TZ: ${TZ:-UTC}
+    volumes:
+      - progress:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  progress:

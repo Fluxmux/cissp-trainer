@@ -1,0 +1,362 @@
+[
+  {
+    "id": "D2-0011",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset inventory and ownership",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Why is an accurate asset inventory considered a foundational security control?",
+    "options": {
+      "A": "It shows auditors which security controls are operating effectively",
+      "B": "It supports asset valuation for insurance and depreciation records",
+      "C": "An organization cannot protect assets it does not know exist",
+      "D": "It sets the data classification level each system must carry"
+    },
+    "answer": "C",
+    "explanation": "Assets that nobody knows about are not patched, monitored, backed up, or protected. The inventory underpins risk, vulnerability, and configuration management.",
+    "distractor_rationales": {
+      "A": "An inventory records what exists. Whether controls work is tested by audits and control assessments.",
+      "B": "Valuation for insurance and accounting is a real use, but a financial one. The security value is knowing what must be protected.",
+      "D": "Classification is a separate decision about sensitivity, made by data owners. The inventory records the asset so it can be classified."
+    },
+    "references_topic": "Asset inventory as a foundational control",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0012",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset handling and labeling",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the primary purpose of labeling media with its classification level?",
+    "options": {
+      "A": "To show who owns the data stored on the media",
+      "B": "To make the media easier to sanitize at disposal time",
+      "C": "To record the date the media must be destroyed",
+      "D": "To tell handlers which protection requirements apply"
+    },
+    "answer": "D",
+    "explanation": "A classification label tells everyone who handles the media which storage, transport, access, and destruction rules apply.",
+    "distractor_rationales": {
+      "A": "Ownership may be recorded, but the label's main job is to tell handlers how to protect the media.",
+      "B": "A label does not make sanitization easier. It tells handlers which sanitization method the data requires.",
+      "C": "Disposal dates come from retention schedules. The classification label says how the media must be handled."
+    },
+    "references_topic": "Media labeling",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0013",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data remanence and destruction",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "An organization will reuse hard drives internally, within the same security domain and at the same classification level. Which sanitization approach is generally appropriate?",
+    "options": {
+      "A": "Clear, such as overwriting with standard write commands",
+      "B": "Destroy, by shredding or incinerating the drives",
+      "C": "Purge, by degaussing each drive with an approved degausser",
+      "D": "Encrypt the drives, then reuse them without wiping"
+    },
+    "answer": "A",
+    "explanation": "Clearing protects against simple, non-invasive recovery and is appropriate when media stays under the organization's control at the same classification. Purging is for media leaving that control or holding more sensitive data, and destruction is for media that cannot otherwise be sanitized.",
+    "distractor_rationales": {
+      "B": "Destruction prevents the planned reuse and costs more than necessary.",
+      "C": "Degaussing destroys the servo tracks on modern hard drives, so they are usually unusable afterward, which defeats reuse and exceeds what this situation requires.",
+      "D": "Encrypting a drive does not remove data written earlier in plaintext, so it stays recoverable. Clearing is the expected step for reuse at the same level."
+    },
+    "references_topic": "Sanitization levels (clear, purge, destroy)",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0014",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data states and protection",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which control primarily protects data in transit?",
+    "options": {
+      "A": "Self-encrypting drives with full-disk encryption",
+      "B": "Transport Layer Security (TLS)",
+      "C": "Database field tokenization",
+      "D": "Hardware secure enclaves"
+    },
+    "answer": "B",
+    "explanation": "TLS encrypts and authenticates data as it moves across a network.",
+    "distractor_rationales": {
+      "A": "Full-disk encryption protects data at rest on the drive.",
+      "C": "Tokenization protects stored values by replacing them with tokens.",
+      "D": "Secure enclaves protect data in use while it is being processed."
+    },
+    "references_topic": "Protecting data in transit",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0015",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset inventory and ownership",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company's cloud account contains hundreds of storage buckets. Public access to them is already blocked. For half of the buckets, nobody knows who is responsible or what is inside. What should the security manager do FIRST?",
+    "options": {
+      "A": "Label each bucket with a classification for its contents",
+      "B": "Set an expiry rule that deletes buckets nobody has used",
+      "C": "List what each bucket holds and name an owner for it",
+      "D": "Limit access to the buckets to the security team for now"
+    },
+    "answer": "C",
+    "explanation": "Ownership establishes accountability. The company first has to know what exists, what it holds, and who answers for it. An owner can then decide classification, access, and retention. Labels chosen before that have nobody behind them. Expiry rules could delete records the business must keep, and cutting off access could stop applications that use the buckets.",
+    "distractor_rationales": {
+      "A": "Wrong order: classification matters, but it is the owner's decision, and there is no owner yet.",
+      "B": "Wrong order: clean-up saves money and risk, but unused is not the same as unneeded, and no one has checked.",
+      "D": "Too blunt: public access is already blocked, and this could stop applications without settling who is accountable."
+    },
+    "references_topic": "Asset ownership in cloud environments",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0016",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data classification",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An employee combines several reports, each classified Internal, into a single dataset that reveals the company's complete customer pricing strategy. How should the combined dataset be classified?",
+    "options": {
+      "A": "Internal, since every source report is classified as Internal",
+      "B": "Restricted, since aggregated data is always the top level",
+      "C": "Unclassified until a data owner reviews the new dataset",
+      "D": "By the impact of the combined data, possibly higher"
+    },
+    "answer": "D",
+    "explanation": "Aggregation can create information more sensitive than any single part. The combined dataset should be classified by the impact its disclosure would cause, which here is likely higher than Internal.",
+    "distractor_rationales": {
+      "A": "Inheriting the source label ignores the aggregation effect.",
+      "B": "Aggregation can raise the level, but by the actual impact, not automatically to the top.",
+      "C": "Data cannot sit unclassified. It is classified by its impact now, and the owner confirms it."
+    },
+    "references_topic": "Aggregation and classification",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0017",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data retention",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company keeps all customer records indefinitely \"just in case.\" Legal counsel says financial records must be kept for seven years. What is the BEST action?",
+    "options": {
+      "A": "Set retention periods by record type and dispose on schedule",
+      "B": "Keep everything indefinitely, because cloud storage is inexpensive",
+      "C": "Keep all records for seven years, matching the longest rule",
+      "D": "Move old records to backup tapes and keep them there"
+    },
+    "answer": "A",
+    "explanation": "Over-retention increases breach impact, legal discovery cost, and privacy exposure. A schedule based on legal and business need, followed by secure disposal, reduces risk and is defensible.",
+    "distractor_rationales": {
+      "B": "Storage cost is not the only cost. Every retained record adds breach and discovery exposure.",
+      "C": "Seven years applies to financial records only. Other record types should follow their own retention periods.",
+      "D": "Records on tape are still retained and still discoverable."
+    },
+    "references_topic": "Retention schedules and defensible disposal",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0018",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset handling and labeling",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Backup tapes containing Confidential data must be moved to an offsite storage facility. Which handling practice is MOST important?",
+    "options": {
+      "A": "Seal the tapes in tamper-evident bags for transport",
+      "B": "Encrypt the tapes and use a bonded courier with tracked custody",
+      "C": "Ship them by the fastest tracked overnight delivery service",
+      "D": "Have the backup administrator drive them to the facility"
+    },
+    "answer": "B",
+    "explanation": "Encryption protects the data if a tape is lost or stolen, and a bonded courier with documented custody provides accountability at every hand-off.",
+    "distractor_rationales": {
+      "A": "Tamper-evident bags show interference but do not protect the data if a tape is lost or stolen.",
+      "C": "Speed and tracking do not protect unencrypted tapes if a package goes missing.",
+      "D": "A trusted employee gives custody, but unencrypted tapes are still exposed if lost on the way."
+    },
+    "references_topic": "Protecting media in transit",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0019",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data roles",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which role is responsible for day-to-day technical protection of data, such as performing backups and maintaining access controls as directed by the owner?",
+    "options": {
+      "A": "Data subject",
+      "B": "Data controller",
+      "C": "Data custodian",
+      "D": "Data steward"
+    },
+    "answer": "C",
+    "explanation": "Custodians implement and operate the protections that owners decide on, including backups, storage, and access control configuration.",
+    "distractor_rationales": {
+      "A": "The data subject is the individual the data describes.",
+      "B": "A controller decides the purposes and means of processing personal data.",
+      "D": "A data steward focuses on data quality, definitions, and governance rather than technical protection."
+    },
+    "references_topic": "Data custodian role",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0020",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "DLP, DRM, and CASB",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "DLP software on company laptops now blocks any file that contains a nine-digit number, to protect national ID numbers. In the first week, most of the blocked files held only part numbers, and work is delayed in every department. What should the security team do FIRST?",
+    "options": {
+      "A": "Keep blocking, and exempt the departments that complain",
+      "B": "Keep blocking, and train staff on what the rule covers",
+      "C": "Move the same blocking rule from laptops to the network",
+      "D": "Set the rule to alert only, and refine what it matches"
+    },
+    "answer": "D",
+    "explanation": "The rule is matching the wrong files, so the rule needs work. Running it in alert-only mode lets business continue while the team studies real matches and adds context, such as nearby keywords or number checks. Blocking can return once false alarms are rare. Exemptions would remove protection from most of the company, and training cannot make a part number look different to the software.",
+    "distractor_rationales": {
+      "A": "Too wide: exceptions suit a few special cases, but here every department is affected.",
+      "B": "Wrong problem: staff may understand the rule well, but it would still block their part numbers.",
+      "C": "Same flaw elsewhere: the network rule would match the same part numbers, and laptops would lose coverage."
+    },
+    "references_topic": "Tuning DLP policies",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0021",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data states and protection",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A healthcare startup wants analysts to follow individual patients' records over time for research without exposing patient identities. Which approach BEST reduces privacy risk while preserving analytical value?",
+    "options": {
+      "A": "Pseudonymize records and keep re-identification keys separate",
+      "B": "Give analysts full patient records under a signed NDA",
+      "C": "Encrypt the database at rest with strong keys",
+      "D": "Release aggregate statistics only, with no record-level patient data"
+    },
+    "answer": "A",
+    "explanation": "Pseudonymization replaces direct identifiers with tokens while keeping records linkable for analysis. Re-identification keys are held separately under strict access control.",
+    "distractor_rationales": {
+      "B": "An NDA still exposes identities that the analysis does not need.",
+      "C": "Encryption at rest does not stop authorized analysts from seeing identities.",
+      "D": "Aggregates protect identities but cannot follow individual patients over time, so the research cannot be done."
+    },
+    "references_topic": "Pseudonymization",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0022",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Scoping, tailoring, and baselines",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "An organization adopts an industry control baseline. One required control, hardware tokens for all remote access, is infeasible for a group of field technicians. What should the security manager do?",
+    "options": {
+      "A": "Remove the control from the baseline for all users company-wide",
+      "B": "Document a compensating control that meets the intent",
+      "C": "Formally accept the risk for the technicians with no added control",
+      "D": "Block remote access for the technicians until tokens are feasible"
+    },
+    "answer": "B",
+    "explanation": "Tailoring allows a documented, approved compensating control that meets the original control's intent, such as another phishing-resistant authenticator, for the affected group only.",
+    "distractor_rationales": {
+      "A": "Removing the control for everyone weakens protection far beyond the affected group.",
+      "C": "Acceptance without any compensating control leaves the intent of the requirement unmet.",
+      "D": "Blocking access stops the technicians from working when a compensating control would suffice."
+    },
+    "references_topic": "Tailoring with compensating controls",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0023",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "End-of-life assets",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company is decommissioning a leased storage array that held regulated financial data, and the array will be returned to the leasing company. What is the BEST approach?",
+    "options": {
+      "A": "Reformat the array's volumes before returning it",
+      "B": "Return it as-is, since the lessor promises to wipe the drives",
+      "C": "Purge the drives before returning it, and certify the result",
+      "D": "Overwrite each volume once with the array's own format tool"
+    },
+    "answer": "C",
+    "explanation": "The media is leaving the organization's control, so it must be purged (for example by verified cryptographic erase) or the drives retained, with a documented certificate of sanitization.",
+    "distractor_rationales": {
+      "A": "Reformatting is not a recognized sanitization method and leaves the data recoverable.",
+      "B": "A third party's promise does not transfer the organization's accountability, and it provides no verification.",
+      "D": "A format or single overwrite is generally only a clear. Regulated data leaving the company's control needs purge plus a certificate."
+    },
+    "references_topic": "Decommissioning leased storage",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0024",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data classification",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An insurer's classification scheme has four levels. An auditor finds that 80% of documents are labeled Restricted, the highest level, and staff routinely bypass controls to share them. What is the MOST likely root cause, and the best fix?",
+    "options": {
+      "A": "Too few classification levels; add three more levels to the scheme",
+      "B": "Weak enforcement; add DLP blocking for Restricted documents",
+      "C": "Too many users; restrict Restricted access to managers only",
+      "D": "Over-classification; train owners on criteria and fix defaults"
+    },
+    "answer": "D",
+    "explanation": "When most documents are labeled at the highest level, controls become so burdensome that people route around them. Classify by impact, set sensible default labels, and review existing labels.",
+    "distractor_rationales": {
+      "A": "More levels add complexity without fixing the mislabeling.",
+      "B": "More blocking makes the bypassing worse. The cause is that most documents should not be Restricted at all.",
+      "C": "Narrowing access treats the symptom. The scheme is being misapplied, so owners need clear criteria."
+    },
+    "references_topic": "Over-classification",
+    "version": "0.2"
+  },
+  {
+    "id": "D2-0025",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "DLP, DRM, and CASB",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "An architecture firm must share design documents with external partners and wants to be able to revoke access when projects end, even for copies partners have already downloaded. Which technology BEST meets this requirement?",
+    "options": {
+      "A": "Digital rights management (DRM)",
+      "B": "A CASB in API mode",
+      "C": "Network DLP at the egress point",
+      "D": "Full-disk encryption on partner laptops"
+    },
+    "answer": "A",
+    "explanation": "DRM (information rights management) attaches usage policy to the file itself, so access can be revoked centrally even after a copy is downloaded.",
+    "distractor_rationales": {
+      "B": "A CASB can govern files in sanctioned cloud apps, but it cannot control copies already downloaded to unmanaged partner devices that carry no embedded policy.",
+      "C": "Network DLP inspects traffic leaving your network. Once a file is shared, it has no further control.",
+      "D": "Encryption of partner laptops protects against device theft, not revocation, and is outside the firm's control."
+    },
+    "references_topic": "Digital rights management",
+    "version": "0.2"
+  }
+]

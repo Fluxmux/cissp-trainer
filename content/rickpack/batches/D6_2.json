@@ -1,0 +1,482 @@
+[
+  {
+    "id": "D6-0011",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Misuse cases and coverage analysis",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is a misuse case in security testing?",
+    "options": {
+      "A": "A user story describing a normal business function",
+      "B": "An attacker's abuse scenario, used to derive security tests",
+      "C": "A test case confirming that a stated security requirement is met",
+      "D": "A regression test written after a bug has been fixed"
+    },
+    "answer": "B",
+    "explanation": "A misuse (abuse) case is the inverse of a use case. It describes hostile actions, often derived from the threat model, and drives negative tests of what the system must not allow.",
+    "distractor_rationales": {
+      "A": "A normal business function is described by a use case.",
+      "C": "That is a positive security test. A misuse case describes how an attacker would abuse the system.",
+      "D": "Regression tests guard against known bugs returning. Misuse cases come from attacker goals."
+    },
+    "references_topic": "Misuse and abuse cases",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0012",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Interface testing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which activity is the BEST example of interface testing?",
+    "options": {
+      "A": "Running an automated scan of the web server's open ports",
+      "B": "Checking user acceptance against the business requirements",
+      "C": "Sending malformed inputs to an API to check validation",
+      "D": "Reading through the source code of the login function"
+    },
+    "answer": "C",
+    "explanation": "Interface testing exercises the points where users or components interact, such as APIs and user interfaces, checking input validation, error handling, and authentication.",
+    "distractor_rationales": {
+      "A": "Port scanning finds exposed services but does not test how an interface handles input.",
+      "B": "Acceptance testing checks business functions, not how interfaces handle malformed input.",
+      "D": "Reading source code is code review."
+    },
+    "references_topic": "Interface testing",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0013",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Breach and attack simulation",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What does a breach and attack simulation (BAS) platform primarily do?",
+    "options": {
+      "A": "Collect logs from all of the hosts into one central console",
+      "B": "Scan hosts and applications for missing patches",
+      "C": "Train employees by sending simulated phishing emails",
+      "D": "Run automated, safe attack techniques to test controls"
+    },
+    "answer": "D",
+    "explanation": "BAS platforms continuously run safe simulations of real attacker techniques and report whether controls detected or blocked each one.",
+    "distractor_rationales": {
+      "A": "Central log collection is a SIEM's job. BAS runs attack techniques to see whether controls catch them.",
+      "B": "Patch scanning is vulnerability assessment. BAS tests whether controls detect and block attack behavior.",
+      "C": "Phishing simulation is an awareness activity, not the core of BAS."
+    },
+    "references_topic": "Breach and attack simulation",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0014",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Penetration testing",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A company gives testers full network diagrams, source code, and credentials so they can test as thoroughly as possible in a short window. What type of test is this?",
+    "options": {
+      "A": "White-box (full knowledge) test",
+      "B": "Black-box (zero-knowledge) test",
+      "C": "Blind test",
+      "D": "Double-blind test"
+    },
+    "answer": "A",
+    "explanation": "In a white-box test, testers receive full knowledge of the environment, which allows thorough coverage in limited time.",
+    "distractor_rationales": {
+      "B": "A black-box tester starts with no inside knowledge.",
+      "C": "In a blind test, testers get only limited information, while defenders know the test is happening.",
+      "D": "In a double-blind test, testers have little information and the defenders are not told about the test."
+    },
+    "references_topic": "White-box testing",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0015",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Vulnerability assessment",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the main advantage of a credentialed vulnerability scan over an uncredentialed one?",
+    "options": {
+      "A": "It can safely exploit the flaws it finds to prove them",
+      "B": "It sees installed software and patch levels from inside the host",
+      "C": "It needs no network access to the hosts it scans",
+      "D": "It shows exactly what an unauthenticated outside attacker would see"
+    },
+    "answer": "B",
+    "explanation": "A credentialed scan logs in to enumerate installed packages, patch levels, and configuration settings, which gives more accurate results with fewer false positives and negatives.",
+    "distractor_rationales": {
+      "A": "Credentialed scanning reads configuration. It does not exploit anything.",
+      "C": "It still connects over the network. The difference is that it logs in to look inside.",
+      "D": "The unauthenticated attacker's view is what an uncredentialed scan shows."
+    },
+    "references_topic": "Credentialed scanning",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0016",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Audits and SOC reports",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A customer's security team wants to read an auditor's tests and results showing that a SaaS vendor's security controls operated effectively over the past year. Which report should the vendor provide?",
+    "options": {
+      "A": "SOC 1 Type II report",
+      "B": "SOC 2 Type I report",
+      "C": "SOC 2 Type II report",
+      "D": "SOC 3 summary report"
+    },
+    "answer": "C",
+    "explanation": "A SOC 2 report covers security and, if chosen, other Trust Services Criteria. Type II tests whether controls operated effectively over a period, often 6 to 12 months, and it lists the tests and their results.",
+    "distractor_rationales": {
+      "A": "SOC 1 covers controls that matter to customers' financial reporting, not security in general.",
+      "B": "Type I gives an opinion on how controls were designed on one date, not on how they operated over a period.",
+      "D": "A SOC 3 report can cover the same period, but it leaves out the detailed tests and results."
+    },
+    "references_topic": "SOC 2 Type II",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0017",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Misuse cases and coverage analysis",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A development team's test suite covers every functional requirement, yet penetration testers keep finding authorization bypasses. What should the test lead add FIRST?",
+    "options": {
+      "A": "More functional test cases for every existing requirement",
+      "B": "Load testing of the busiest application endpoints",
+      "C": "A second penetration testing firm for another opinion",
+      "D": "Misuse cases from the threat model as negative tests"
+    },
+    "answer": "D",
+    "explanation": "Functional tests confirm that intended behavior works. Misuse cases test what must not happen, such as one user reaching another user's data, which is where authorization bypasses hide.",
+    "distractor_rationales": {
+      "A": "More functional tests still check only intended behavior.",
+      "B": "Load testing measures performance, not authorization.",
+      "C": "Another firm would find the same issues late instead of preventing them."
+    },
+    "references_topic": "Misuse cases for negative testing",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0018",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Misuse cases and coverage analysis",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A team reports 95% code coverage from its unit tests and concludes the application is secure. What is the BEST response?",
+    "options": {
+      "A": "Coverage shows code ran, not that security was tested",
+      "B": "Coverage above 90% means the security tests are complete",
+      "C": "Coverage should be raised to 100% to prove security",
+      "D": "Coverage replaces the need for a penetration test"
+    },
+    "answer": "A",
+    "explanation": "Coverage measures which code executed during tests, not whether the tests checked security properties. Tests can run code without asserting anything about authorization, input handling, or other security behavior.",
+    "distractor_rationales": {
+      "B": "Coverage counts executed lines, not whether attacks were tested.",
+      "C": "Even full coverage shows only that code ran, not that it resists abuse.",
+      "D": "High coverage says nothing about how the application behaves under attack."
+    },
+    "references_topic": "Limits of code coverage",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0019",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Breach and attack simulation",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company runs one penetration test per year, but its environment changes weekly. Leadership wants ongoing assurance that detection controls still work. What is the BEST addition?",
+    "options": {
+      "A": "A second annual penetration test from another firm",
+      "B": "Breach and attack simulation running continuously",
+      "C": "Quarterly vulnerability scans of internet-facing hosts",
+      "D": "A tabletop exercise with the incident response team"
+    },
+    "answer": "B",
+    "explanation": "Continuous breach and attack simulation checks, between penetration tests, that detection and prevention controls still catch known techniques as the environment changes.",
+    "distractor_rationales": {
+      "A": "Two tests a year still leave long gaps in a weekly-changing environment.",
+      "C": "Scans find vulnerabilities but do not test whether detection controls fire.",
+      "D": "A tabletop tests people and process, not whether the detection tools still work."
+    },
+    "references_topic": "Continuous control validation",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0020",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Interface testing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "During testing, submitting an unexpected character in a web form returns a full stack trace that reveals the database type and internal file paths. What is the BEST fix?",
+    "options": {
+      "A": "Encrypt the database connection string in the configuration",
+      "B": "Add a WAF rule that blocks that particular character",
+      "C": "Show users a generic error and log details on the server",
+      "D": "Block that character with client-side JavaScript validation"
+    },
+    "answer": "C",
+    "explanation": "Detailed errors leak information attackers can use. Users should see a generic message while details go to server-side logs, and the input handling should be fixed as well.",
+    "distractor_rationales": {
+      "A": "Protecting the connection string is good practice but does not stop error pages leaking details.",
+      "B": "Blocking one character leaves other inputs able to trigger the same verbose errors.",
+      "D": "Client-side checks are easily bypassed, and other inputs could still trigger the leak."
+    },
+    "references_topic": "Secure error handling",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0021",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Log review",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "With limited analyst time, which log source should generally be reviewed MOST closely?",
+    "options": {
+      "A": "Firewall logs of blocked inbound internet traffic",
+      "B": "Antivirus signature update logs from every single workstation",
+      "C": "Web proxy logs for all employee browsing",
+      "D": "Privileged and authentication logs on critical systems"
+    },
+    "answer": "D",
+    "explanation": "Review effort should follow risk. Authentication and privileged activity on critical systems is where attackers operate and where misuse causes the most harm.",
+    "distractor_rationales": {
+      "A": "Blocked inbound traffic is high volume and mostly noise, since it was already stopped.",
+      "B": "Update logs show tool health, not attacker activity.",
+      "C": "Proxy logs are useful but huge. Privileged activity on critical systems carries the most risk per entry."
+    },
+    "references_topic": "Prioritizing log review",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0022",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Vulnerability assessment",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A scan finds 2,000 vulnerabilities, and the team can fix only 100 this month. Which approach BEST prioritizes remediation?",
+    "options": {
+      "A": "Rank by exploitation, severity, exposure, and asset value",
+      "B": "Fix findings by CVSS base score alone, highest first",
+      "C": "Fix whichever findings are the quickest and easiest to patch first",
+      "D": "Fix every finding on the single most important server first"
+    },
+    "answer": "A",
+    "explanation": "Risk-based prioritization considers known exploitation in the wild, severity, exposure such as internet-facing systems, and the criticality of the asset.",
+    "distractor_rationales": {
+      "B": "Base score ignores whether a flaw is being exploited and how exposed the asset is.",
+      "C": "Easy fixes may be low risk while critical exposures remain open.",
+      "D": "Clearing one server's low-risk findings leaves critical exposures elsewhere."
+    },
+    "references_topic": "Risk-based vulnerability prioritization",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0023",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Code review and testing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A team wants a testing approach that instruments the running application during automated functional tests and pinpoints the exact vulnerable line of code with few false positives. Which approach is this?",
+    "options": {
+      "A": "SAST",
+      "B": "IAST",
+      "C": "Fuzzing",
+      "D": "Manual code review"
+    },
+    "answer": "B",
+    "explanation": "Interactive application security testing places an agent inside the running application. It watches real data flows during tests and ties each finding to a code location.",
+    "distractor_rationales": {
+      "A": "SAST analyzes code without runtime context, which tends to produce more false positives.",
+      "C": "Fuzzing finds crashes and anomalies with random or malformed input. It is not an instrumented functional-test approach that reports data-flow vulnerabilities with few false positives.",
+      "D": "Manual review is slow and does not instrument the running application."
+    },
+    "references_topic": "Interactive application security testing",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0024",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Security process data and metrics",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "The CISO wants an indicator that warns the board when the risk of a successful phishing compromise is increasing. Which metric is the BEST key risk indicator?",
+    "options": {
+      "A": "Percentage of staff who completed awareness training",
+      "B": "Number of phishing emails blocked by the email gateway",
+      "C": "Trend in the share of users entering credentials in simulations",
+      "D": "Number of awareness campaigns run each quarter"
+    },
+    "answer": "C",
+    "explanation": "A key risk indicator signals rising exposure. A growing share of users who enter credentials in phishing simulations directly indicates increasing compromise risk.",
+    "distractor_rationales": {
+      "A": "Completion measures activity, not whether people still fall for phishing.",
+      "B": "Blocked volume reflects attacker activity and filter tuning, not user susceptibility.",
+      "D": "Campaign counts measure effort, not risk."
+    },
+    "references_topic": "Key risk indicators",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0025",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Assessment strategy",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company needs assurance that its security program complies with an external standard, in a form that customers and regulators will accept. Which assessment is MOST appropriate?",
+    "options": {
+      "A": "A self-assessment completed by the security team",
+      "B": "An informal review by a peer company",
+      "C": "A vulnerability scan of external systems",
+      "D": "An independent third-party audit against the standard"
+    },
+    "answer": "D",
+    "explanation": "External stakeholders rely on independent, qualified auditors assessing against the standard. Independence is what gives the result credibility.",
+    "distractor_rationales": {
+      "A": "A self-assessment lacks independence.",
+      "B": "An informal peer review is not a recognized assurance mechanism.",
+      "C": "A scan tests technical exposure, not compliance with a standard."
+    },
+    "references_topic": "Third-party audits",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0026",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Penetration testing",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "During an authorized test, a tester discovers credentials that would allow access to a partner company's systems, which are outside the agreed scope. What should the tester do?",
+    "options": {
+      "A": "Stop and report it to the client without using them",
+      "B": "Use the credentials briefly to show the partner's true exposure",
+      "C": "Ignore the credentials, since the partner is out of scope",
+      "D": "Report the credentials directly to the partner company"
+    },
+    "answer": "A",
+    "explanation": "Anything outside scope is unauthorized. The tester should stop, document the finding, and notify the client contact promptly as the rules of engagement require, without using the credentials.",
+    "distractor_rationales": {
+      "B": "Using the credentials would be unauthorized access and possibly illegal.",
+      "C": "Ignoring the finding leaves a serious risk unreported.",
+      "D": "The tester's duty runs to the client. The client decides how to notify the partner."
+    },
+    "references_topic": "Scope limits in penetration testing",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0027",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Log review",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "After a breach, investigators find the attacker deleted the local logs on compromised servers to hide the activity. Which control would BEST have preserved the evidence?",
+    "options": {
+      "A": "Keeping local logs on each server for a much longer retention period",
+      "B": "Forwarding logs in real time to a separate protected store",
+      "C": "File integrity monitoring on the local log files",
+      "D": "Restricting log file permissions to administrators only"
+    },
+    "answer": "B",
+    "explanation": "Logs sent in real time to a separate, access-restricted or write-once store are out of reach of an attacker who controls the source server.",
+    "distractor_rationales": {
+      "A": "Longer local retention does not help if the attacker deletes the files.",
+      "C": "Integrity monitoring can flag the deletion but does not keep a copy of the evidence.",
+      "D": "The attacker had administrative control, so local permissions do not protect the logs."
+    },
+    "references_topic": "Protecting log integrity",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0028",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Audits and SOC reports",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company relies on a SaaS provider's SOC 2 Type II report, which lists complementary user entity controls (CUECs), such as reviewing user access in the application quarterly. What does this mean for the company?",
+    "options": {
+      "A": "The provider performs these controls on the company's behalf",
+      "B": "The listed controls are optional recommendations",
+      "C": "The company must operate those controls itself",
+      "D": "The auditor tested these controls at the company"
+    },
+    "answer": "C",
+    "explanation": "CUECs are controls the provider's control design assumes the customer will perform. If the company does not operate them, the provider's control objectives may not be met for that company.",
+    "distractor_rationales": {
+      "A": "CUECs are the customer's responsibility, not the provider's.",
+      "B": "The provider's controls depend on them, so they are not optional.",
+      "D": "The service auditor tests the provider. CUECs are controls the customer must run itself."
+    },
+    "references_topic": "Complementary user entity controls",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0029",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Reporting and remediation",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A security tester employed by a bank discovers a serious vulnerability in a widely used commercial product during internal testing. The bank's security team and legal counsel already know and have approved external disclosure. What is the MOST appropriate course of action?",
+    "options": {
+      "A": "Publish an advisory without exploit details right away",
+      "B": "Report it only to the bank's own security team",
+      "C": "Share it with peer banks through an industry ISAC first",
+      "D": "Report it privately to the vendor under coordinated disclosure"
+    },
+    "answer": "D",
+    "explanation": "Coordinated disclosure gives the vendor time to fix the flaw before details become public, protecting all users. The tester should follow the bank's policy and apply internal mitigations in the meantime.",
+    "distractor_rationales": {
+      "A": "Publishing before the vendor can fix it exposes every customer.",
+      "B": "The bank's teams already know. The vendor must also be told so it can fix the product for everyone.",
+      "C": "ISACs are trusted sharing communities, but the vendor should be told first so it can prepare a fix before others learn of the flaw."
+    },
+    "references_topic": "Coordinated vulnerability disclosure",
+    "version": "0.2"
+  },
+  {
+    "id": "D6-0030",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Backup and recovery verification",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An order database has a recovery point objective (RPO) of 24 hours, and backups are scheduled nightly. A restore test shows the latest usable backup is three days old because the last two nightly jobs silently wrote empty files. What is the MOST important conclusion?",
+    "options": {
+      "A": "The RPO is not being met; validate and alert on backups",
+      "B": "The RPO is met, because backups are scheduled every night",
+      "C": "The RPO should be relaxed to three days to match reality",
+      "D": "The backup software is faulty and must be replaced"
+    },
+    "answer": "A",
+    "explanation": "The actual recovery point is three days, which violates the 24-hour RPO. Backups need integrity validation and alerting on failures so problems are caught immediately.",
+    "distractor_rationales": {
+      "B": "A schedule is not a successful backup. The usable data is three days old.",
+      "C": "The RPO comes from business requirements and should not be changed to hide a failure.",
+      "D": "The software may need fixing, but the key conclusion is that the RPO is not being met and backups need validation."
+    },
+    "references_topic": "Verifying backups against the RPO",
+    "version": "0.2"
+  }
+]

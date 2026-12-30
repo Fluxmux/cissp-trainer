@@ -1,0 +1,722 @@
+[
+  {
+    "id": "D6-0061",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Assessment strategy",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which activity formally compares an organization's controls against a defined standard and results in an independent opinion?",
+    "options": {
+      "A": "A vulnerability scan of internet-facing servers",
+      "B": "A tabletop exercise for the incident response team",
+      "C": "An audit",
+      "D": "A penetration test of a single web application"
+    },
+    "answer": "C",
+    "explanation": "An audit measures controls against defined criteria, such as a standard or regulation, and produces a formal opinion based on evidence.",
+    "distractor_rationales": {
+      "A": "A vulnerability scan identifies weaknesses but does not assess controls against a standard.",
+      "B": "A tabletop exercise tests plans and people through discussion.",
+      "D": "A penetration test shows whether weaknesses can be exploited."
+    },
+    "references_topic": "Audits versus other assessments",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0062",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Vulnerability assessment",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A vulnerability scanner reports a server as clean, but the server actually has a known exploitable flaw. What is this called?",
+    "options": {
+      "A": "A true positive",
+      "B": "A false positive alert",
+      "C": "A true negative",
+      "D": "A false negative"
+    },
+    "answer": "D",
+    "explanation": "A false negative is a missed finding: the vulnerability exists, but the tool did not report it. False negatives are dangerous because they create false confidence.",
+    "distractor_rationales": {
+      "A": "A true positive is a correctly reported real vulnerability.",
+      "B": "A false positive reports a vulnerability that does not exist.",
+      "C": "A true negative correctly reports that no vulnerability exists."
+    },
+    "references_topic": "False negatives in scanning",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0063",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Penetration testing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "The scope of a penetration test is agreed, and the authorization is signed. Which phase usually comes next?",
+    "options": {
+      "A": "Reconnaissance of the target",
+      "B": "Exploitation of weak points",
+      "C": "Privilege escalation on hosts",
+      "D": "Reporting to the leadership"
+    },
+    "answer": "A",
+    "explanation": "After planning and authorization, testers gather information about the target, such as its addresses, services, and staff. What they learn guides the scanning, exploitation, and later phases.",
+    "distractor_rationales": {
+      "B": "Testers first need to find the targets and their weaknesses.",
+      "C": "Escalation needs a foothold, which testers do not have yet.",
+      "D": "The final report comes at the end, although urgent findings are reported right away."
+    },
+    "references_topic": "Reconnaissance phase",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0064",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Code review and testing",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Automated tools found no issues, but customers discovered they could apply the same discount code twice at checkout. Which technique is MOST likely to catch this kind of flaw before release?",
+    "options": {
+      "A": "Running a DAST scan with authenticated sessions enabled",
+      "B": "Manual code review and testing of the business logic",
+      "C": "A vulnerability scan of the web server's operating system",
+      "D": "A load test that sends thousands of checkout requests at once"
+    },
+    "answer": "B",
+    "explanation": "Business logic flaws depend on understanding what the application should do. Human reviewers and testers who know the rules can spot them; generic automated tools rarely can.",
+    "distractor_rationales": {
+      "A": "Authenticated scanning reaches more pages, but scanners do not understand business rules such as one use per code.",
+      "C": "OS scanning does not examine application rules.",
+      "D": "Load testing measures performance, not logic."
+    },
+    "references_topic": "Manual review for business logic",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0065",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Misuse cases and coverage analysis",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is negative testing?",
+    "options": {
+      "A": "Testing that the application performs well under normal user load",
+      "B": "Testing that features work as the requirements describe",
+      "C": "Testing that the system handles invalid or unexpected input correctly",
+      "D": "Testing that removes features to see what breaks"
+    },
+    "answer": "C",
+    "explanation": "Negative testing supplies bad, unexpected, or malicious input to confirm that the system rejects it safely rather than failing or behaving insecurely.",
+    "distractor_rationales": {
+      "A": "Normal-load testing measures performance and capacity, not how the application handles bad input.",
+      "B": "That is positive testing. Negative testing checks how the system handles invalid or unexpected input.",
+      "D": "Removing features is not a recognized test type. Negative testing feeds bad input."
+    },
+    "references_topic": "Negative testing",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0066",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Interface testing",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "While testing a mobile app's API, a tester sees that the profile endpoint returns every user field, including the password hash, and the app simply hides the fields it does not need. What is the finding?",
+    "options": {
+      "A": "Broken authentication, since the endpoint needs no token",
+      "B": "Insecure transport, since the hash crosses the network",
+      "C": "A client-side bug that the app team should fix in the app",
+      "D": "Excessive data exposure that the server should filter"
+    },
+    "answer": "D",
+    "explanation": "The API sends sensitive data that anyone intercepting or calling it directly can read. The server should return only the fields the client needs.",
+    "distractor_rationales": {
+      "A": "Nothing says the endpoint is unauthenticated. The problem is that it returns too much data.",
+      "B": "Transport security is a separate question. The hash should never be returned at all.",
+      "C": "Hiding fields in the app does not protect them. The server must filter what it returns."
+    },
+    "references_topic": "Excessive data exposure in APIs",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0067",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Security process data and metrics",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What does the metric mean time to detect (MTTD) measure?",
+    "options": {
+      "A": "The average time between an incident starting and the organization noticing it",
+      "B": "The average time to fix a vulnerability after the vendor has released a patch for it",
+      "C": "The average time for a help desk ticket to receive its first response",
+      "D": "The average time a backup takes to complete each night"
+    },
+    "answer": "A",
+    "explanation": "MTTD measures how long attackers operate before being detected. Shorter MTTD limits the damage they can do.",
+    "distractor_rationales": {
+      "B": "Time to fix vulnerabilities is mean time to remediate.",
+      "C": "Ticket response time is a service metric.",
+      "D": "Backup duration is an operational metric."
+    },
+    "references_topic": "Mean time to detect",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0068",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Backup and recovery verification",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "How often should an organization test restoring its critical backups?",
+    "options": {
+      "A": "Once a year, at the same time as the annual DR plan review",
+      "B": "On a regular schedule and after major system changes",
+      "C": "Only when a backup job reports a failure",
+      "D": "After every software update to the backup tool"
+    },
+    "answer": "B",
+    "explanation": "Systems and data change over time, so restores must be tested regularly and after significant changes to confirm backups still work.",
+    "distractor_rationales": {
+      "A": "Once a year leaves long gaps, and major changes between reviews go untested.",
+      "C": "Jobs can report success while producing unusable backups. Testing must be routine.",
+      "D": "Tool updates are one trigger, but testing must also run on a schedule and after system changes."
+    },
+    "references_topic": "Regular restore testing",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0069",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Reporting and remediation",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "Executives will probably read only the first page of a security assessment report. What should that page focus on?",
+    "options": {
+      "A": "How the testers gained access, step by step, for the main findings",
+      "B": "How the scope and the methods were chosen, and which tools were used",
+      "C": "How serious the overall risk is, and which decisions it calls for",
+      "D": "How many findings there are at each severity, compared with last year"
+    },
+    "answer": "C",
+    "explanation": "Executives decide on priorities, money, and people. The summary should tell them in plain language how much risk the business faces, which findings drive it, and what they need to decide. The detail that supports it goes in the body and the appendices.",
+    "distractor_rationales": {
+      "A": "Technical staff need these steps to fix the flaws. Executives need to know what the flaws mean for the business.",
+      "B": "This shows that the work was sound, and it belongs in the body of the report. It does not say what was found.",
+      "D": "Counts are a useful detail, but they do not say what the findings mean for the business or what to do next."
+    },
+    "references_topic": "Executive summaries",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0070",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Assessment strategy",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which factor should MOST determine how often a system is assessed?",
+    "options": {
+      "A": "The date the system was last assessed, oldest first",
+      "B": "The number of findings in the system's last assessment",
+      "C": "The size of the team that supports and maintains the system",
+      "D": "Its risk, based on data sensitivity, exposure, and criticality"
+    },
+    "answer": "D",
+    "explanation": "Assessment effort should follow risk. Internet-facing systems holding sensitive data deserve more frequent assessment than low-risk internal tools.",
+    "distractor_rationales": {
+      "A": "Age alone ignores risk. A high-risk system may need assessing more often.",
+      "B": "Past findings are an input, but frequency should follow the system's overall risk.",
+      "C": "Team size has no bearing on how much risk the system carries."
+    },
+    "references_topic": "Risk-based assessment frequency",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0071",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Vulnerability assessment",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Many laptops belong to remote staff who rarely connect to the corporate network, so network scans miss them. Which approach BEST keeps them assessed?",
+    "options": {
+      "A": "Agent-based scanning that reports results from wherever the laptop is",
+      "B": "Scanning the office network more often during business hours",
+      "C": "Require remote laptops to connect to VPN for a weekly scan",
+      "D": "Scan remote laptops whenever they come in for repair"
+    },
+    "answer": "A",
+    "explanation": "An agent on each device checks it locally and reports results over the internet, so devices are assessed whether or not they are on the corporate network.",
+    "distractor_rationales": {
+      "B": "More frequent office scans still miss laptops that are not there.",
+      "C": "A weekly VPN requirement depends on users connecting and still misses laptops that stay offline.",
+      "D": "Repair visits are rare and random, leaving most laptops unassessed."
+    },
+    "references_topic": "Agent-based scanning",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0072",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Penetration testing",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Senior management has agreed in principle to a penetration test that will include phishing emails and phone calls to employees. HR objects that staff may be punished for failing. No terms for the test have been written yet. What should the test manager do FIRST?",
+    "options": {
+      "A": "Have senior management sign off on the planned test",
+      "B": "Settle how results will be used with HR and counsel",
+      "C": "Brief HR and the managers so that they can support staff",
+      "D": "Limit the test to emails and leave out the phone calls"
+    },
+    "answer": "B",
+    "explanation": "Planning comes before formal approval, and a test of people involves HR and counsel. Settling how results are used answers HR's concern and gives management clear terms to approve. A signature now would authorize a test whose limits nobody has set. Briefing managers risks warning the staff. Dropping the calls narrows the test but leaves the question of punishment open.",
+    "distractor_rationales": {
+      "A": "Right action, wrong sequence: management has agreed in principle, and its formal sign-off should cover terms that have been worked out.",
+      "C": "Undermines the test: word may reach staff, and the concern is still unanswered.",
+      "D": "Point fix: staff could still be punished for clicking on an email."
+    },
+    "references_topic": "Scoping social engineering tests",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0073",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Log review",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "The log volume from a critical database server dropped to zero overnight, although the server is still running. What should the analyst do?",
+    "options": {
+      "A": "Restart the log forwarding agent and close the ticket",
+      "B": "Check the SIEM's license limits before anything else",
+      "C": "Investigate, since logging may have failed or been disabled by an attacker",
+      "D": "Raise the server's logging level to verbose and keep watching"
+    },
+    "answer": "C",
+    "explanation": "A silent log source is itself a warning. It may be a configuration fault or an attacker turning off logging to hide activity.",
+    "distractor_rationales": {
+      "A": "Restarting may restore flow, but it skips finding out whether an attacker disabled logging.",
+      "B": "License limits are one possible cause, but a sudden stop on a critical server must be investigated as possible tampering.",
+      "D": "More verbosity does nothing if logging has been stopped."
+    },
+    "references_topic": "Missing log sources",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0074",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Synthetic transactions and RUM",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "What is a limitation of real user monitoring?",
+    "options": {
+      "A": "It adds heavy load to the servers being monitored",
+      "B": "It requires testers to write scripts for every possible user journey",
+      "C": "It cannot capture errors from mobile browsers",
+      "D": "It sees only paths users take and gives no data when traffic is low"
+    },
+    "answer": "D",
+    "explanation": "RUM depends on real traffic. Rarely used features and quiet periods produce little or no data, which is why synthetic monitoring is used alongside it.",
+    "distractor_rationales": {
+      "A": "Real user monitoring adds little load. Its limit is that it only sees real traffic.",
+      "B": "Scripting journeys is a feature of synthetic monitoring.",
+      "C": "It can capture mobile sessions. It cannot cover paths users never take."
+    },
+    "references_topic": "Limits of real user monitoring",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0075",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Code review and testing",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A team is changing the authentication module of a customer-facing application. Beyond the usual automated scans, what review is BEST?",
+    "options": {
+      "A": "A manual review by a security-trained reviewer before merging",
+      "B": "An extra automated scan with a second scanning tool",
+      "C": "A peer review by any developer on the same team",
+      "D": "A review of the change's unit test results only"
+    },
+    "answer": "A",
+    "explanation": "Security-critical code deserves human review by someone who understands authentication pitfalls, in addition to automated tools, before it ships.",
+    "distractor_rationales": {
+      "B": "Another scanner still misses design and logic flaws in authentication.",
+      "C": "A peer review helps, but authentication changes need a reviewer trained in security.",
+      "D": "Unit test results show the code ran as written, not that it is secure."
+    },
+    "references_topic": "Review for security-critical code",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0076",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Misuse cases and coverage analysis",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "After a release, the team discovers that several security requirements were never tested. What practice BEST prevents this?",
+    "options": {
+      "A": "A security checklist that testers fill in every sprint",
+      "B": "Mapping each security requirement to test cases in a traceability matrix",
+      "C": "A penetration test of the application after each release",
+      "D": "Adding more automated tests of the application's normal functionality"
+    },
+    "answer": "B",
+    "explanation": "A traceability matrix links every requirement to the tests that verify it, so untested requirements are visible before release.",
+    "distractor_rationales": {
+      "A": "A checklist helps, but it does not link each requirement to the test that proves it.",
+      "C": "A penetration test does not map coverage to specific requirements, so untested requirements stay invisible. A traceability matrix does.",
+      "D": "More functional tests do not ensure security requirements are covered."
+    },
+    "references_topic": "Traceability of security requirements",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0077",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Interface testing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An application lets users upload profile pictures. Which test is MOST important for this interface?",
+    "options": {
+      "A": "Checking that uploads are stored on an encrypted volume",
+      "B": "Confirming that large images are resized correctly for display",
+      "C": "Uploading scripts and oversized files to confirm they are rejected",
+      "D": "Confirming that the uploaded pictures appear correctly in the user's profile"
+    },
+    "answer": "C",
+    "explanation": "Upload features are common attack paths. Testing that the server rejects dangerous file types and sizes, and stores files safely, checks the key security controls.",
+    "distractor_rationales": {
+      "A": "Encryption at rest does not stop malicious uploads.",
+      "B": "Resizing is a functional check. The interface's main risk is malicious or oversized files.",
+      "D": "Normal display confirms function, not security."
+    },
+    "references_topic": "Testing file upload interfaces",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0078",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Breach and attack simulation",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "In a breach and attack simulation, the endpoint agent detected each simulated technique, and its own console lists the detections. The SIEM holds no events from the agent, and the SOC received no alerts. What should be fixed FIRST?",
+    "options": {
+      "A": "The SIEM rules that turn the agent's events into alerts",
+      "B": "The SOC alert queue, so that analysts see new alerts sooner",
+      "C": "The agent's settings, so that it also blocks what it detects",
+      "D": "The forwarding of events from the agent to the SIEM"
+    },
+    "answer": "D",
+    "explanation": "Follow the chain from the start. The agent detected the techniques and its console recorded them, but the SIEM received nothing, so the break lies between those two. After the fix, run the simulation again. The rules and the alert queue come later in the chain, and this run did not test them.",
+    "distractor_rationales": {
+      "A": "Rules cannot act on events that never arrive. They may need work once the events do.",
+      "B": "There were no alerts in the queue to see. The break comes earlier.",
+      "C": "Blocking is worth considering, but the SOC still would not know that an attack had happened."
+    },
+    "references_topic": "Validating the detection chain",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0079",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Security process data and metrics",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "How should a CISO BEST present security metrics to executives?",
+    "options": {
+      "A": "Show trends against agreed targets, and explain what they mean for risk",
+      "B": "Show a single month's raw numbers with no comparison or context",
+      "C": "Show as many metrics as possible so that nothing is left out",
+      "D": "Show only the metrics that are improving, to keep the executives' confidence high"
+    },
+    "answer": "A",
+    "explanation": "Executives need direction and meaning: trends against targets, tied to risk, support decisions.",
+    "distractor_rationales": {
+      "B": "Numbers without context do not show whether things are getting better or worse.",
+      "C": "Too many metrics bury the important ones.",
+      "D": "Hiding bad news prevents informed decisions."
+    },
+    "references_topic": "Presenting metrics to executives",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0080",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Backup and recovery verification",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A restore test of the order system recovered all of the data but took three days. The RTO is eight hours, and the business confirmed that figure last month. What should happen next?",
+    "options": {
+      "A": "Record a partial pass, and time the restore again in next year's exercise",
+      "B": "Report the gap to the system owner, and plan a faster restore method",
+      "C": "Ask the business to approve a three-day RTO that matches the result",
+      "D": "Back up the system more often, and then run the restore test again"
+    },
+    "answer": "B",
+    "explanation": "The RTO is a business requirement, so missing it is a failed test even though the data came back. The owner carries the risk and needs to know. Replication or a standby system can shorten recovery, and another timed test shows whether it worked. If that costs too much, the business can choose to accept a longer RTO.",
+    "distractor_rationales": {
+      "A": "The data came back, but recovery took nine times longer than allowed. A year is a long time to leave that gap open.",
+      "C": "The business has just confirmed that it needs eight hours. The RTO follows that need, not the test result.",
+      "D": "More frequent backups reduce how much data is lost, which is the RPO. They do not make the restore faster."
+    },
+    "references_topic": "Reporting RTO gaps from restore tests",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0081",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Reporting and remediation",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Several findings from last year's penetration test appear again in this year's report. What process gap does this MOST likely show?",
+    "options": {
+      "A": "The testers were not experienced enough to find new issues",
+      "B": "The report format was too long for owners to read",
+      "C": "Findings were not tracked to closure and retested",
+      "D": "The scope of this year's test was too broad"
+    },
+    "answer": "C",
+    "explanation": "Recurring findings usually mean remediation was never assigned, completed, or verified. Tracking each finding with an owner and a retest closes the loop.",
+    "distractor_rationales": {
+      "A": "Repeat findings reflect remediation, not tester skill.",
+      "B": "Report length is not the core gap.",
+      "D": "A broad scope does not explain repeat findings."
+    },
+    "references_topic": "Tracking findings to verified closure",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0082",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Audits and SOC reports",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A new cloud vendor can provide only a SOC 2 Type I report, because its service launched three months ago. It would hold moderately sensitive data. What is the BEST approach?",
+    "options": {
+      "A": "Accept it as evidence that the controls operate effectively",
+      "B": "Turn the vendor down until it can provide a Type II report",
+      "C": "Ask the vendor to provide a SOC 1 Type II report instead",
+      "D": "Accept it as evidence of design, and agree on a Type II date"
+    },
+    "answer": "D",
+    "explanation": "A Type I report says that controls were suitably designed on one date. That is useful for a new service, but it does not show that they work over time. Until a Type II report is ready, the customer can ask for other evidence, such as test summaries, and put the date in the contract.",
+    "distractor_rationales": {
+      "A": "Type I gives an opinion on design at one date. It does not test how the controls operate over time.",
+      "B": "This may suit highly sensitive data. Here, other evidence can cover the gap until the Type II report arrives.",
+      "C": "SOC 1 covers controls that matter to financial reporting, so it does not answer questions about security."
+    },
+    "references_topic": "Using a SOC 2 Type I report",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0083",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Assessment strategy",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A regulator is satisfied with an annual audit, but the board wants assurance that key controls are working throughout the year. What is the BEST approach?",
+    "options": {
+      "A": "Automated continuous control monitoring with regular reporting",
+      "B": "Doubling the scope of the annual audit so it covers more controls",
+      "C": "Asking control owners to certify each year that their controls worked",
+      "D": "Hiring a second audit firm to repeat the same annual audit"
+    },
+    "answer": "A",
+    "explanation": "Continuous monitoring tests key controls automatically and frequently, showing failures when they happen rather than once a year.",
+    "distractor_rationales": {
+      "B": "A larger annual audit is still a point-in-time snapshot.",
+      "C": "Self-certification is weak and still annual.",
+      "D": "A second annual audit does not add continuous assurance."
+    },
+    "references_topic": "Continuous control monitoring",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0084",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Penetration testing",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "On day two of a ten-day penetration test, testers gain domain administrator rights through a flaw that any attacker could exploit. What should they do?",
+    "options": {
+      "A": "Keep the finding for the final report so that the test timeline is not disturbed",
+      "B": "Notify the client contact promptly, per the rules of engagement, then continue",
+      "C": "Stop the test, since there is nothing left to test once domain admin is reached",
+      "D": "Fix the flaw themselves so that the client is protected right away"
+    },
+    "answer": "B",
+    "explanation": "Rules of engagement usually require prompt notice of critical findings so the client can act. Testing can then continue toward the agreed objectives.",
+    "distractor_rationales": {
+      "A": "Waiting eight days leaves a critical exposure open.",
+      "C": "Other objectives and attack paths may still need testing.",
+      "D": "Testers should not change production systems outside their authority."
+    },
+    "references_topic": "Reporting critical findings during a test",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0085",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Log review",
+    "difficulty": "hard",
+    "type": "knowledge",
+    "stem": "A breach is discovered 90 days after it began, but the organization keeps logs for only seven days. What should MOST determine the log retention period going forward?",
+    "options": {
+      "A": "The storage capacity of the log server that the team bought last year",
+      "B": "The default retention setting in the SIEM product",
+      "C": "Legal requirements and how long investigations need to look back",
+      "D": "The retention period used by most peer companies"
+    },
+    "answer": "C",
+    "explanation": "Retention should cover legal and regulatory requirements and realistic investigation needs, which often span months because intrusions go undetected for long periods.",
+    "distractor_rationales": {
+      "A": "Storage should be sized to requirements, not the other way around.",
+      "B": "Defaults are arbitrary. Retention should follow legal needs and investigation look-back.",
+      "D": "Peers' choices may not fit this company's legal duties or threats."
+    },
+    "references_topic": "Setting log retention",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0086",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Synthetic transactions and RUM",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A synthetic monitor logs in to the production application every five minutes using a real employee's account with MFA turned off. What is the BEST fix?",
+    "options": {
+      "A": "Keep the employee's account, but change its password every month",
+      "B": "Stop monitoring the login flow and test only public pages",
+      "C": "Turn MFA on and have the employee approve each prompt",
+      "D": "A dedicated, minimally privileged test account with vaulted credentials"
+    },
+    "answer": "D",
+    "explanation": "Monitoring needs its own non-human account, restricted to what the test needs and with its secrets protected. Borrowing a real user's account with MFA disabled creates an easy target.",
+    "distractor_rationales": {
+      "A": "Password changes do not fix the misuse of a real account without MFA.",
+      "B": "The login flow is often the most important thing to monitor.",
+      "C": "Prompting a person every five minutes is unworkable."
+    },
+    "references_topic": "Accounts for synthetic monitoring",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0087",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Breach and attack simulation",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Leadership wants to know whether alerts work on production systems. Security proposes simulated attacks there, and operations fears an outage. What is the BEST way to proceed?",
+    "options": {
+      "A": "Run benign versions in production during windows agreed on in advance",
+      "B": "Run the full set in a test environment that mirrors production",
+      "C": "Review the detection rules against a list of known techniques",
+      "D": "Hire an outside firm to run a red team exercise in production"
+    },
+    "answer": "A",
+    "explanation": "The test has to answer leadership's question without causing harm, and with agreement from the people who run production. Benign versions at agreed times do both. A test environment is safe, but its alerts are not the ones in question. Reviewing the rules shows what should happen, not what does. An outside team brings independence but does nothing about the outage that operations fears.",
+    "distractor_rationales": {
+      "B": "Wrong scope: it is safe but does not show whether production alerts work.",
+      "C": "Paper check: a rule can look right and still fail to raise an alert.",
+      "D": "Ignores the constraint: outside testers can cause an outage too."
+    },
+    "references_topic": "Running simulations safely in production",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0088",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Security process data and metrics",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "The EDR console reports 99% of endpoints protected. An audit finds that 20% of the company's endpoints never appear in the console at all. What is the flaw in the metric?",
+    "options": {
+      "A": "It counts laptops but leaves out servers and virtual machines",
+      "B": "It counts only enrolled endpoints, not every endpoint in the inventory",
+      "C": "It is calculated once a week instead of once every day",
+      "D": "It treats servers and laptops as equally important"
+    },
+    "answer": "B",
+    "explanation": "Coverage must be measured against the full asset inventory. A tool can report only on devices it knows about, so its own numbers overstate coverage.",
+    "distractor_rationales": {
+      "A": "The audit finding is about endpoints missing from the console entirely, not a device type being excluded.",
+      "C": "Frequency is not the problem. The metric ignores endpoints that never enrolled.",
+      "D": "Weighting may matter, but the flaw is the denominator."
+    },
+    "references_topic": "Choosing the right denominator",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0089",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Reporting and remediation",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A penetration test report includes step-by-step exploitation details for unpatched critical systems. How should it be distributed?",
+    "options": {
+      "A": "Shared with all IT staff on an access-controlled site",
+      "B": "Emailed, encrypted, to every business unit head in the company",
+      "C": "Need-to-know sharing, encrypted, with an executive summary for others",
+      "D": "Given to the external auditors with every appendix"
+    },
+    "answer": "C",
+    "explanation": "Detailed reports are a roadmap for attackers until issues are fixed. Limiting and encrypting distribution, while giving others a sanitized summary, balances awareness with protection.",
+    "distractor_rationales": {
+      "A": "Access control helps, but all IT staff is far wider than need to know for exploitation details.",
+      "B": "Encryption protects transit, but most unit heads need only the summary.",
+      "D": "Auditors can receive technical evidence under need-to-know and confidentiality controls, but handing them every appendix without that determination is unnecessary."
+    },
+    "references_topic": "Protecting assessment reports",
+    "version": "0.4"
+  },
+  {
+    "id": "D6-0090",
+    "domain": 6,
+    "domain_name": "Security Assessment and Testing",
+    "subtopic": "Audits and SOC reports",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A critical vendor's SOC 2 Type II report includes exceptions in change management testing. What is the BEST response?",
+    "options": {
+      "A": "Accept the report, since exceptions are common in practice",
+      "B": "Terminate the contract immediately, since any exception at all is unacceptable",
+      "C": "Ask the vendor to explain the exceptions in writing",
+      "D": "Assess their impact on your use, and ask the vendor for remediation plans"
+    },
+    "answer": "D",
+    "explanation": "Exceptions must be evaluated in context. If they affect controls the company relies on, it should follow up with the vendor and consider compensating controls on its side.",
+    "distractor_rationales": {
+      "A": "Exceptions in change management can affect your service. They need assessing, not dismissing.",
+      "B": "Automatic termination is disproportionate without assessment.",
+      "C": "An explanation helps, but you still need to judge the impact and see remediation plans."
+    },
+    "references_topic": "Evaluating SOC report exceptions",
+    "version": "0.4"
+  }
+]

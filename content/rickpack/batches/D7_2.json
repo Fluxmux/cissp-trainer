@@ -1,0 +1,530 @@
+[
+  {
+    "id": "D7-0011",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "SIEM, SOAR, and threat intelligence",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "An attacker used a stolen password on the VPN, then a file server, then a cloud application. Each system logged its part, but no single log looked alarming. Which investment would MOST improve detection of the next such attack?",
+    "options": {
+      "A": "Endpoint agents that stop known malware on servers and laptops",
+      "B": "A platform that correlates events from the separate systems",
+      "C": "An archive that keeps the logs of each system for longer",
+      "D": "A scanner that finds missing patches on servers and applications"
+    },
+    "answer": "B",
+    "explanation": "The deciding fact is that the signs were spread across systems and looked normal one at a time. A security information and event management (SIEM) platform brings the events together and links them into one alert. Keeping logs longer helps a later investigation but still leaves nobody connecting them. When evidence is scattered, choose correlation.",
+    "distractor_rationales": {
+      "A": "The attacker used a stolen password, not malware, so these agents would have had nothing to stop.",
+      "C": "A longer archive helps an investigation afterward, but nothing links the entries while the attack is under way.",
+      "D": "Scanning finds missing patches. It does not notice a valid password in the wrong hands."
+    },
+    "references_topic": "SIEM purpose",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0012",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Configuration management",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "In configuration management, what is a security baseline?",
+    "options": {
+      "A": "The list of approved software products for a system",
+      "B": "A record of every change made to a system over time",
+      "C": "An approved minimum set of security settings for systems",
+      "D": "The first full backup taken after a system is built"
+    },
+    "answer": "C",
+    "explanation": "A security baseline is a documented, approved set of minimum security settings that systems of a given type must meet, which gives a reference for building and auditing them.",
+    "distractor_rationales": {
+      "A": "A list of approved software is an allow list or inventory. A baseline is the approved minimum configuration.",
+      "B": "That is a change log. A baseline is the approved starting configuration.",
+      "D": "A first backup is a recovery artifact."
+    },
+    "references_topic": "Security baselines",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0013",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Foundational security operations",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Besides spreading knowledge so the organization does not depend on one person, what security benefit does job rotation provide?",
+    "options": {
+      "A": "Less need for formal periodic access reviews",
+      "B": "Shorter training time for each individual role",
+      "C": "Reduced need for separation of duties overall",
+      "D": "A chance to spot fraud when someone new takes over"
+    },
+    "answer": "D",
+    "explanation": "When a different person takes over a role, irregularities left by the previous person are more likely to be noticed. Rotation also discourages long-running fraud and collusion.",
+    "distractor_rationales": {
+      "A": "Rotation does not replace access reviews.",
+      "B": "Rotation usually adds training, since more people learn each role.",
+      "C": "Rotation complements separation of duties; it does not replace it."
+    },
+    "references_topic": "Job rotation",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0014",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Resource and media protection",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A company ships backup drives to a recovery site every week. Which control BEST protects the data if a drive is lost in transit?",
+    "options": {
+      "A": "Encrypting the drives before they are shipped",
+      "B": "Tracking each shipment with a signed chain of custody",
+      "C": "Using a bonded courier with tamper-evident packaging",
+      "D": "Shipping two copies by different couriers"
+    },
+    "answer": "A",
+    "explanation": "Encryption keeps the data unreadable to anyone who finds or steals a lost drive.",
+    "distractor_rationales": {
+      "B": "Custody tracking shows who had the drive, but a lost unencrypted drive still exposes the data.",
+      "C": "Bonding compensates for loss or misconduct after the fact. It does not reduce the chance of loss or protect the data on a missing drive.",
+      "D": "Shipping two copies keeps two unencrypted drives in transit, which doubles the exposure of confidential data."
+    },
+    "references_topic": "Encrypting media in transit",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0015",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Patch and vulnerability management",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is a zero-day vulnerability?",
+    "options": {
+      "A": "A flaw that the vendor patches on the same day it is disclosed",
+      "B": "A flaw with no vendor patch available yet",
+      "C": "A flaw found by the vendor's own internal testing",
+      "D": "A flaw in software that has reached end of support"
+    },
+    "answer": "B",
+    "explanation": "A zero-day is a vulnerability that is unknown to the vendor or has no patch available, so defenders have had \"zero days\" to fix it.",
+    "distractor_rationales": {
+      "A": "Same-day patching describes a fast response, not a zero-day.",
+      "C": "A vendor-found, unpatched flaw can also be a zero-day, but the discovery source does not define the term. Zero-day means no patch exists yet.",
+      "D": "End-of-support software normally gets no routine patches, but that does not define a zero-day. A zero-day is a newly found flaw with no fix yet."
+    },
+    "references_topic": "Zero-day vulnerabilities",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0016",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Physical security operations",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A visitor arrives for a meeting in a secure office area. Which procedure is MOST appropriate?",
+    "options": {
+      "A": "Give the visitor a badge and directions to the meeting room",
+      "B": "Have the host meet the visitor without signing them in",
+      "C": "Log the visit, issue a visitor badge, and escort them",
+      "D": "Let the visitor in with any employee who vouches for them"
+    },
+    "answer": "C",
+    "explanation": "Visitors are signed in, given a visibly different temporary badge, and escorted, so their presence is recorded and their movement controlled.",
+    "distractor_rationales": {
+      "A": "A badge without an escort lets the visitor wander the secure area.",
+      "B": "Skipping the log loses the record of who was on site.",
+      "D": "Vouching is not a procedure. Visits must be logged, badged, and escorted."
+    },
+    "references_topic": "Visitor management",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0017",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Incident management",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which incident response activity focuses on identifying what went well, what failed, and how to improve?",
+    "options": {
+      "A": "Containment",
+      "B": "Eradication",
+      "C": "Detection",
+      "D": "Lessons learned"
+    },
+    "answer": "D",
+    "explanation": "The lessons learned review after an incident captures what worked and what did not and feeds improvements back into plans, controls, and training.",
+    "distractor_rationales": {
+      "A": "Containment limits the spread and impact of an incident.",
+      "B": "Eradication removes the cause, such as malware or an attacker's access.",
+      "C": "Detection identifies that an incident is occurring."
+    },
+    "references_topic": "Lessons learned",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0018",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "SIEM, SOAR, and threat intelligence",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Analysts spend hours each day checking 300 phishing reports from employees. Most of the reports match a few known patterns. What is the BEST way to free the analysts' time?",
+    "options": {
+      "A": "Let a playbook close routine cases and pass on the rest",
+      "B": "Rank the reports by risk and check the highest ones first",
+      "C": "Give employees a guide for judging emails before reporting",
+      "D": "Move the reports to a dedicated team with response targets"
+    },
+    "answer": "A",
+    "explanation": "Work that is repetitive and follows known patterns suits automation, and people keep the unclear cases. Ranking by risk puts the queue in a better order, but analysts still check each report by hand. A guide may cut harmless reports, but it also asks employees to rule out real attacks. A dedicated team moves the manual work without removing it.",
+    "distractor_rationales": {
+      "B": "Improves order, not effort: the same reports still need manual checks.",
+      "C": "Weakens detection: employees who misjudge an email will not report it.",
+      "D": "Moves the work: someone still checks the known patterns by hand."
+    },
+    "references_topic": "SOAR playbooks",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0019",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Configuration management",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Monthly audits keep finding servers whose settings no longer match the approved baseline. Administrators must be able to make urgent fixes, and most of them file change tickets, but some settings are changed without one. Which control BEST addresses this?",
+    "options": {
+      "A": "Remove administrators' rights to change server settings",
+      "B": "Automated drift detection that reverts changes with no ticket",
+      "C": "Require peer review of each change ticket before approval",
+      "D": "Run the configuration audits weekly instead of monthly"
+    },
+    "answer": "B",
+    "explanation": "Automated tools compare each server with its approved settings all the time. A change that matches a ticket stays. A change without one raises an alert and is rolled back. An urgent fix needs at least a quick ticket, so that the tool leaves it in place and someone reviews it afterward.",
+    "distractor_rationales": {
+      "A": "Administrators still need to make proper changes, including urgent ones.",
+      "C": "Review improves the tickets, but the changes that cause the drift never had a ticket.",
+      "D": "More frequent audits find drift sooner but still do not correct it."
+    },
+    "references_topic": "Configuration drift",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0020",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Foundational security operations",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company's backup administrator can delete backups and change retention policies with no approval, and ransomware groups increasingly target backups. What is the BEST control?",
+    "options": {
+      "A": "Log every deletion and review the logs each month",
+      "B": "Encrypt all backup sets with a key held by the same administrator",
+      "C": "Require dual approval for deletions and make backups immutable",
+      "D": "Keep a second copy of backups on the same storage system"
+    },
+    "answer": "C",
+    "explanation": "Requiring two approvers (dual control) means one compromised account cannot destroy backups on its own, and immutable storage prevents deletion or alteration during the retention period.",
+    "distractor_rationales": {
+      "A": "Monthly review notices deletion after the backups are gone.",
+      "B": "Encryption does not stop deletion, and the key is held by the same person.",
+      "D": "A second copy on the same system can be deleted by the same administrator or attacker."
+    },
+    "references_topic": "Dual control for backup deletion",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0021",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Patch and vulnerability management",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A vendor releases a patch for a database server that runs on 200 servers supporting critical applications. What is the BEST deployment approach?",
+    "options": {
+      "A": "Deploy the patch to all 200 servers at the same moment",
+      "B": "Wait for the next annual maintenance window",
+      "C": "Let each application owner decide whether to patch",
+      "D": "Test in staging, pilot, then roll out in stages"
+    },
+    "answer": "D",
+    "explanation": "Testing in a staging environment, deploying to a pilot group, and then rolling out in stages with rollback plans balances speed with the risk of a bad patch breaking critical applications.",
+    "distractor_rationales": {
+      "A": "Patching everything at once risks a simultaneous outage if the patch causes problems.",
+      "B": "A year of exposure is far too long.",
+      "C": "Optional patching leads to inconsistent coverage."
+    },
+    "references_topic": "Staged patch deployment",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0022",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "SIEM, SOAR, and threat intelligence",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A threat intelligence feed provides thousands of IP addresses and file hashes each day, but attackers change them constantly. Which use of threat intelligence provides the MOST durable defensive value?",
+    "options": {
+      "A": "Detecting the adversary behaviors (TTPs) behind the indicators",
+      "B": "Permanently blocking every single IP address that appears in the feed",
+      "C": "Sharing the indicators with partner companies every day",
+      "D": "Matching only the file hashes against endpoint telemetry"
+    },
+    "answer": "A",
+    "explanation": "Tactics, techniques, and procedures are costly for attackers to change, so detections built on behavior remain useful long after IP addresses and hashes rotate.",
+    "distractor_rationales": {
+      "B": "IP addresses change and get reused, so permanent blocks cause false positives and quickly go stale.",
+      "C": "Sharing helps others, but the indicators still go stale quickly.",
+      "D": "Hashes change with every build of malware. Behaviors last longer."
+    },
+    "references_topic": "Pyramid of pain",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0023",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Backup and recovery strategies",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company must be able to restore data from each day of the past week, each week of the past month, and each month of the past year. It wants to buy as few tapes as possible. Which approach fits?",
+    "options": {
+      "A": "Daily full backups with each tape kept for twelve months",
+      "B": "Grandfather-father-son rotation of the backup tapes",
+      "C": "Round robin reuse of one set of seven daily backup tapes",
+      "D": "Continuous replication to a second storage array off site"
+    },
+    "answer": "B",
+    "explanation": "Three retention periods and few tapes point to grandfather-father-son rotation: daily tapes are reused each week, weekly tapes each month, and monthly tapes each year. That takes roughly two dozen tapes. Keeping each daily tape for twelve months also meets the restore need but uses hundreds. When retention periods are layered, give each layer its own reuse cycle.",
+    "distractor_rationales": {
+      "A": "This meets the restore need, but it takes hundreds of tapes instead of about two dozen.",
+      "C": "Seven tapes reused in turn cover the past week. The older weekly and monthly copies would be overwritten.",
+      "D": "Replication keeps a current copy. Deletions and errors are copied too, so past dates cannot be restored."
+    },
+    "references_topic": "Grandfather-father-son rotation",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0024",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Physical security operations",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A guard notices an unknown person following an employee through a badge-controlled door without badging in. What should the guard do FIRST?",
+    "options": {
+      "A": "Report the incident to the security operations center for logging",
+      "B": "Review the door camera footage to confirm what happened",
+      "C": "Stop the person politely and verify their authorization",
+      "D": "Notify the employee's manager about the tailgating violation"
+    },
+    "answer": "C",
+    "explanation": "Tailgating must be challenged. The guard verifies who the person is and whether they are authorized, then badges, escorts, or removes them as policy requires.",
+    "distractor_rationales": {
+      "A": "Reporting is required, but it comes after the immediate risk, an unverified person inside, is dealt with.",
+      "B": "Footage helps the later investigation. Meanwhile the person is inside and unverified.",
+      "D": "Addressing the employee's behavior is a follow-up. First verify whether the person inside is authorized."
+    },
+    "references_topic": "Tailgating response",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0025",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Detective and preventive controls",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A retailer's in-store kiosks run a single ordering application but keep getting infected when customers plug in USB devices and run programs. Which control is MOST effective?",
+    "options": {
+      "A": "Antivirus software with fresh signature updates pushed several times daily",
+      "B": "Disabling autorun so USB programs do not start on their own",
+      "C": "Reimaging each kiosk every night from a clean image",
+      "D": "Application allow-listing that permits only the ordering app"
+    },
+    "answer": "D",
+    "explanation": "On a single-purpose device, allow-listing lets only the approved application run, so anything a customer introduces cannot execute. Disabling USB storage adds another layer.",
+    "distractor_rationales": {
+      "A": "Signature-based antivirus misses new or modified malware.",
+      "B": "Customers can still start programs by hand once autorun is off.",
+      "C": "Nightly reimaging cleans up after infections but does not stop them during the day."
+    },
+    "references_topic": "Application allow-listing",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0026",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Incident management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "During a data breach investigation, a reporter calls the SOC asking for details. What should the analyst do?",
+    "options": {
+      "A": "Refer the reporter to the communications contact without comment",
+      "B": "Share the preliminary technical findings in the interest of transparency",
+      "C": "Deny that any incident has occurred",
+      "D": "Confirm the breach but ask the reporter not to name the analyst"
+    },
+    "answer": "A",
+    "explanation": "External communications during an incident are coordinated by authorized spokespeople working with legal and management. Analysts should refer inquiries without comment.",
+    "distractor_rationales": {
+      "B": "Preliminary findings may be wrong and can harm the investigation and legal position.",
+      "C": "A false denial damages credibility and may violate disclosure obligations.",
+      "D": "An analyst is not authorized to confirm anything, anonymously or otherwise."
+    },
+    "references_topic": "Incident communications",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0027",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Backup and recovery strategies",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which RAID level mirrors data across two disks so that either disk can fail without data loss?",
+    "options": {
+      "A": "RAID 0",
+      "B": "RAID 1",
+      "C": "RAID 5",
+      "D": "RAID 6"
+    },
+    "answer": "B",
+    "explanation": "RAID 1 writes identical data to two disks, so the array survives the failure of either one.",
+    "distractor_rationales": {
+      "A": "RAID 0 stripes data with no redundancy, so any disk failure loses data.",
+      "C": "RAID 5 stripes data with distributed parity across three or more disks. It does not mirror.",
+      "D": "RAID 6 uses dual parity across four or more disks. It does not mirror."
+    },
+    "references_topic": "RAID levels",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0028",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "SIEM, SOAR, and threat intelligence",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A SIEM generates 5,000 alerts a day, analysts close 98% of them as false positives, and a real intrusion was missed last month. What should the SOC manager do FIRST?",
+    "options": {
+      "A": "Add more correlation rules to catch additional attack types",
+      "B": "Raise the alert threshold so that fewer alerts are generated",
+      "C": "Tune noisy rules using outcome data and add risk context",
+      "D": "Double the number of analysts on each shift"
+    },
+    "answer": "C",
+    "explanation": "The real problem is alert fatigue. Use outcome data to tune or retire the noisiest rules, and prioritize alerts by asset criticality and threat context so real incidents stand out.",
+    "distractor_rationales": {
+      "A": "Adding rules without tuning the noisy ones already in place adds more alerts to review and does not fix the noise.",
+      "B": "A blanket threshold change may hide real attacks. Tuning should use outcome data.",
+      "D": "More analysts reviewing poor alerts does not improve the signal."
+    },
+    "references_topic": "SIEM alert tuning",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0029",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Patch and vulnerability management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "During a holiday change freeze, a vulnerability in the company's internet-facing VPN appliance is confirmed to be actively exploited in the wild. What should the security manager do?",
+    "options": {
+      "A": "Wait until the change freeze ends in three weeks, then patch",
+      "B": "Block VPN access from outside the country for now",
+      "C": "Patch only the backup VPN appliance during the freeze",
+      "D": "Use the emergency change process to patch or mitigate now"
+    },
+    "answer": "D",
+    "explanation": "An actively exploited flaw on an internet-facing system is urgent. The emergency change process exists for this: expedited approval, rapid patching or vendor mitigation, and a rollback plan.",
+    "distractor_rationales": {
+      "A": "Three weeks of exposure to active exploitation is unacceptable.",
+      "B": "Attackers can use local infrastructure, so the exploited flaw stays reachable.",
+      "C": "The internet-facing primary appliance remains exploitable."
+    },
+    "references_topic": "Emergency patching",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0030",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Logging and monitoring",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An analyst sees a workstation sending thousands of DNS queries an hour for long, random-looking subdomains of one unfamiliar domain. What is the MOST likely activity, and what should be done?",
+    "options": {
+      "A": "DNS tunneling for exfiltration or C2; isolate and investigate",
+      "B": "Normal web browsing that uses a content delivery network",
+      "C": "A misconfigured internal DNS server that needs restarting",
+      "D": "Routine operating system update checks being made by the workstation's agent"
+    },
+    "answer": "A",
+    "explanation": "High volumes of long, high-entropy subdomains under a single domain are a classic sign of DNS tunneling, used for data exfiltration or command and control. The host should be isolated and investigated.",
+    "distractor_rationales": {
+      "B": "Normal browsing does not generate thousands of random subdomains for one domain.",
+      "C": "A server misconfiguration would not make one workstation generate this pattern.",
+      "D": "Update checks go to known vendor domains and do not look like this."
+    },
+    "references_topic": "DNS tunneling detection",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0031",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Configuration management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A cloud team manages hundreds of servers built by hand, and their configurations differ widely. Which approach BEST improves consistency and security at scale?",
+    "options": {
+      "A": "Document every server's current settings in a shared spreadsheet",
+      "B": "Build from version-controlled templates and hardened images",
+      "C": "Run a monthly script that reports differences between servers",
+      "D": "Harden each server by hand using a shared checklist"
+    },
+    "answer": "B",
+    "explanation": "Infrastructure-as-code templates and hardened golden images make builds reproducible, reviewable through version control, and checkable automatically for compliance.",
+    "distractor_rationales": {
+      "A": "A spreadsheet records the inconsistency without fixing it.",
+      "C": "Reporting differences does not fix them, and new servers keep diverging.",
+      "D": "Hand hardening still varies by person and does not scale to hundreds of servers."
+    },
+    "references_topic": "Infrastructure as code",
+    "version": "0.2"
+  },
+  {
+    "id": "D7-0032",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Physical security operations",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A data center access review finds that 40% of people with badge access to the server hall have not entered it in a year and have no job need for access. What should the facility security manager do?",
+    "options": {
+      "A": "Leave access as is, since those people have not entered anyway",
+      "B": "Require those people to re-justify their access next year",
+      "C": "Remove unneeded access and review physical access regularly",
+      "D": "Add a PIN to the server hall reader for everyone"
+    },
+    "answer": "C",
+    "explanation": "Least privilege applies to physical access too. Remove access that has no job need (after confirming with owners) and review physical access on a regular schedule.",
+    "distractor_rationales": {
+      "A": "Unused access is still exposure, for example if a badge is lost or stolen.",
+      "B": "Waiting a year leaves unneeded access in place.",
+      "D": "A PIN strengthens authentication but leaves people with no need still authorized."
+    },
+    "references_topic": "Physical access reviews",
+    "version": "0.2"
+  }
+]

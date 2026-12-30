@@ -1,0 +1,242 @@
+[
+  {
+    "id": "D3-0001",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "Security models",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which security model is primarily concerned with confidentiality and enforces the rules \"no read up\" and \"no write down\"?",
+    "options": {
+      "A": "Bell-LaPadula",
+      "B": "Biba",
+      "C": "Clark-Wilson",
+      "D": "Brewer-Nash"
+    },
+    "answer": "A",
+    "explanation": "Bell-LaPadula is a confidentiality model. Its simple security property (no read up) and star property (no write down) keep information from flowing to lower classification levels.",
+    "distractor_rationales": {
+      "B": "Biba is an integrity model whose rules are the reverse: no read down and no write up.",
+      "C": "Clark-Wilson protects integrity through well-formed transactions and separation of duties, using subject-program-object access triples.",
+      "D": "Brewer-Nash (the Chinese Wall model) prevents conflicts of interest by restricting access based on what a subject has already accessed."
+    },
+    "references_topic": "Bell-LaPadula confidentiality model",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0002",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "Symmetric and asymmetric cryptography",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A team must encrypt large volumes of backup data quickly. Which type of algorithm is BEST suited to the bulk encryption itself?",
+    "options": {
+      "A": "An asymmetric algorithm such as RSA",
+      "B": "A symmetric block cipher such as AES",
+      "C": "A hashing algorithm such as SHA-256",
+      "D": "A key-agreement protocol such as Diffie-Hellman"
+    },
+    "answer": "B",
+    "explanation": "Symmetric ciphers are far faster than asymmetric algorithms and are the standard choice for bulk data. Asymmetric cryptography is typically used to exchange or protect the symmetric key.",
+    "distractor_rationales": {
+      "A": "RSA is slow and limited in how much data it can encrypt directly. It is used for key transport and signatures.",
+      "C": "Hashing is one-way and cannot be decrypted. It supports integrity, not confidentiality.",
+      "D": "Diffie-Hellman establishes a shared secret but does not encrypt data itself."
+    },
+    "references_topic": "Symmetric bulk encryption",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0003",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "Secure design principles",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "When a badge reader at a data center loses its connection to the access control server, the door stays locked and denies entry to everyone except staff with a mechanical override key held by security. Which design principle does this behavior illustrate?",
+    "options": {
+      "A": "Fail open",
+      "B": "Defense in depth",
+      "C": "Fail secure",
+      "D": "Separation of duties"
+    },
+    "answer": "C",
+    "explanation": "A fail-secure (fail-closed) design defaults to a secure state when a component fails, denying access rather than granting it.",
+    "distractor_rationales": {
+      "A": "Fail open would unlock the door on failure, favoring availability over security.",
+      "B": "Defense in depth layers multiple controls. It does not describe how a single control behaves when it fails.",
+      "D": "Separation of duties divides critical tasks among people. It is unrelated to failure behavior."
+    },
+    "references_topic": "Fail-secure design",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0004",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "Zero trust and secure access architecture",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company with a flat internal network suffers a breach in which an attacker moves from a compromised laptop to the finance database. The board asks for an architectural change that removes network location as a basis for trust across the whole environment, not only around finance. What should the security architect recommend as the BEST approach?",
+    "options": {
+      "A": "Adding a second perimeter firewall from a different security vendor",
+      "B": "Segmenting finance systems behind an internal firewall",
+      "C": "Deploying EDR on every laptop and server in the company",
+      "D": "Adopting zero trust with identity-aware, per-request access"
+    },
+    "answer": "D",
+    "explanation": "Zero trust removes trust based on network location. Every request is authenticated and authorized using identity, device posture, and context, and micro-segmentation limits lateral movement between systems.",
+    "distractor_rationales": {
+      "A": "A second perimeter firewall strengthens the edge but leaves the interior flat and implicitly trusted.",
+      "B": "Segmenting the finance systems helps, but it covers only that segment and still trusts whatever sits inside it. Zero trust checks every request everywhere.",
+      "C": "EDR improves detection, but it does not remove the implicit trust that let the attacker move freely."
+    },
+    "references_topic": "Zero trust architecture",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0005",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "Hashing, signatures, and integrity",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Bob receives a digitally signed contract from Alice and wants to verify both its origin and its integrity. Which description matches what Bob's software does?",
+    "options": {
+      "A": "Computes a hash of the contract and verifies it against the signature using Alice's public key",
+      "B": "Decrypts the contract with Bob's private key and compares it with Alice's certificate",
+      "C": "Computes a hash of the contract and verifies it against the signature using Alice's private key",
+      "D": "Verifies the signature using Bob's public key, then checks the certificate's expiration date"
+    },
+    "answer": "A",
+    "explanation": "Alice signs a hash of the contract with her private key, and anyone can verify it with her public key. Bob hashes the contract he received and checks it against the signature using Alice's public key. A match shows the contract is unaltered and came from the holder of Alice's private key, assuming a trusted certificate binds that key to Alice.",
+    "distractor_rationales": {
+      "B": "Signature verification does not use Bob's private key. Decrypting with Bob's key relates to confidentiality, not signatures.",
+      "C": "Bob does not have Alice's private key. If he did, the signature would prove nothing about Alice.",
+      "D": "Bob's own keys play no part in verifying Alice's signature."
+    },
+    "references_topic": "Digital signature verification",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0006",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "Cryptanalytic attacks",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "An attacker measures how long a smart card takes to perform cryptographic operations on many different inputs and uses the variations to infer bits of the private key. What type of attack is this?",
+    "options": {
+      "A": "Brute-force attack",
+      "B": "Timing side-channel attack",
+      "C": "Birthday attack",
+      "D": "Adaptive chosen-ciphertext attack"
+    },
+    "answer": "B",
+    "explanation": "Side-channel attacks exploit physical characteristics of an implementation, such as timing, power draw, or electromagnetic emissions, rather than a mathematical weakness. Timing differences here leak key-dependent information.",
+    "distractor_rationales": {
+      "A": "A brute-force attack tries every possible key. It does not rely on measuring execution time.",
+      "C": "A birthday attack looks for hash collisions using probability. It does not extract keys from hardware behavior.",
+      "D": "Chosen-ciphertext attacks analyze the decryption of attacker-chosen ciphertexts, not physical measurements of the device."
+    },
+    "references_topic": "Timing side-channel attacks",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0007",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "Virtualization, containers, and serverless",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A security review of a container platform finds that several production containers run as root and mount the host's container runtime socket. What is the PRIMARY risk of this configuration?",
+    "options": {
+      "A": "Containers will consume excessive memory and cause denial of service",
+      "B": "Container images may contain unpatched base layers",
+      "C": "A compromised container could take over the host and its neighbors",
+      "D": "Network policies between containers will not apply"
+    },
+    "answer": "C",
+    "explanation": "Access to the runtime socket lets a container control the runtime itself, for example by launching privileged containers that mount the host file system. Running as root makes an escape even more damaging. Together they break the isolation between container and host.",
+    "distractor_rationales": {
+      "A": "Memory exhaustion is governed by resource limits, not by socket mounts.",
+      "B": "Outdated base layers are a real risk, but root plus the runtime socket gives a compromised container control of the host.",
+      "D": "Network policy gaps matter, but the main risk is a container taking over the host through the socket."
+    },
+    "references_topic": "Container isolation risks",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0008",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "PKI and key management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "The private key for a company's public web server certificate sat in a code repository that was open to the internet for two hours. The repository is private again, and the key has been deleted from it. The available logs show no downloads. What should the security team do FIRST?",
+    "options": {
+      "A": "Search other logs for use of the key before changing it",
+      "B": "Renew the certificate early, and keep the same key pair",
+      "C": "Move the key into a hardware module, and keep using it",
+      "D": "Get a new key pair and certificate, and revoke the old"
+    },
+    "answer": "D",
+    "explanation": "A private key that has been public must be treated as compromised. Quiet logs do not prove that nobody copied it. A new key pair with a new certificate takes the exposed key out of use, and revoking the old certificate tells clients to stop trusting it. Renewing with the same key pair, or moving that key somewhere safer, leaves any stolen copy working. Investigation can continue after that.",
+    "distractor_rationales": {
+      "A": "Wrong order: the search is worth doing, but someone with a copy could impersonate the site in the meantime.",
+      "B": "Same weakness: the certificate would be new, but the exposed key would still be behind it.",
+      "C": "Too late for this key: hardware protects a key from now on, but it cannot recall a copy made earlier."
+    },
+    "references_topic": "Certificate revocation after key compromise",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0009",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "ICS, IoT, and embedded systems",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A vendor releases a patch for a remotely exploitable flaw in the controllers that dose chemicals at a water plant. The plant runs around the clock on active and standby controllers and has a small test bench. What is the BEST course of action?",
+    "options": {
+      "A": "Close remote access now, and patch in a planned outage after validation",
+      "B": "Patch the standby controllers, switch over, and patch the others",
+      "C": "Alert on remote connections, and patch at the yearly shutdown",
+      "D": "Have the vendor patch remotely while plant operators stand by"
+    },
+    "answer": "A",
+    "explanation": "Where equipment affects public safety, life safety leads. Closing remote access cuts the exposure now, and bench tests keep an unproven patch away from chemical dosing. Patching standby units and switching over avoids downtime, but it runs untested code on the live process. Alerts for a year only detect an attack that could already be harming people. A remote install uses the very path that is at risk.",
+    "distractor_rationales": {
+      "B": "Protects uptime ahead of safety: the patch reaches live dosing before it has been tested.",
+      "C": "Detective in place of preventive: the flaw stays reachable until the shutdown.",
+      "D": "Fast but unsafe: it skips testing and relies on the exposed remote path."
+    },
+    "references_topic": "Patching operational technology safely",
+    "version": "0.1"
+  },
+  {
+    "id": "D3-0010",
+    "domain": 3,
+    "domain_name": "Security Architecture and Engineering",
+    "subtopic": "Environmental and physical controls",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company is designing fire suppression for a new data center that will be staffed around the clock. Which option BEST balances equipment protection and personnel safety?",
+    "options": {
+      "A": "A carbon dioxide total-flooding system throughout the server rooms",
+      "B": "A pre-action sprinkler system paired with early-warning smoke detection",
+      "C": "A wet-pipe sprinkler system with heads positioned directly above every rack",
+      "D": "A dry-pipe sprinkler system with standard smoke detectors"
+    },
+    "answer": "B",
+    "explanation": "A pre-action system keeps its pipes dry until a detection event occurs, and in a double-interlock design a sprinkler head must also activate before water flows. That sharply reduces accidental discharge while still providing reliable suppression that is safe for occupants. Early-warning detection lets staff respond before the system discharges.",
+    "distractor_rationales": {
+      "A": "Carbon dioxide flooding displaces oxygen and is lethal in occupied spaces.",
+      "C": "Wet-pipe pipes are always charged with water, so a leak or accidental activation can damage equipment, and heads directly above every rack put the equipment at risk.",
+      "D": "Dry-pipe systems suit unheated spaces that could freeze, and they have no detection interlock, so a damaged head or pipe can still release water. Pre-action adds that second trigger."
+    },
+    "references_topic": "Data center fire suppression selection",
+    "version": "0.1"
+  }
+]

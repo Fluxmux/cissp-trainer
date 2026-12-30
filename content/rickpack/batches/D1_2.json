@@ -1,0 +1,722 @@
+[
+  {
+    "id": "D1-0011",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Legal, regulatory, and contractual compliance",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which category of law primarily governs disputes between private parties, such as a breach of a service contract, where the usual remedy is monetary damages?",
+    "options": {
+      "A": "Civil law",
+      "B": "Criminal law",
+      "C": "Administrative law",
+      "D": "Constitutional law"
+    },
+    "answer": "A",
+    "explanation": "Civil law, which includes contract and tort law, resolves disputes between private parties. Remedies are usually compensatory damages, and the standard of proof is a preponderance of the evidence.",
+    "distractor_rationales": {
+      "B": "Criminal law addresses offenses against society. The government prosecutes, and penalties can include imprisonment.",
+      "C": "Administrative (regulatory) law consists of rules issued by government agencies for the entities they regulate.",
+      "D": "Constitutional law defines the structure of government and fundamental rights. It does not govern private contract disputes."
+    },
+    "references_topic": "Categories of law",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0012",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Intellectual property and licensing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A company wants to protect a proprietary manufacturing process for as long as possible without publicly disclosing how it works. Which form of intellectual property protection fits BEST?",
+    "options": {
+      "A": "Utility patent",
+      "B": "Trade secret",
+      "C": "Copyright",
+      "D": "Trademark"
+    },
+    "answer": "B",
+    "explanation": "A trade secret is protected for as long as it stays secret and the owner takes reasonable measures to protect it, such as NDAs and access controls. No public disclosure is required.",
+    "distractor_rationales": {
+      "A": "A patent requires public disclosure of the invention and expires after a fixed term.",
+      "C": "Copyright protects the expression of ideas, such as text or code, not processes.",
+      "D": "Trademarks protect brand identifiers such as names and logos."
+    },
+    "references_topic": "Trade secret protection",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0013",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Investigation types",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which type of investigation typically requires the highest standard of proof, \"beyond a reasonable doubt\"?",
+    "options": {
+      "A": "Civil",
+      "B": "Administrative",
+      "C": "Criminal",
+      "D": "Regulatory"
+    },
+    "answer": "C",
+    "explanation": "Criminal investigations can lead to prosecution, and a conviction requires proof beyond a reasonable doubt, the highest standard in common legal systems.",
+    "distractor_rationales": {
+      "A": "Civil cases are generally decided on a preponderance of the evidence.",
+      "B": "Administrative investigations are usually internal policy matters and use less formal standards than criminal or civil cases.",
+      "D": "Regulatory investigations vary by regulator, but they rarely require the criminal standard."
+    },
+    "references_topic": "Standards of proof by investigation type",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0014",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Personnel security",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "An accounts payable clerk who can release payments will be dismissed for misconduct at a 3 p.m. meeting with HR. The clerk does not know. When should the clerk's system access be disabled?",
+    "options": {
+      "A": "At the end of the day, once the open payments are handed over",
+      "B": "After the meeting, once HR has the signed dismissal papers",
+      "C": "Right after the meeting, once the manager sends the ticket",
+      "D": "As the meeting begins, just before the news is given"
+    },
+    "answer": "D",
+    "explanation": "When a dismissal is unfriendly, access should end at or just before the moment the person is told. HR and IT agree on the time in advance. Every later choice leaves a period in which an upset employee can still release payments. A handover can be done by colleagues, and paperwork or a ticket can be prepared before the meeting.",
+    "distractor_rationales": {
+      "A": "Continuity ahead of risk: a handover matters, but colleagues can take over the open payments.",
+      "B": "Paperwork ahead of protection: the signature may take time, and access stays open until then.",
+      "C": "Close, but late: even a short wait for a ticket leaves access open after the clerk knows."
+    },
+    "references_topic": "Involuntary termination procedures",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0015",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security awareness, education, and training",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which type of program is BEST described as helping all employees recognize security risks, such as phishing, through short and frequent messages?",
+    "options": {
+      "A": "Security awareness",
+      "B": "Formal security education",
+      "C": "Professional certification",
+      "D": "Role-based technical training"
+    },
+    "answer": "A",
+    "explanation": "Awareness programs aim at the whole workforce. Brief, frequent messages keep attention on security and shape everyday behavior, such as spotting and reporting phishing.",
+    "distractor_rationales": {
+      "B": "Education builds deep understanding of why security works as it does, usually for security professionals over a long period.",
+      "C": "Certification validates an individual professional's knowledge. It is not an organization-wide program.",
+      "D": "Role-based training teaches specific skills for particular jobs, not general risk recognition for everyone."
+    },
+    "references_topic": "Awareness, training, and education",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0016",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Privacy and transborder data flow",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A shop collects email addresses in order to send receipts. Which privacy principle limits its use of those addresses for an unrelated marketing campaign?",
+    "options": {
+      "A": "Data portability",
+      "B": "Purpose limitation",
+      "C": "Storage limitation",
+      "D": "Data rectification"
+    },
+    "answer": "B",
+    "explanation": "Purpose limitation requires that personal data be collected for specified, explicit purposes and not processed in ways incompatible with them.",
+    "distractor_rationales": {
+      "A": "Data portability is an individual's right to receive their data and move it to another provider.",
+      "C": "Storage limitation means keeping personal data no longer than necessary.",
+      "D": "Rectification means correcting personal data that is wrong or out of date."
+    },
+    "references_topic": "Purpose limitation principle",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0017",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security concepts",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "An attacker floods a ticketing website with requests during a concert on-sale, and legitimate customers cannot reach the checkout page. Which security property is MOST directly affected?",
+    "options": {
+      "A": "Confidentiality",
+      "B": "Integrity",
+      "C": "Availability",
+      "D": "Nonrepudiation"
+    },
+    "answer": "C",
+    "explanation": "A flood of requests that keeps legitimate users from the service is a denial of service, which attacks availability.",
+    "distractor_rationales": {
+      "A": "Nothing is disclosed in the scenario, so confidentiality is not the main impact.",
+      "B": "No data is modified, so integrity is not the main impact.",
+      "D": "Nonrepudiation concerns proof of who performed an action. It is not affected by a flood of requests."
+    },
+    "references_topic": "CIA triad",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0018",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Policies, standards, procedures, and guidelines",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A security team writes step-by-step instructions that tell help desk staff exactly how to verify a caller's identity before resetting a password. What type of document is this?",
+    "options": {
+      "A": "Policy",
+      "B": "Guideline",
+      "C": "Baseline",
+      "D": "Procedure"
+    },
+    "answer": "D",
+    "explanation": "A procedure is a mandatory, detailed, step-by-step description of how to perform a specific task.",
+    "distractor_rationales": {
+      "A": "A policy is a high-level statement of management intent, not step-by-step instructions.",
+      "B": "A guideline offers recommendations that staff may adapt. It is not a mandatory sequence of steps.",
+      "C": "A baseline defines a minimum security configuration for systems."
+    },
+    "references_topic": "Procedures",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0019",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk assessment and analysis",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "In risk management terms, what is a vulnerability?",
+    "options": {
+      "A": "A weakness that a threat could exploit",
+      "B": "A potential event or actor that could cause harm to assets",
+      "C": "The likelihood that harm will occur",
+      "D": "The value of an asset to the organization"
+    },
+    "answer": "A",
+    "explanation": "A vulnerability is a weakness or gap in protection. A threat exploits the vulnerability, and risk combines the likelihood and impact of that happening.",
+    "distractor_rationales": {
+      "B": "This describes a threat, not a vulnerability.",
+      "C": "Likelihood is one component of risk, not the weakness itself.",
+      "D": "Asset value feeds into impact estimates. It is not a vulnerability."
+    },
+    "references_topic": "Risk terminology",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0020",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Legal, regulatory, and contractual compliance",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A payment processor will soon have to report breaches to regulators within 72 hours. Counsel has confirmed which breaches and countries the rule covers, and the board has been told. What should the security manager do FIRST?",
+    "options": {
+      "A": "Run a drill that simulates a breach with a 72-hour deadline",
+      "B": "Compare the rule with the way incidents are handled today",
+      "C": "Ask the board to fund monitoring staff for nights and weekends",
+      "D": "Draft the notices and agree on who will review and send them"
+    },
+    "answer": "B",
+    "explanation": "The scope of the rule is settled, so the next step is a gap analysis: set each duty beside the current process and see what is missing. That shows whether staff, notices, or something else needs work. A drill is best run once the process has been updated. A funding request needs the gaps as evidence. Notices are part of the fix, not the way to find the gaps.",
+    "distractor_rationales": {
+      "A": "Right action, wrong sequence: a drill tests a process, and this one has not been updated for the rule.",
+      "C": "Solution before analysis: more staff may be needed, but nothing yet shows that detection is the gap.",
+      "D": "Right action, wrong sequence: notices will be needed, but the comparison shows what else is missing."
+    },
+    "references_topic": "Regulatory gap analysis",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0021",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Privacy and transborder data flow",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A subsidiary in a country with strict data export rules wants to send employee records to an analytics provider abroad. A privacy impact assessment is finished, and the provider passed a security review. The signed processing agreement does not mention sending data abroad. What should the privacy officer do FIRST?",
+    "options": {
+      "A": "Assess how the provider would protect the records in use",
+      "B": "Obtain each employee's written consent to the project",
+      "C": "Add the contract clauses that the regulator has approved",
+      "D": "Remove the names and encrypt the records before they go"
+    },
+    "answer": "C",
+    "explanation": "The export needs a recognized legal basis, and the current agreement does not supply one. Clauses approved by the regulator are a common way to provide it. The provider's protection has already been reviewed. Consent is a weak basis, because employees may not feel free to refuse an employer. Removing names and encrypting lower the risk, but the records can still count as personal data under the export rules.",
+    "distractor_rationales": {
+      "A": "Already done: the provider passed a security review, and good protection is not a legal basis.",
+      "B": "Weak basis: employees may not feel free to refuse, so many regulators do not rely on their consent.",
+      "D": "Technical fix ahead of legality: these steps support a transfer but do not make it lawful."
+    },
+    "references_topic": "Transborder data transfer mechanisms",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0022",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Personnel security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A bank worries that trusted staff in its wire room could be hiding a long-running fraud together. Two people already approve each wire, and daily log reviews have found nothing. Which added control would BEST bring such a fraud to light?",
+    "options": {
+      "A": "New background checks each year for the wire room staff",
+      "B": "A manager's approval for wires above a set amount",
+      "C": "An outside audit of a sample of wires each quarter",
+      "D": "Two weeks of leave a year, with others doing the work"
+    },
+    "answer": "D",
+    "explanation": "A fraud that needs constant attention from insiders tends to surface when someone else does their work. Mandatory leave forces that break. Background checks show a person's past record, not a scheme in progress. A higher approval level is preventive, and insiders can stay below it. An audit sample is a useful detective control, but people who work together can make the paperwork for each wire look correct.",
+    "distractor_rationales": {
+      "A": "Wrong target: checks may reveal past convictions or debts, but not a scheme now under way.",
+      "B": "Preventive, not detective: insiders who know the limit can keep each wire below it.",
+      "C": "Detective, but weaker here: staff who work together can make the records for sampled wires look right."
+    },
+    "references_topic": "Mandatory vacation as a detective control",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0023",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Investigation types",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An employee reports that a coworker has been emailing offensive jokes to colleagues. This violates the acceptable use policy but no law. What type of investigation is MOST appropriate?",
+    "options": {
+      "A": "Administrative",
+      "B": "Criminal",
+      "C": "Civil",
+      "D": "Regulatory"
+    },
+    "answer": "A",
+    "explanation": "A violation of internal policy with no legal dimension is handled as an administrative investigation, typically led by HR and management.",
+    "distractor_rationales": {
+      "B": "No crime has been alleged, so a criminal investigation is not warranted.",
+      "C": "Civil matters involve a legal dispute between parties seeking a remedy, which is not the case here.",
+      "D": "A regulatory investigation involves a government regulator enforcing its rules."
+    },
+    "references_topic": "Administrative investigations",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0024",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Intellectual property and licensing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Developers at a startup copied code from a library under a strong copyleft license into a product that the company sells and installs at client sites. What is the PRIMARY risk?",
+    "options": {
+      "A": "Having to pay damages for each copy that has been sold",
+      "B": "Having to offer customers the source code of the product",
+      "C": "Having to patch flaws in product code that others wrote",
+      "D": "Having to credit the library's authors in every release"
+    },
+    "answer": "B",
+    "explanation": "Strong copyleft allows sale, but it requires that a distributed work built on the code be offered under the same license, source code included. For a proprietary product, that could expose the company's main asset. Damages are possible if the company ignores the license, but the license itself charges no fee. Patching outside code is a duty with any library. Credit is usually required too, and it costs little.",
+    "distractor_rationales": {
+      "A": "Possible, but indirect: damages follow only if the company breaks the license and is taken to court.",
+      "C": "Real, but not special: any outside library has to be tracked and patched.",
+      "D": "Real, but minor: credit is a common license term and costs the company very little."
+    },
+    "references_topic": "Open-source license compliance",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0025",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security awareness, education, and training",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "After the yearly phishing course, fewer employees click on test emails. A month later, the click rate is back where it was. This has happened three years in a row, although anyone who clicks gets coaching on the spot. Which change would BEST keep the rate down?",
+    "options": {
+      "A": "Role-based content and examples of real attacks for each team",
+      "B": "Monthly results for each manager, with a goal for the team",
+      "C": "The same course, cut into short parts and spread over the year",
+      "D": "A graded test at the end, with a second course for low scores"
+    },
+    "answer": "C",
+    "explanation": "The course works, but the effect fades within a month, so the timing is the problem rather than the content. The same material in short parts renews the lesson before it is forgotten. Role-based content makes a course better, but one yearly session still fades. Results and goals tell managers about the problem without teaching anyone. A graded test shows what staff know on the day, not months later.",
+    "distractor_rationales": {
+      "A": "Improves the content, not the timing: a better course once a year would still fade.",
+      "B": "Measures without teaching: goals add pressure, but staff get no reminder of what to look for.",
+      "D": "Measures the wrong moment: staff already do well right after the course."
+    },
+    "references_topic": "Sustaining awareness program effectiveness",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0026",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Business continuity and BIA",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "During a business impact analysis, the online ordering function has a maximum tolerable downtime (MTD) of 12 hours. Verifying data and resuming work after systems are rebuilt takes 4 hours. What is the MAXIMUM recovery time objective (RTO) the team can set?",
+    "options": {
+      "A": "12 hours",
+      "B": "16 hours",
+      "C": "4 hours",
+      "D": "8 hours"
+    },
+    "answer": "D",
+    "explanation": "The RTO plus the work recovery time must fit within the MTD. With an MTD of 12 hours and 4 hours of work recovery, the RTO can be at most 12 - 4 = 8 hours.",
+    "distractor_rationales": {
+      "A": "Setting the RTO equal to the MTD leaves no time for work recovery, so the MTD would be exceeded.",
+      "B": "16 hours adds the work recovery time instead of subtracting it.",
+      "C": "4 hours is the work recovery time, not the maximum RTO."
+    },
+    "references_topic": "MTD, RTO, and WRT relationship",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0027",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk response and control selection",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A risk has an annualized loss expectancy of $5,000 and falls within the documented risk appetite. The one control that would reduce it costs $40,000 a year. No law or contract requires it. What should the risk owner do?",
+    "options": {
+      "A": "Accept the risk, and set a date to look at it again",
+      "B": "Take the risk to the board, and record its decision",
+      "C": "Reduce the risk by manual checks, and track the results",
+      "D": "Transfer the risk to an insurer, and note the limits"
+    },
+    "answer": "A",
+    "explanation": "The risk is within appetite, and the control costs eight times the expected loss. The owner can accept it, with a record and a date to look again. The board set the appetite so that risks like this need not come to it. Manual checks and insurance are valid responses to a risk above appetite, but here they spend effort on a risk the organization is willing to carry.",
+    "distractor_rationales": {
+      "B": "Wrong level: the board has already set the appetite, and this risk falls inside it.",
+      "C": "Effort without need: the checks take staff time to reduce a risk that is already acceptable.",
+      "D": "Valid response, wrong case: transfer suits a risk that the organization does not want to carry."
+    },
+    "references_topic": "Risk acceptance",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0028",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security governance and roles",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which role is ultimately accountable for the protection of an organization's information assets?",
+    "options": {
+      "A": "The chief information security officer",
+      "B": "Senior management",
+      "C": "The IT operations manager",
+      "D": "Each individual data custodian"
+    },
+    "answer": "B",
+    "explanation": "Senior management, including the board and executives, holds ultimate accountability. They can delegate responsibility for security tasks, but not accountability for the outcome.",
+    "distractor_rationales": {
+      "A": "The CISO is responsible for running the security program and answers to senior management.",
+      "C": "IT operations implements controls but is not ultimately accountable.",
+      "D": "Custodians implement protections that others decide on."
+    },
+    "references_topic": "Accountability versus responsibility",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0029",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Supply chain risk management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A small vendor has left a known flaw in a company's payroll integration unpatched for six months, and the company rates the risk as high. The vendor's executives have ignored three escalations, the contract has no security terms, and a move to another vendor would take a year. What should the security manager do FIRST?",
+    "options": {
+      "A": "Assess the vendor again and lower its rating in the register",
+      "B": "Have counsel demand a patch and set a date for legal action",
+      "C": "Restrict what the software can reach and watch its traffic",
+      "D": "Ask senior management to accept the risk until the move"
+    },
+    "answer": "C",
+    "explanation": "The risk is known and high, and the vendor is not going to fix it soon. Compensating controls are within the company's own power and cut the exposure now. A new assessment would confirm what is already known. A legal demand has little behind it when the contract has no security terms. Management may be asked to accept what is left, but only after the risk has been reduced.",
+    "distractor_rationales": {
+      "A": "Repeats a finished step: the risk is already rated high, and a new rating protects nothing.",
+      "B": "Weak lever: the contract has no security terms, and payroll stays exposed during the dispute.",
+      "D": "Right action, wrong sequence: management should accept what remains after the exposure has been cut."
+    },
+    "references_topic": "Managing vendor security risk",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0030",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Threat modeling",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "A threat modeling team rates each identified threat on damage potential, reproducibility, exploitability, affected users, and discoverability. Which approach are they using?",
+    "options": {
+      "A": "STRIDE",
+      "B": "PASTA",
+      "C": "Attack trees",
+      "D": "DREAD"
+    },
+    "answer": "D",
+    "explanation": "DREAD scores threats on those five factors to help prioritize which to address first.",
+    "distractor_rationales": {
+      "A": "STRIDE categorizes threats by type. It does not score them on these factors.",
+      "B": "PASTA is a seven-stage, risk-centric threat modeling process, not a five-factor rating.",
+      "C": "Attack trees model the paths an attacker could take to reach a goal."
+    },
+    "references_topic": "DREAD risk rating",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0031",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Professional ethics",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A security analyst is copied by mistake on an email. It shows that a colleague is giving a vendor's confidential prices to a competitor in return for gifts. What should the analyst do FIRST?",
+    "options": {
+      "A": "Hand the message to the compliance office and leave it there",
+      "B": "Hear the colleague's side first, and then report the matter",
+      "C": "Collect the related messages, and then report a full case",
+      "D": "Report the matter to the vendor, whose prices were leaked"
+    },
+    "answer": "A",
+    "explanation": "The analyst already has enough to report, and the compliance office can investigate fairly and keep the evidence safe. Hearing the colleague first seems fair, but it gives a warning and may lead to deleted messages. A fuller case would be useful, but searching mail without authority breaks the rules and can spoil the evidence. The vendor may have to be told, and the company decides that with its counsel.",
+    "distractor_rationales": {
+      "B": "Fair in spirit, but risky: it warns the colleague, who could then delete evidence.",
+      "C": "Wrong role: evidence matters, but only an authorized investigator should gather a colleague's messages.",
+      "D": "Wrong channel: the vendor may need to know, but the company makes that decision."
+    },
+    "references_topic": "Reporting ethical violations",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0032",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Due care and due diligence",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which activity is the BEST example of due diligence?",
+    "options": {
+      "A": "Installing a firewall after a risk assessment recommends one",
+      "B": "Reviewing a vendor's security practices before signing",
+      "C": "Terminating an employee who violated security policy",
+      "D": "Applying a critical patch the day it is released"
+    },
+    "answer": "B",
+    "explanation": "Due diligence is the investigation and research that builds an understanding of risk before a decision, and the ongoing verification afterward. Reviewing a vendor before signing is exactly that.",
+    "distractor_rationales": {
+      "A": "Acting on a recommendation is due care: doing what a prudent organization would do once the risk is known.",
+      "C": "Enforcing policy is an action taken in due care.",
+      "D": "Prompt patching is an example of due care."
+    },
+    "references_topic": "Due diligence",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0033",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk assessment and analysis",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A risk team has two weeks to rank 40 risks for next year's budget. It has no reliable loss records, but the people who run each system are available. Which approach fits BEST?",
+    "options": {
+      "A": "Combine industry loss figures with the value of each system",
+      "B": "Have the auditors rank the risks from their past findings",
+      "C": "Have the system owners rate each risk on an agreed scale",
+      "D": "Model a range of losses, with figures from the insurer"
+    },
+    "answer": "C",
+    "explanation": "With little data, little time, and good access to people who know the systems, a qualitative rating fits best. System owners judge likelihood and impact on the same scales, which is enough to rank 40 risks. Industry and insurer figures look exact but may not reflect this company. Auditors bring an independent view, but their findings cover only what they examined.",
+    "distractor_rationales": {
+      "A": "False precision: losses at other companies may be far from this company's.",
+      "B": "Partial view: past findings show weaknesses in what was audited, not the likelihood and impact of all 40 risks.",
+      "D": "Needs good inputs: a model is only as sound as its figures, and the insurer's describe other companies."
+    },
+    "references_topic": "Qualitative risk analysis",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0034",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security concepts",
+    "difficulty": "hard",
+    "type": "knowledge",
+    "stem": "A software update server signs every update, and devices verify the signature before installing. An attacker who takes over a download mirror cannot get devices to install a modified update. Which properties does the signature check provide?",
+    "options": {
+      "A": "Confidentiality and availability",
+      "B": "Confidentiality and integrity",
+      "C": "Availability and authenticity",
+      "D": "Integrity and authenticity"
+    },
+    "answer": "D",
+    "explanation": "The signature proves the update came from the holder of the signing key (authenticity of origin) and that it was not modified afterward (integrity). It does not encrypt anything.",
+    "distractor_rationales": {
+      "A": "Signatures neither keep content secret nor keep the service available.",
+      "B": "Signing does not encrypt the update, so it provides no confidentiality.",
+      "C": "A compromised mirror could still refuse to serve updates, so availability is not protected."
+    },
+    "references_topic": "Digital signatures and authenticity",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0035",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Legal, regulatory, and contractual compliance",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A cloud HR provider receives a government order for employee records that it stores for a customer. Its contract promises to tell customers about such orders where the law permits. The order does not say whether the customer may be told. What should the provider do FIRST?",
+    "options": {
+      "A": "Have counsel read the order before anyone acts on it",
+      "B": "Tell the customer, as promised, and wait for its reply",
+      "C": "Send only what the order names, and log what was sent",
+      "D": "Ask the authority to send its order to the customer"
+    },
+    "answer": "A",
+    "explanation": "Everything else depends on whether the order is valid, what it covers, and whether it bars notice, so counsel looks at it first. Telling the customer honors the contract only if the law permits it, and that is not yet known. Sending named fields is suitably narrow, but it assumes that the order is valid. Pointing the authority to the customer is a common next step after that check.",
+    "distractor_rationales": {
+      "B": "Right action, wrong sequence: the contract promises notice only where the law permits it.",
+      "C": "Assumes validity: a narrow reply is good practice, but the order has not yet been checked.",
+      "D": "Right action, wrong sequence: many providers do ask this, after counsel has reviewed the order."
+    },
+    "references_topic": "Responding to lawful data requests",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0036",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Privacy and transborder data flow",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A retail chain wants to study how shoppers move through its stores by using cameras. The project has funding, but nobody has decided what to record or which vendor to use. When should the privacy impact assessment (PIA) be done?",
+    "options": {
+      "A": "During a small pilot, so that the real risks can be measured",
+      "B": "While the requirements for the system are still being written",
+      "C": "Once a vendor is chosen, so that its design can be assessed",
+      "D": "Before the launch, and again each time that the system changes"
+    },
+    "answer": "B",
+    "explanation": "A PIA is most useful while its findings can still change what is collected. Here the requirements are open, so choices such as counting people without storing faces cost nothing yet. A pilot already records real shoppers. Once a vendor is chosen, much of the design is fixed. Repeating the assessment after changes is good practice, but a first one just before launch can hardly change the system.",
+    "distractor_rationales": {
+      "A": "Too late to prevent harm: real data helps an assessment, but the pilot already records shoppers.",
+      "C": "Something to assess, but late: once the product is chosen, its design limits what can change.",
+      "D": "Half right: later reviews are good practice, but the first assessment would come after the main choices."
+    },
+    "references_topic": "Privacy impact assessment timing",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0037",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Personnel security",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Contractors from a staffing agency will work for a year on a product that holds customer data. Their accounts have least privilege and are logged. The agency says that its people are vetted but will not say how. What would BEST manage the remaining risk?",
+    "options": {
+      "A": "A nondisclosure agreement with penalties for each person",
+      "B": "Regular access reviews, with quick removal when work ends",
+      "C": "A contract that sets the background checks to be done",
+      "D": "Security training before access, repeated every six months"
+    },
+    "answer": "C",
+    "explanation": "Access is already limited and logged. The open question is who these people are. A contract term that sets the checks, matched to those for employees, turns a vague promise into a duty the company can verify. A nondisclosure agreement and training are worth having, but neither says anything about a person's history. Access reviews keep rights tidy, and those rights are already small.",
+    "distractor_rationales": {
+      "A": "Useful, but a different gap: the agreement creates a duty of secrecy without showing who the person is.",
+      "B": "Covers a risk that is already low: access is limited and logged, but the people are still unknown.",
+      "D": "Wrong risk: training reduces mistakes, but it does not show whether a contractor can be trusted."
+    },
+    "references_topic": "Third-party personnel controls",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0038",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Business continuity and BIA",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company wrote its continuity plan three years ago. Since then, it has moved its main applications to a cloud provider, and most staff now work from home. Management has approved and funded a full revision of the plan. What should the continuity manager do FIRST?",
+    "options": {
+      "A": "Test the old plan in a tabletop exercise with key managers",
+      "B": "Choose a recovery strategy that suits the cloud provider",
+      "C": "Secure recovery times in the contract with the provider",
+      "D": "Ask each department what it could no longer work without"
+    },
+    "answer": "D",
+    "explanation": "The business has changed, so the business impact analysis behind the plan is out of date. Asking departments what they depend on starts its update and shows which functions are critical now. The recovery strategy and the contract terms are then chosen to match. An exercise on the old plan would mostly confirm what is already known: it no longer fits.",
+    "distractor_rationales": {
+      "A": "Right action, wrong sequence: an exercise is worth more after the plan reflects the new setup.",
+      "B": "Right action, wrong sequence: a strategy has to serve needs that have not been reviewed yet.",
+      "C": "Right action, wrong sequence: the company must first know how fast each function has to recover."
+    },
+    "references_topic": "Maintaining the business impact analysis",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0039",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk response and control selection",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An e-commerce site faces an estimated ALE of $120,000 from payment fraud. A fraud-detection service costs $45,000 per year and is expected to cut the ALE to $30,000. Cyber insurance costs $20,000 per year and would reimburse 50% of losses. Based on annual cost-benefit, which option delivers the MOST value?",
+    "options": {
+      "A": "The fraud-detection service, with a net value of $45,000",
+      "B": "Cyber insurance, with a net value of $40,000",
+      "C": "Both together, with a net value of $55,000",
+      "D": "Cyber insurance, because it costs $25,000 less per year to buy"
+    },
+    "answer": "A",
+    "explanation": "Service: ($120,000 - $30,000) - $45,000 = $45,000. Insurance: it cuts expected losses by $60,000 (50% of $120,000) for $20,000, a net of $40,000. The service alone delivers the most value.",
+    "distractor_rationales": {
+      "B": "Insurance nets $40,000, which is less than the service's $45,000.",
+      "C": "Combined, the residual loss is $15,000 (half of $30,000) and the cost is $65,000, so the net value is $120,000 - $15,000 - $65,000 = $40,000, not $55,000.",
+      "D": "A lower price is not the measure. Insurance's net value is $60,000 reimbursed minus $20,000, or $40,000, less than the fraud service's $45,000."
+    },
+    "references_topic": "Comparing risk treatment options",
+    "version": "0.2"
+  },
+  {
+    "id": "D1-0040",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Investigation types",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "An internal investigation into a policy breach finds signs that an employee sold customer data. The evidence is preserved, and the employee is on leave with access suspended. What should the investigation lead do NEXT?",
+    "options": {
+      "A": "Interview the employee with counsel present in the room",
+      "B": "Let counsel decide whether the police should be involved",
+      "C": "Give the evidence to the police, and then inform counsel",
+      "D": "Finish the report, and then ask counsel to review it"
+    },
+    "answer": "B",
+    "explanation": "The matter may now be a crime, and that changes who decides. Counsel weighs whether to refer it and how the inquiry should continue. An interview may still take place, but holding it now could harm a criminal case, even with counsel in the room. Going to the police first takes a decision that is not the lead's to make. Finishing the report first delays that decision.",
+    "distractor_rationales": {
+      "A": "Right action, wrong sequence: an interview may affect a criminal case, so the referral question comes first.",
+      "C": "Wrong role: a referral may follow, but the investigation lead does not decide it alone.",
+      "D": "Wrong sequence: the legal question affects how the rest of the work is done, so it cannot wait for the report."
+    },
+    "references_topic": "Escalating an investigation to criminal",
+    "version": "0.2"
+  }
+]

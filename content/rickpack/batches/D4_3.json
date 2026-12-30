@@ -1,0 +1,770 @@
+[
+  {
+    "id": "D4-0034",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "OSI and TCP/IP models",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which OSI layer establishes, manages, and tears down the dialog between two communicating applications?",
+    "options": {
+      "A": "Transport layer",
+      "B": "Network layer",
+      "C": "Presentation layer",
+      "D": "Session layer"
+    },
+    "answer": "D",
+    "explanation": "The session layer (layer 5) handles dialog control: it sets up, coordinates, and ends the conversation between applications.",
+    "distractor_rationales": {
+      "A": "The transport layer provides end-to-end delivery, segmentation, and flow control, not application dialog control.",
+      "B": "The network layer handles logical addressing and routing between networks.",
+      "C": "The presentation layer handles data formatting, translation, and encryption."
+    },
+    "references_topic": "OSI session layer",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0035",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Applications query a directory server over LDAP on port 389, and bind passwords cross the network in cleartext. Which replacement BEST protects these credentials?",
+    "options": {
+      "A": "LDAP over TLS (LDAPS) on port 636",
+      "B": "LDAP with DIGEST-MD5 on port 389",
+      "C": "LDAP with IP allowlist on port 389",
+      "D": "LDAP with client-hashed passwords"
+    },
+    "answer": "A",
+    "explanation": "LDAPS wraps LDAP in TLS, so bind credentials and query results are encrypted, and the server is authenticated by its certificate. StartTLS, which upgrades a connection on port 389 to TLS, is also a sound choice when the server requires it.",
+    "distractor_rationales": {
+      "B": "DIGEST-MD5 is deprecated and weak. TLS protects the whole session properly.",
+      "C": "Allowlisting limits who can connect, but the passwords still cross the network in cleartext.",
+      "D": "A client-side hash becomes the password itself, so capturing it is just as useful to an attacker."
+    },
+    "references_topic": "LDAP over TLS",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0036",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What does WPA3-Personal use to stop an attacker from capturing a handshake and guessing the passphrase offline?",
+    "options": {
+      "A": "Temporal Key Integrity Protocol",
+      "B": "Simultaneous Authentication of Equals",
+      "C": "Wired Equivalent Privacy shared keys",
+      "D": "MAC address filtering on the access point"
+    },
+    "answer": "B",
+    "explanation": "WPA3-Personal uses Simultaneous Authentication of Equals (SAE), a password-authenticated key exchange. The four-way handshake still follows, but it uses a strong key from SAE, so a captured handshake does not help an attacker guess the passphrase offline.",
+    "distractor_rationales": {
+      "A": "TKIP was an interim fix for WEP used by the original WPA and is now deprecated.",
+      "C": "WEP is broken and far weaker than WPA2.",
+      "D": "MAC filtering is easily bypassed by spoofing and is not a key exchange."
+    },
+    "references_topic": "WPA3 Simultaneous Authentication of Equals",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0037",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A switch suddenly begins sending all traffic out of every port after an attacker floods it with thousands of frames from random source addresses. Which control BEST prevents this?",
+    "options": {
+      "A": "Dynamic ARP inspection on the access ports",
+      "B": "DHCP snooping on the access switches",
+      "C": "Port security that limits MAC addresses per port",
+      "D": "Storm control that limits broadcast traffic per port"
+    },
+    "answer": "C",
+    "explanation": "MAC flooding fills the switch's address table so it fails open and behaves like a hub. Port security caps the number of MAC addresses learned on each port and blocks the flood.",
+    "distractor_rationales": {
+      "A": "DAI stops ARP spoofing, not a flood of random source MAC addresses.",
+      "B": "DHCP snooping protects address assignment, not the MAC table.",
+      "D": "Storm control limits broadcast floods. This attack overflows the MAC table with frames from many random source addresses."
+    },
+    "references_topic": "MAC flooding and port security",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0038",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Transmission media",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "Network cables between two secure floors run through a public stairwell. Which control BEST protects them from tapping?",
+    "options": {
+      "A": "Fiber-optic cable running openly along the stairwell wall",
+      "B": "A camera watching the stairwell around the clock",
+      "C": "Cable labels that do not reveal the destination rooms",
+      "D": "Enclosing the run in locked, inspected conduit"
+    },
+    "answer": "D",
+    "explanation": "Locked conduit that is inspected regularly acts as a protected distribution system. It makes physical access to the cable difficult and makes tampering visible.",
+    "distractor_rationales": {
+      "A": "Fiber is harder to tap but can still be tapped where it is exposed in a public area.",
+      "B": "A camera records tampering but does not prevent it.",
+      "C": "Hiding destinations is obscurity. The cables remain physically exposed."
+    },
+    "references_topic": "Protecting the cabling plant",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0039",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "IP networking and addressing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which IPv4 address belongs to a private range that is not routed on the public internet?",
+    "options": {
+      "A": "172.20.14.9",
+      "B": "172.32.14.9",
+      "C": "8.8.4.4",
+      "D": "193.168.1.10"
+    },
+    "answer": "A",
+    "explanation": "The private ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16.0.0 to 172.31.255.255), and 192.168.0.0/16. The address 172.20.14.9 falls inside 172.16.0.0/12.",
+    "distractor_rationales": {
+      "B": "172.32.0.0 is just outside the 172.16.0.0/12 block, so it is public.",
+      "C": "8.8.4.4 is a public address.",
+      "D": "193.168.x.x is public; only 192.168.0.0/16 is private."
+    },
+    "references_topic": "RFC 1918 private addressing",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0040",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Remote access and VPN",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Two branch office gateways must encrypt traffic between their networks, hiding the internal source and destination addresses of every packet. Which IPsec mode fits?",
+    "options": {
+      "A": "Transport mode with Authentication Header only",
+      "B": "Tunnel mode with Encapsulating Security Payload",
+      "C": "Transport mode with Encapsulating Security Payload",
+      "D": "Tunnel mode with Authentication Header only"
+    },
+    "answer": "B",
+    "explanation": "Tunnel mode encapsulates the whole original packet, including its internal addresses, inside a new packet between the gateways. ESP encrypts it, providing confidentiality.",
+    "distractor_rationales": {
+      "A": "Authentication Header provides integrity but no encryption, and transport mode leaves the original header exposed.",
+      "C": "Transport mode protects only the payload, so the original IP header and internal addresses remain visible.",
+      "D": "Authentication Header does not encrypt, so the inner packet would be readable."
+    },
+    "references_topic": "IPsec tunnel mode",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0041",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Voice, video, and collaboration",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "An organization already encrypts its VoIP media streams. Which protocol choice protects the call setup signaling, including caller identities and dialed numbers?",
+    "options": {
+      "A": "RTP over UDP",
+      "B": "H.323 without encryption",
+      "C": "SIP over TLS",
+      "D": "Plain SIP over UDP"
+    },
+    "answer": "C",
+    "explanation": "SIP over TLS encrypts the signaling channel hop by hop, protecting call setup, caller identities, and dialed numbers, and it authenticates the server (and the client with mutual TLS).",
+    "distractor_rationales": {
+      "A": "RTP carries the media stream, not the signaling, and plain RTP is unencrypted.",
+      "B": "Unencrypted H.323 exposes the same signaling information.",
+      "D": "Plain SIP over UDP sends signaling in cleartext."
+    },
+    "references_topic": "SIP over TLS",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0042",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "An organization wants to enforce acceptable use rules on employee web browsing and log which sites each user visits. Which device BEST meets this need?",
+    "options": {
+      "A": "A load balancer in front of the corporate web servers",
+      "B": "A network tap on the core switch",
+      "C": "A reverse proxy in front of the public website",
+      "D": "A forward web proxy for outbound user traffic"
+    },
+    "answer": "D",
+    "explanation": "A forward proxy sits between internal users and the internet, so it can authenticate users, apply category filtering, and log each request.",
+    "distractor_rationales": {
+      "A": "A load balancer distributes inbound traffic to the organization's own servers.",
+      "B": "A tap copies traffic for monitoring but cannot enforce policy.",
+      "C": "A reverse proxy protects inbound access to the organization's own site, not outbound browsing."
+    },
+    "references_topic": "Forward web proxies",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0043",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A website's CDN ends each visitor's TLS session at its edge servers, then opens a new TLS session to the origin server. Who can read the page content?",
+    "options": {
+      "A": "The visitor, the CDN provider, and the site owner",
+      "B": "The visitor and the site owner, but not the CDN",
+      "C": "The visitor and the CDN, but not the site owner",
+      "D": "Anyone on the path between the CDN and the origin"
+    },
+    "answer": "A",
+    "explanation": "Each TLS session protects its own leg. The edge decrypts the visitor's traffic so that it can cache and inspect it, then encrypts it again for the origin. The CDN provider therefore handles readable data and has to be a trusted party, backed by contract terms. Someone on the network between the two sees encrypted traffic.",
+    "distractor_rationales": {
+      "B": "This would be true if the CDN passed the encrypted traffic through without ending the session.",
+      "C": "The second TLS session ends at the origin server, which belongs to the site owner.",
+      "D": "This would be true if the CDN used plain HTTP to reach the origin. Here that leg uses TLS."
+    },
+    "references_topic": "TLS termination at the edge",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0044",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "IP networking and addressing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A network engineer assigns a /27 subnet to a server segment. How many usable host addresses does it provide?",
+    "options": {
+      "A": "32",
+      "B": "30",
+      "C": "126",
+      "D": "14"
+    },
+    "answer": "B",
+    "explanation": "A /27 leaves 5 host bits, giving 32 addresses. Subtracting the network and broadcast addresses leaves 30 usable hosts.",
+    "distractor_rationales": {
+      "A": "32 is the total address count before removing the network and broadcast addresses.",
+      "C": "126 is the usable count for a /25.",
+      "D": "14 is the usable count for a /28."
+    },
+    "references_topic": "Subnet host counts",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0045",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Attackers in a recent incident moved freely between virtual machines in the same data center VLAN after compromising one web server. Which control would BEST limit this east-west movement?",
+    "options": {
+      "A": "A larger perimeter firewall at the internet edge",
+      "B": "Host intrusion detection agents on the web servers",
+      "C": "Micro-segmentation with per-workload allow rules",
+      "D": "Stronger admin passwords on every virtual machine"
+    },
+    "answer": "C",
+    "explanation": "Micro-segmentation enforces policy between individual workloads, even inside the same VLAN, so a compromised server can reach only the specific services it needs.",
+    "distractor_rationales": {
+      "A": "The perimeter firewall sees north-south traffic, not traffic between servers inside the data center.",
+      "B": "Detection on hosts alerts on movement but does not stop it.",
+      "D": "Better passwords help, but the flat VLAN still lets an attacker reach every VM."
+    },
+    "references_topic": "Micro-segmentation",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0046",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Converged and multilayer protocols",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A storage team moves its SAN to Fibre Channel over Ethernet (FCoE). The security team plans to filter the storage traffic with its existing firewalls, as it does for iSCSI. Why will this plan fail?",
+    "options": {
+      "A": "FCoE traffic is encrypted, so firewalls cannot read it",
+      "B": "FCoE uses changing TCP ports, so firewalls cannot match it",
+      "C": "FCoE needs low delay, so firewalls would slow it too much",
+      "D": "FCoE travels below the IP layer, so firewalls never see it"
+    },
+    "answer": "D",
+    "explanation": "FCoE puts Fibre Channel frames straight into Ethernet frames. There is no IP packet to route or filter, so a firewall that works for iSCSI has nothing to inspect. FCoE is sensitive to delay, but that is not why the plan fails. Protect it with a dedicated VLAN, Fibre Channel zoning, and limits on which ports can join.",
+    "distractor_rationales": {
+      "A": "FCoE does not encrypt traffic by default.",
+      "B": "FCoE does not use TCP at all. iSCSI does, which is why firewalls can filter it.",
+      "C": "FCoE is sensitive to delay, but its frames never reach these firewalls in the first place."
+    },
+    "references_topic": "Fibre Channel over Ethernet",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0047",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Converged and multilayer protocols",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A utility carries DNP3 traffic over IP between its control center and remote substations. Assessors found that any host on the network can send commands to substation devices. What should the utility do FIRST?",
+    "options": {
+      "A": "Allow DNP3 only from the authorized master station, via an industrial firewall",
+      "B": "Encrypt the DNP3 traffic with a VPN between every site and the center",
+      "C": "Deploy an IDS that alerts on unusual or unauthorized DNP3 commands",
+      "D": "Enable DNP3 Secure Authentication on newly installed devices only"
+    },
+    "answer": "A",
+    "explanation": "DNP3 historically has no built-in authentication, so the quickest effective step is to allow commands only from the authorized master station through an industrial firewall that understands the protocol. DNP3 Secure Authentication can follow.",
+    "distractor_rationales": {
+      "B": "A VPN protects the link, but hosts inside the network can still send commands.",
+      "C": "An IDS detects bad commands after they are sent. The first step is to stop unauthorized hosts sending them.",
+      "D": "New devices only leaves every existing substation exposed."
+    },
+    "references_topic": "DNP3 security",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0048",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "An employee plugged a consumer wireless router into an office wall jack to get better coverage. The company wants to refuse unknown devices at the jack, and to learn within minutes if a rogue access point goes on the air. Which pair of controls fits BEST?",
+    "options": {
+      "A": "Port security on switch ports, with wireless intrusion detection",
+      "B": "802.1X on switch ports, with wireless intrusion detection",
+      "C": "802.1X on switch ports, with a wireless survey each month",
+      "D": "802.1X on company Wi-Fi, with wireless intrusion detection"
+    },
+    "answer": "B",
+    "explanation": "With 802.1X, a device must authenticate before the switch port gives it access, so an unknown router gets nothing. Wireless intrusion detection listens all the time and reports a new access point quickly. Port security relies on MAC addresses, which can be copied. A monthly survey is too slow, and 802.1X on Wi-Fi alone leaves the wall jacks open.",
+    "distractor_rationales": {
+      "A": "Port security checks MAC addresses, and many consumer routers can copy the address of an allowed computer.",
+      "C": "The jacks are covered, but a rogue access point could be on the air for weeks before the next survey.",
+      "D": "This checks who joins the company's Wi-Fi. The wall jacks still accept any device."
+    },
+    "references_topic": "Rogue access point detection",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0049",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Executives carry phones on a standalone 5G network. The security team fears that a fake base station could log each phone's permanent identity before sign-on completes. Which protection should the team confirm the carrier has enabled?",
+    "options": {
+      "A": "Mutual authentication between the phone and home network",
+      "B": "Integrity checks on data sent over the radio link",
+      "C": "Concealment of the subscriber ID with a public key",
+      "D": "A separate network slice reserved for executive phones"
+    },
+    "answer": "C",
+    "explanation": "The identity is exposed before sign-on completes, so a control that works later is too late. In 5G the phone can encrypt its permanent identifier with the home network's public key and send only a Subscription Concealed Identifier (SUCI). Mutual authentication would expose a fake network, but it runs after the identifier is sent. Find the moment of exposure, then protect that moment.",
+    "distractor_rationales": {
+      "A": "It proves that the network is genuine, but the phone sends its identifier before this step.",
+      "B": "Integrity checks detect changed data. They hide nothing, and they start after sign-on.",
+      "D": "A slice separates traffic inside the carrier's network. The phone must still identify itself over the air first."
+    },
+    "references_topic": "5G subscriber concealment",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0050",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A remote mining site uses a satellite link for business traffic. Researchers have shown that unencrypted satellite downlinks can be captured with inexpensive receivers. Which control BEST addresses this risk?",
+    "options": {
+      "A": "Using a provider that offers a dedicated transponder",
+      "B": "Directional antennas aimed tightly at the satellite",
+      "C": "Encrypting only the email traffic on the link",
+      "D": "Encrypting all traffic over the link with a VPN"
+    },
+    "answer": "D",
+    "explanation": "Satellite broadcasts cover wide areas, so anyone with a receiver in the footprint may capture them. Encrypting traffic end to end with a VPN keeps intercepted data unreadable.",
+    "distractor_rationales": {
+      "A": "A dedicated transponder still broadcasts the downlink over a wide area in the clear.",
+      "B": "The downlink covers a large footprint, whatever the dish points at.",
+      "C": "Other traffic would still be exposed. All traffic should be encrypted."
+    },
+    "references_topic": "Satellite link interception",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0051",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "SDN, SD-WAN, and virtual networks",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Several orchestration tools call an SDN controller's northbound REST API with one shared static key that grants full rights. What is the BEST improvement?",
+    "options": {
+      "A": "Give each tool its own credential scoped to the calls it needs, and log API use",
+      "B": "Move the shared key out of source code into a protected configuration file on each tool's server",
+      "C": "Rotate the shared key once a year during maintenance",
+      "D": "Allow API calls only from inside the corporate VPN"
+    },
+    "answer": "A",
+    "explanation": "The northbound API can reprogram the whole network. Unique, least-privilege credentials for each tool plus logging provide accountability and limit what any single compromised tool can do.",
+    "distractor_rationales": {
+      "B": "Moving the shared key into a protected file on each server leaves it shared and all-powerful, with no per-tool accountability or least privilege.",
+      "C": "Annual rotation still leaves a single, all-powerful shared secret.",
+      "D": "Network restriction helps, but every tool still shares one all-powerful key with no accountability."
+    },
+    "references_topic": "SDN northbound API security",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0052",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "SDN, SD-WAN, and virtual networks",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which statement about VXLAN overlays is TRUE?",
+    "options": {
+      "A": "VXLAN encrypts tenant traffic with IPsec by default",
+      "B": "VXLAN carries layer 2 frames inside UDP but provides no encryption on its own",
+      "C": "VXLAN limits a data center to 4,094 isolated segments, the same ceiling as standard 802.1Q VLANs",
+      "D": "VXLAN can run only within a single physical switch"
+    },
+    "answer": "B",
+    "explanation": "VXLAN encapsulates layer 2 frames in UDP packets with a 24-bit network identifier. It separates tenants logically but does not encrypt, so IPsec or MACsec is needed when confidentiality matters.",
+    "distractor_rationales": {
+      "A": "VXLAN has no built-in encryption. IPsec or MACsec must be added separately.",
+      "C": "The 4,094 limit applies to 802.1Q VLANs; VXLAN's 24-bit identifier supports about 16 million segments.",
+      "D": "VXLAN is designed to stretch layer 2 across a routed IP underlay, not to stay on one switch."
+    },
+    "references_topic": "VXLAN overlays",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0053",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A contractor's laptop fails the NAC posture check because its antivirus signatures are out of date. What is the BEST action for the NAC to take?",
+    "options": {
+      "A": "Admit the laptop to the production network and send an email to the contractor",
+      "B": "Block the laptop and tell the contractor to call IT",
+      "C": "Place the laptop in a quarantine VLAN that can reach only remediation servers",
+      "D": "Admit the laptop to a guest VLAN with internet access"
+    },
+    "answer": "C",
+    "explanation": "A quarantine VLAN keeps the unhealthy device off production systems while giving it the access it needs to update. It is admitted once it passes the posture check.",
+    "distractor_rationales": {
+      "A": "Admitting a noncompliant device defeats the purpose of posture assessment.",
+      "B": "Blocking with no automatic remediation path wastes time and invites workarounds.",
+      "D": "A guest VLAN is not a controlled remediation path. Guest internet access does not ensure the laptop gets the required updates or is checked before it joins the network."
+    },
+    "references_topic": "NAC quarantine and remediation",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0054",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A monitoring platform polls routers using SNMPv2c with the community string \"public.\" Which change BEST protects the management traffic?",
+    "options": {
+      "A": "Change the community string to a longer random value",
+      "B": "Move SNMP to a nonstandard UDP port",
+      "C": "Allow SNMP write access only from the monitoring server's IP address and keep read access open",
+      "D": "Migrate to SNMPv3 with authentication and privacy enabled"
+    },
+    "answer": "D",
+    "explanation": "SNMPv3 in authPriv mode authenticates each user and encrypts the traffic. SNMPv2c sends its community string in cleartext regardless of how long it is.",
+    "distractor_rationales": {
+      "A": "A longer community string is still sent in cleartext and can be sniffed.",
+      "B": "A nonstandard port is obscurity and does not add authentication or encryption.",
+      "C": "Restricting write sources helps, but SNMPv2c has only a cleartext community string, with no strong authentication, integrity, or encryption."
+    },
+    "references_topic": "SNMPv3",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0055",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Remote access and VPN",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "System administrators currently connect by VPN and then open direct sessions to any production server. What is the BEST way to tighten remote administrative access?",
+    "options": {
+      "A": "Route admin access through a hardened jump host with MFA and recording",
+      "B": "Require MFA on the VPN and keep direct access to every server",
+      "C": "Limit administrator VPN logins to normal business hours only",
+      "D": "Enable detailed session logging on each production server"
+    },
+    "answer": "A",
+    "explanation": "A jump host creates a single, hardened, monitored path for privileged access. Combined with MFA and session recording, it limits exposure and provides accountability.",
+    "distractor_rationales": {
+      "B": "MFA strengthens the VPN, but admins still reach any server directly with no control point or recording.",
+      "C": "Time limits do not narrow what admins can reach once connected.",
+      "D": "Logging on each server is scattered and does not funnel access through one controlled point."
+    },
+    "references_topic": "Jump hosts for administrative access",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0056",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An attacker on an access port sends frames carrying two 802.1Q tags and reaches a VLAN they should not see. Which control BEST prevents this?",
+    "options": {
+      "A": "Enabling DHCP snooping and dynamic ARP inspection on every access switch",
+      "B": "Setting trunk native VLANs to an unused ID and tagging it explicitly",
+      "C": "Port security limiting MAC addresses on access ports",
+      "D": "Disabling all unused ports on the access switches"
+    },
+    "answer": "B",
+    "explanation": "Double tagging works when the attacker's access VLAN matches the trunk's native VLAN. Using an unused native VLAN that is tagged explicitly, and keeping user ports out of the native VLAN, closes the path.",
+    "distractor_rationales": {
+      "A": "DHCP snooping and ARP inspection stop rogue DHCP servers and ARP spoofing, not VLAN hopping.",
+      "C": "Port security stops MAC flooding, not VLAN hopping by double tagging.",
+      "D": "Unused ports are a separate issue. The attacker is on an active port."
+    },
+    "references_topic": "VLAN hopping by double tagging",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0057",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "OSI and TCP/IP models",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "The TCP/IP model's application layer corresponds to which OSI layers?",
+    "options": {
+      "A": "Network, transport, session, and presentation",
+      "B": "Data link and physical",
+      "C": "Session, presentation, and application",
+      "D": "Transport and network"
+    },
+    "answer": "C",
+    "explanation": "The TCP/IP application layer combines the OSI session, presentation, and application layers.",
+    "distractor_rationales": {
+      "A": "The OSI network and transport layers map to the separate TCP/IP internet and transport layers.",
+      "B": "Data link and physical map to the TCP/IP network access or link layer.",
+      "D": "Transport and network map to the TCP/IP transport and internet layers."
+    },
+    "references_topic": "OSI and TCP/IP mapping",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0058",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Ransomware spread across a flat network and has since been contained. Leadership funds a segmentation project. Nobody has a current picture of how the systems depend on each other. What should happen FIRST?",
+    "options": {
+      "A": "Isolate the most critical systems from the rest of the network",
+      "B": "Define the segments and a policy that denies traffic by default",
+      "C": "Assign an owner to each segment and set up change approval",
+      "D": "Record which systems communicate and the reason for each flow"
+    },
+    "answer": "D",
+    "explanation": "The project is at the assessment stage. Until the team knows which systems depend on each other, any boundary is a guess that will either break production or leave gaps. Isolating critical systems is a sound early goal, but it could cut links they need. A default-deny policy needs a list of what to allow. Owners and approvals matter once there are segments to govern.",
+    "distractor_rationales": {
+      "A": "Right action, wrong sequence: isolation may cut links that the critical systems rely on.",
+      "B": "Right action, wrong sequence: default deny needs the list of permitted traffic first.",
+      "C": "Governance too early: there are no segments to own until the flows are known."
+    },
+    "references_topic": "Planning segmentation from traffic flows",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0059",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "IP networking and addressing",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An organization believes it runs IPv4 only, and its IDS inspects only IPv4. A tester sends IPv6 router advertisements and redirects hosts' traffic through their laptop. Which response BEST addresses the exposure?",
+    "options": {
+      "A": "Deploy RA Guard, then monitor IPv6 or disable it where unused",
+      "B": "Add IPv6 signatures to the IDS and change nothing else",
+      "C": "Set static IPv4 default gateway entries on every single host in the office",
+      "D": "Block all IPv6 traffic at the internet-facing firewall only"
+    },
+    "answer": "A",
+    "explanation": "Modern operating systems enable IPv6 by default and accept router advertisements. RA Guard blocks rogue advertisements at the switch port, and IPv6 must either be monitored or disabled where it is not needed.",
+    "distractor_rationales": {
+      "B": "Detection helps, but switches still accept rogue router advertisements.",
+      "C": "The attack uses IPv6, so IPv4 settings do not stop it.",
+      "D": "The rogue advertisements come from inside the LAN, which an edge block does not cover."
+    },
+    "references_topic": "Rogue IPv6 router advertisements",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0060",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "An enterprise uses WPA2-Enterprise with PEAP and password-based inner authentication. Users routinely accept certificate warnings, and a tester captured credentials with a fake access point. What is the BEST long-term fix?",
+    "options": {
+      "A": "Retrain users every quarter to reject certificate warnings",
+      "B": "Move to EAP-TLS with managed device certificates",
+      "C": "Switch to WPA2-Personal with a strong passphrase",
+      "D": "Turn off SSID broadcast for the corporate network"
+    },
+    "answer": "B",
+    "explanation": "EAP-TLS authenticates with certificates on both sides instead of passwords, so there is no reusable credential for a fake access point to capture. Managed configuration also pins the trusted server.",
+    "distractor_rationales": {
+      "A": "Training helps but relies on users making the right choice every time.",
+      "C": "A shared passphrase removes individual accountability and is weaker.",
+      "D": "Hidden SSIDs are still discoverable and do not stop credential capture."
+    },
+    "references_topic": "EAP-TLS for enterprise Wi-Fi",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0061",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An organization runs a public NTP server. Attackers spoof a victim's address and send the server tiny monlist queries, and the victim receives replies hundreds of times larger. The server must keep giving the time to the public. What is the BEST fix?",
+    "options": {
+      "A": "Limit how often one address can send monlist queries",
+      "B": "Answer time requests from the organization's own networks",
+      "C": "Turn off monlist queries and keep answering time requests",
+      "D": "Sign the server's time replies with NTP authentication"
+    },
+    "answer": "C",
+    "explanation": "Amplification needs a small query that triggers a large reply. The monlist query does this. Ordinary time requests do not, because the reply is about the same size as the request. Turning off monlist, or updating to a version without it, removes the amplifier and keeps the public service. A limit makes the attack smaller but leaves the amplifier in place.",
+    "distractor_rationales": {
+      "A": "A limit slows the attack, but each query that gets through still produces a much larger reply.",
+      "B": "This would suit an internal time server. This one must keep serving the public.",
+      "D": "Signing lets a client confirm that a reply is genuine. It does not stop large replies to spoofed queries."
+    },
+    "references_topic": "NTP reflection and amplification",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0062",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Converged and multilayer protocols",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An attacker tunnels SSH inside HTTPS to get through a firewall that allows only outbound TCP 443. What property of layered protocols makes this possible?",
+    "options": {
+      "A": "The firewall's state table expires connections too quickly",
+      "B": "HTTPS uses a different transport protocol than SSH does",
+      "C": "SSH always runs over UDP, which firewalls cannot inspect",
+      "D": "Encapsulation lets any payload ride inside an allowed outer protocol"
+    },
+    "answer": "D",
+    "explanation": "Protocols can be wrapped inside other protocols. A rule based only on port and outer protocol cannot tell what is carried inside, so inspection or proxying is needed to spot the tunnel.",
+    "distractor_rationales": {
+      "A": "State table timeouts do not explain how one protocol hides inside another.",
+      "B": "Both HTTPS and SSH run over TCP.",
+      "C": "SSH normally runs over TCP, and firewalls can inspect UDP."
+    },
+    "references_topic": "Encapsulation and tunneling",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0063",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "After a CDN goes live, users occasionally see another user's account page. What is the BEST fix?",
+    "options": {
+      "A": "Mark logged-in responses as no-store so the CDN never caches them",
+      "B": "Shorten the CDN cache lifetime for all of the site's content to five minutes",
+      "C": "Turn off caching for the whole website at the CDN to be safe",
+      "D": "Add each user's IP address to the CDN cache key for every page"
+    },
+    "answer": "A",
+    "explanation": "The CDN is caching personalized responses and serving them to others. Setting Cache-Control to private or no-store for authenticated pages keeps those responses out of the shared cache and stops the leak.",
+    "distractor_rationales": {
+      "B": "Shorter cache lifetimes reduce but do not eliminate cross-user exposure.",
+      "C": "Disabling all caching works but throws away the CDN's benefit. Only personal responses need excluding.",
+      "D": "Keying the cache on IP address does not tie a response to an authenticated user, fragments the cache, and users behind shared NAT addresses could still see each other's pages."
+    },
+    "references_topic": "Caching of authenticated content",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0064",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Voice, video, and collaboration",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Legal needs outside counsel to work in the company's collaboration platform on one sensitive matter. Other legal matters in the existing channels must stay confidential from the firm. What is the BEST approach?",
+    "options": {
+      "A": "Issue the law firm's staff standard employee accounts through the joiner process",
+      "B": "Grant named guest access to a dedicated workspace with an expiry date and owner reviews",
+      "C": "Federate with the law firm's identity provider and add them to the legal channels",
+      "D": "Share the files through a secure transfer portal with expiring download links"
+    },
+    "answer": "B",
+    "explanation": "Named guest identities provide accountability, a dedicated workspace limits what they can see, and expiry plus owner reviews make sure access ends when the matter does.",
+    "distractor_rationales": {
+      "A": "Employee accounts give outside staff an insider's directory presence and default access, outside the matter's lifecycle.",
+      "C": "Federation is a sound way to authenticate them, but adding them to existing legal channels exposes other matters. Access should cover this matter only.",
+      "D": "A transfer portal protects delivery but moves the work off the platform, losing shared editing, central logging, and owner review."
+    },
+    "references_topic": "External guest access in collaboration platforms",
+    "version": "0.3"
+  },
+  {
+    "id": "D4-0065",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A network IDS sits outside the load balancer that terminates TLS 1.3 for a web application. The IDS missed a SQL injection attack against the application. What is the BEST correction?",
+    "options": {
+      "A": "Add more SQL injection signatures to the existing IDS",
+      "B": "Add a second IDS sensor in the same place beside the first one",
+      "C": "Inspect traffic after TLS is terminated, such as with a WAF there",
+      "D": "Give the IDS the server's private key so that it can decrypt the traffic"
+    },
+    "answer": "C",
+    "explanation": "The IDS sees only encrypted traffic, so signatures cannot match. Inspection must happen where traffic is decrypted, such as a WAF at or behind the load balancer.",
+    "distractor_rationales": {
+      "A": "New signatures still cannot match encrypted payloads.",
+      "B": "A second sensor in the same place sees the same encrypted traffic.",
+      "D": "TLS 1.3 uses a new temporary key for each session (forward secrecy), so the server's private key cannot decrypt captured traffic."
+    },
+    "references_topic": "Inspection placement and TLS",
+    "version": "0.3"
+  }
+]

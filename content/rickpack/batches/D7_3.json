@@ -1,0 +1,794 @@
+[
+  {
+    "id": "D7-0033",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Investigations and evidence",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which rule of evidence prefers the original document over a copy when the content of the document is in dispute?",
+    "options": {
+      "A": "The hearsay rule that governs statements made outside the courtroom",
+      "B": "The exclusionary rule that applies to illegally obtained material",
+      "C": "The best evidence rule",
+      "D": "The chain of custody requirement for physical exhibits"
+    },
+    "answer": "C",
+    "explanation": "The best evidence rule favors original documents over copies or descriptions when the content itself is at issue, because originals are less likely to have been altered.",
+    "distractor_rationales": {
+      "A": "The hearsay rule deals with out-of-court statements offered for their truth.",
+      "B": "The exclusionary rule concerns how evidence was obtained, not originals versus copies.",
+      "D": "Chain of custody documents who handled evidence; it does not prefer originals."
+    },
+    "references_topic": "Best evidence rule",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0034",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Digital forensics",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "An examiner must copy a suspect's hard drive, using a workstation that mounts attached disks automatically. The original may be needed in court. What should the examiner do FIRST?",
+    "options": {
+      "A": "Calculate a hash of the drive from the workstation's desktop",
+      "B": "Attach the drive and copy its user folders to a secure share",
+      "C": "Open the drive and list the files that were changed recently",
+      "D": "Connect the drive through a hardware device that blocks writes to it"
+    },
+    "answer": "D",
+    "explanation": "The workstation would mount the disk and could change timestamps or other data on the original. A write blocker lets the examiner read the drive while stopping those changes. Hashing shows whether the copy matches, but attaching the drive unprotected in order to hash it may already have altered it. Protect the original before reading, measuring, or copying it.",
+    "distractor_rationales": {
+      "A": "Hashing comes next. Attaching the drive without protection may change it before the hash is taken.",
+      "B": "Copying folders misses deleted data, and the unprotected connection may alter the original.",
+      "C": "Opening the drive can change it, and analysis belongs on a copy, not on the original."
+    },
+    "references_topic": "Write blockers",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0035",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Logging and monitoring",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "A manufacturer filters inbound email and web traffic well, yet a partner reports that the company's design files are for sale online. Removable media is blocked, and no alert was raised. Which monitoring gap should the security team close FIRST?",
+    "options": {
+      "A": "Connections from internal hosts to unfamiliar destinations",
+      "B": "Connection attempts from outside against the public web servers",
+      "C": "Bandwidth use on links between the company's own offices",
+      "D": "Failed logins on accounts in the product design department"
+    },
+    "answer": "A",
+    "explanation": "Files for sale mean that data left the network, and the controls described watch what comes in. Egress monitoring shows internal hosts sending data to unfamiliar destinations, including malware calling home. Failed logins might reveal password guessing, but a thief with working access causes none. When data has leaked, look first at the direction it traveled.",
+    "distractor_rationales": {
+      "B": "Watching the public servers covers more of the inbound side, which is already filtered. The files went out.",
+      "C": "Traffic between offices stays inside the company, and bandwidth totals would not show where files were sent.",
+      "D": "Failed logins point to password guessing. Someone with working access would copy the files without causing them."
+    },
+    "references_topic": "Egress monitoring",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0036",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "SIEM, SOAR, and threat intelligence",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which is an example of an indicator of compromise?",
+    "options": {
+      "A": "A failed login caused by a user's mistyped password",
+      "B": "A known-malicious file hash found on a workstation",
+      "C": "A vulnerability scanner finding on an unpatched server",
+      "D": "A spike in inbound traffic to the public website"
+    },
+    "answer": "B",
+    "explanation": "Indicators of compromise are artifacts, such as file hashes, IP addresses, or domains, that suggest a system has been breached.",
+    "distractor_rationales": {
+      "A": "One failed login is a normal event, not evidence of compromise.",
+      "C": "A vulnerability shows exposure, not that an attacker has been there.",
+      "D": "A traffic spike may be benign. A known-malicious hash is direct evidence."
+    },
+    "references_topic": "Indicators of compromise",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0037",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Configuration management",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "What is the BEST way to make sure new servers start in a secure state?",
+    "options": {
+      "A": "Ask each administrator to harden servers using their own personal checklist",
+      "B": "Harden each server by hand from the standard checklist",
+      "C": "Build every server from an approved, hardened baseline image",
+      "D": "Scan new servers for vulnerabilities after they go live"
+    },
+    "answer": "C",
+    "explanation": "Building from an approved baseline makes every new server consistent and secure from its first boot, and drift can then be measured against that baseline.",
+    "distractor_rationales": {
+      "A": "Personal checklists produce inconsistent results.",
+      "B": "Hand hardening varies by person and drifts. A hardened image starts every server the same way.",
+      "D": "Scanning after go-live finds problems once the server is already exposed."
+    },
+    "references_topic": "Hardened golden images",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0038",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Foundational security operations",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "In a small finance team, one clerk adds new vendors, enters their invoices, and approves the payments. The company cannot hire more staff. Which change BEST reduces the risk of payments to a fake vendor?",
+    "options": {
+      "A": "Require the clerk to take a two-week vacation each year",
+      "B": "Require the clerk to record a reason for adding each vendor",
+      "C": "Have an accountant sample last year's payments for errors",
+      "D": "Have another employee release payments the clerk prepares"
+    },
+    "answer": "D",
+    "explanation": "One person controls the whole payment, so one person can commit the fraud. Separation of duties splits the task: a second employee must release the payment, and a fake vendor would need two people to cooperate. Mandatory vacation may expose a fraud later, but it leaves the same clerk in control. Where one person can finish a risky task, split it.",
+    "distractor_rationales": {
+      "A": "Time away may expose a fraud afterward, but the clerk still controls the payment for the rest of the year.",
+      "B": "The clerk would write the reasons, so a dishonest clerk could simply invent them.",
+      "C": "A sample of last year's payments may find an old fraud, but it does not stop the next one."
+    },
+    "references_topic": "Separation of duties",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0039",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Resource and media protection",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Laptops returned by the HR department will be reissued to the engineering team. What should happen to their drives first?",
+    "options": {
+      "A": "Sanitize them with an approved method",
+      "B": "Delete the HR user profiles and empty the recycle bin on each laptop",
+      "C": "Reimage them with the engineering build, without wiping first",
+      "D": "Encrypt the drives with a new key for the engineering team"
+    },
+    "answer": "A",
+    "explanation": "HR data is sensitive, so drives must be sanitized, for example by a verified purge or cryptographic erase, before reuse by people without a need to know.",
+    "distractor_rationales": {
+      "B": "Deleting profiles leaves recoverable data on the drive.",
+      "C": "A new image may not overwrite every area of the drive, so HR data can remain.",
+      "D": "Encrypting with a new key is not a verified sanitization method, and it does not prove the old data is gone."
+    },
+    "references_topic": "Sanitizing media before reuse",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0040",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Incident management",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "After an incident has been contained and the attacker's tools removed, which phase returns affected systems to normal operation?",
+    "options": {
+      "A": "Detection",
+      "B": "Recovery",
+      "C": "Lessons learned",
+      "D": "Preparation"
+    },
+    "answer": "B",
+    "explanation": "Recovery restores systems to production and confirms they work normally, often with added monitoring.",
+    "distractor_rationales": {
+      "A": "Detection is how the incident was first identified.",
+      "C": "Lessons learned comes after recovery and reviews what happened.",
+      "D": "Preparation takes place before any incident occurs."
+    },
+    "references_topic": "Incident recovery phase",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0041",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Detective and preventive controls",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A security team suspects that intruders are exploring the internal network. Its analysts are overwhelmed by alerts from production servers, where hostile and normal activity look alike. Which addition would give them the clearest warning?",
+    "options": {
+      "A": "Sensors that alert on each login to the production servers",
+      "B": "A tarpit that slows repeat connections to production servers",
+      "C": "A decoy server that no employee has a reason to use",
+      "D": "A scanner that reports weak settings on internal servers"
+    },
+    "answer": "C",
+    "explanation": "Hostile and normal activity look alike on production servers, so more alerts there add noise. A honeypot has no legitimate users, so a connection to it is suspicious by itself and shows how the intruder works. A tarpit slows connections but does not separate intruders from staff. To cut false alarms, watch something that nobody should touch.",
+    "distractor_rationales": {
+      "A": "Alerts on each login would bury the analysts further, because staff log in to these servers every day.",
+      "B": "A tarpit slows connections, but it does not tell the analysts which ones are hostile.",
+      "D": "A scanner lists weaknesses that an intruder might use. It does not show that one is present."
+    },
+    "references_topic": "Honeypots",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0042",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Personnel safety",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "A fire alarm sounds in the data center. An engineer is partway through a critical database migration, and two contractors are working in the next row. What should the engineer do?",
+    "options": {
+      "A": "Pause the migration, lock the console, and then leave",
+      "B": "Check the rows for smoke, and leave if there is some",
+      "C": "Call the control room to ask whether it is a drill",
+      "D": "Leave at once, and warn the contractors nearby"
+    },
+    "answer": "D",
+    "explanation": "People come before data and equipment. The engineer leaves by the nearest safe exit, warns the people on the way, and reports to the assembly point so that everyone can be accounted for. Systems can be recovered from backups. People cannot.",
+    "distractor_rationales": {
+      "A": "These steps feel quick, but they delay getting out. A migration can be repeated or restored later.",
+      "B": "Looking for the fire means walking toward it. The alarm is reason enough to leave.",
+      "C": "The call costs time, and people are expected to leave during a drill as well."
+    },
+    "references_topic": "Life safety first",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0043",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Investigations and evidence",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "During an internal investigation, an analyst logs in to a suspect's personal cloud email with a password found on a sticky note and copies messages. What is the MAIN problem with this evidence?",
+    "options": {
+      "A": "It was taken without permission, which may be unlawful",
+      "B": "It is hearsay, since emails are written outside of court",
+      "C": "It was copied without a write blocker on the drive",
+      "D": "It must be reviewed first by the email provider"
+    },
+    "answer": "A",
+    "explanation": "Finding a password does not give anyone the right to use it. Logging in to a personal account without permission may break the law, a court may exclude the messages, and the company and the analyst may be liable. Rules differ by country, so an investigator involves counsel and uses a lawful request instead.",
+    "distractor_rationales": {
+      "B": "Emails can usually be admitted through exceptions such as party admissions or business records. The bigger problem is the unlawful access.",
+      "C": "A write blocker protects a drive while it is imaged. It has no role in reading a cloud mailbox.",
+      "D": "Evidence does not depend on a review by the provider. The problem is how the analyst got in."
+    },
+    "references_topic": "Lawfully obtained evidence",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0044",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Disaster recovery",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "During a regional outage, employees receive contradictory updates from social media, managers, and a vendor. What should the disaster recovery plan have included to prevent this?",
+    "options": {
+      "A": "A rule that only IT may post updates during an outage",
+      "B": "A designated spokesperson with pre-approved templates and channels",
+      "C": "A phone tree that each manager calls in turn",
+      "D": "An all-staff email list hosted in the same data center that has failed"
+    },
+    "answer": "B",
+    "explanation": "A communication plan names who speaks for the organization and which channels to use, so staff and stakeholders get one consistent source of truth.",
+    "distractor_rationales": {
+      "A": "IT is not the right voice for all communications, and the rule does not supply consistent messages.",
+      "C": "A phone tree spreads messages, but without one spokesperson and templates the messages still conflict.",
+      "D": "A list hosted in the failed data center may not work during the outage."
+    },
+    "references_topic": "DR communication plans",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0045",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Logging and monitoring",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Database administrators can turn off auditing on the production database, and they also run the server it sits on. Their actions must stay visible even if one of them tries to hide something. Which control fits BEST?",
+    "options": {
+      "A": "Write the audit log to a protected folder on the database server",
+      "B": "Copy the audit log to a central store at the end of each day",
+      "C": "Stream the audit log to a store they cannot change, and alert on gaps",
+      "D": "Give the right to change the audit settings to one senior administrator"
+    },
+    "answer": "C",
+    "explanation": "A log is trustworthy when the people it records cannot change it. Sending each event off the server as it happens leaves nothing to edit later. The administrators can still turn auditing off, so an alert on a gap or a changed setting tells someone else at once.",
+    "distractor_rationales": {
+      "A": "The administrators run the server, so they can change the folder's protection or the log itself.",
+      "B": "Someone could edit the log or turn auditing off during the day, before the copy is made.",
+      "D": "This leaves one person who can hide their own actions, and nobody would be alerted."
+    },
+    "references_topic": "Monitoring privileged activity",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0046",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "SIEM, SOAR, and threat intelligence",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A new threat intelligence feed has doubled the alerts in the SIEM, and most of the new ones are false positives. The SOC can keep up for now. Nobody checked the feed before it was connected. What should the SOC manager do FIRST?",
+    "options": {
+      "A": "Tune the SIEM rules to suppress indicators that misfire",
+      "B": "Ask the provider to correct the feed under the contract",
+      "C": "Require a match from a second source before an alert fires",
+      "D": "Assess how well the feed fits the company's environment"
+    },
+    "answer": "D",
+    "explanation": "Assess before acting. The manager does not yet know whether the feed is poor or just a bad match for the company, and the remedy depends on that. Tuning is likely later, but done now it may hide true alerts. A request to the provider needs evidence that an assessment supplies. Requiring a second source may become a good rule, but today it is a guess.",
+    "distractor_rationales": {
+      "A": "Right action, wrong sequence: tuning without an assessment may silence true alerts.",
+      "B": "Right action, wrong sequence: the provider will need evidence that the feed is at fault.",
+      "C": "Remedy before assessment: it may discard the alerts that only this feed can provide."
+    },
+    "references_topic": "Evaluating threat intelligence feeds",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0047",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Configuration management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A team plans to retire an old server on Friday. Nobody is certain which applications still rely on it, and a surprise outage would stop order processing. What should the team consult FIRST?",
+    "options": {
+      "A": "The configuration management database, for items linked to the server",
+      "B": "The security baseline, for settings approved for that server type",
+      "C": "The software license register, for products on that server",
+      "D": "The event monitoring platform, for alerts about that server"
+    },
+    "answer": "A",
+    "explanation": "The missing fact is what depends on the server. A configuration management database (CMDB) records configuration items and the links between them, so the team can see which applications would break. A license register shows what is installed on the server, not what relies on it. Before changing or retiring something, check its dependencies.",
+    "distractor_rationales": {
+      "B": "A baseline says how the server should be set up. It does not say which applications use it.",
+      "C": "The register shows what is installed on the server, not which other systems depend on it.",
+      "D": "Alerts show problems on the server. An application that uses it quietly would not appear."
+    },
+    "references_topic": "Configuration management database",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0048",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Foundational security operations",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A payments clerk has not taken a day off in three years and insists on handling every reconciliation personally. Which control BEST addresses the fraud risk?",
+    "options": {
+      "A": "Review a sample of the clerk's reconciliations each month",
+      "B": "Require mandatory vacation with another employee performing the duties",
+      "C": "Rotate the clerk's supervisor every six months",
+      "D": "Ask the clerk to sign an annual statement confirming that no fraud has occurred"
+    },
+    "answer": "B",
+    "explanation": "Mandatory vacation forces someone else to perform the work, which often uncovers fraud that depends on the perpetrator's constant presence.",
+    "distractor_rationales": {
+      "A": "Sampling may miss concealed fraud that only shows when someone else does the work.",
+      "C": "A new supervisor does not take over the duties, so concealment can continue.",
+      "D": "A signed statement is easily false."
+    },
+    "references_topic": "Mandatory vacation",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0049",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Resource and media protection",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An off-site vault holds hundreds of backup tapes that are past their retention period. What should the organization do?",
+    "options": {
+      "A": "Keep them until the vault runs out of space",
+      "B": "Return them to the tape vendor for recycling exactly as they are now",
+      "C": "Destroy them per the schedule and get a certificate of destruction",
+      "D": "Move them to the company's own office storeroom"
+    },
+    "answer": "C",
+    "explanation": "Keeping data past retention adds legal and breach exposure. Documented destruction closes the lifecycle and proves the data is gone.",
+    "distractor_rationales": {
+      "A": "Keeping data past retention adds legal exposure and cost.",
+      "B": "Returning unsanitized tapes hands the data to a third party.",
+      "D": "Moving them keeps data past retention and in a less secure place."
+    },
+    "references_topic": "Destroying media past retention",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0050",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Incident management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Investigators confirm that customer personal data was taken in an incident. What should happen EARLY in the response to address reporting?",
+    "options": {
+      "A": "Notify all customers right away, before counsel has reviewed",
+      "B": "Tell the cyber insurer and wait for its instructions",
+      "C": "Prepare a press release for the public relations team",
+      "D": "Involve legal counsel to determine notification duties and deadlines"
+    },
+    "answer": "D",
+    "explanation": "Breach laws and contracts often set short deadlines. Bringing in legal counsel early identifies who must be told, what, and by when.",
+    "distractor_rationales": {
+      "A": "Notices must be accurate and meet legal requirements. Counsel helps get that right first.",
+      "B": "The insurer should be told, but notification duties are decided with counsel, not delegated.",
+      "C": "Public statements come after legal duties and facts are clear."
+    },
+    "references_topic": "Breach notification obligations",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0051",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Detective and preventive controls",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An organization wants to catch previously unseen malware in email attachments that signature-based scanning misses. Which control fits BEST?",
+    "options": {
+      "A": "Sandbox detonation of the attachments before delivery",
+      "B": "Reputation filtering of the sending domains",
+      "C": "Blocking all macros in Office attachments",
+      "D": "Hash matching against a threat intelligence feed"
+    },
+    "answer": "A",
+    "explanation": "A sandbox opens attachments in an isolated environment and watches their behavior, catching new malware that has no known signature.",
+    "distractor_rationales": {
+      "B": "Reputation filtering misses new or compromised senders.",
+      "C": "Blocking macros closes one route, but new malware arrives in many other file types.",
+      "D": "Hash matching only catches malware already known to the feed."
+    },
+    "references_topic": "Sandboxing attachments",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0052",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Patch and vulnerability management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Two new vulnerabilities arrive the same week: a CVSS 9.8 flaw on an internal server with no known exploit, and a CVSS 8.1 flaw on the internet-facing VPN that is being actively exploited. Which should be patched FIRST?",
+    "options": {
+      "A": "The internal server, because its CVSS score is higher than the VPN's score",
+      "B": "The VPN, because it is exposed and actively exploited",
+      "C": "Both at the same time during the next monthly maintenance window",
+      "D": "Neither until a full risk assessment of both systems has been completed"
+    },
+    "answer": "B",
+    "explanation": "Active exploitation and internet exposure make the VPN flaw the more urgent risk, even with a lower base score.",
+    "distractor_rationales": {
+      "A": "A higher base score alone ignores exploitation and exposure.",
+      "C": "Waiting for the monthly window leaves an exploited flaw open.",
+      "D": "A full assessment first delays action on an active threat."
+    },
+    "references_topic": "Prioritizing known exploited vulnerabilities",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0053",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Change management",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A firewall change was approved by the change advisory board, but the implementer also added several extra rules \"while they were in there.\" What is the BEST response?",
+    "options": {
+      "A": "Accept the extra rules because the change as a whole had already been approved",
+      "B": "Keep the extra rules but document them in a new ticket",
+      "C": "Treat the extra rules as unauthorized changes and review or roll them back",
+      "D": "Update the approved change record afterward so that it matches what was done"
+    },
+    "answer": "C",
+    "explanation": "Approval covers only what was reviewed. Anything beyond that scope is an unauthorized change that must be assessed and removed or approved properly.",
+    "distractor_rationales": {
+      "A": "Approval does not extend to unreviewed rules.",
+      "B": "Documenting after the fact is not approval. The unapproved rules must be reviewed or removed.",
+      "D": "Rewriting the record hides unauthorized work."
+    },
+    "references_topic": "Verifying change scope",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0054",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Backup and recovery strategies",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company takes a full backup each Sunday. Its 40-minute weeknight window must produce a copy that survives a disk array failure, and copying one day's new files takes 30 minutes. A slower restore is acceptable. Which weeknight backup keeps fitting?",
+    "options": {
+      "A": "A full backup of the server to a second tape drive",
+      "B": "A differential backup based on the last full backup on Sunday",
+      "C": "A snapshot of the volume on the same disk array",
+      "D": "An incremental backup based on the previous night's job"
+    },
+    "answer": "D",
+    "explanation": "One day's files take 30 of the 40 minutes. An incremental backup copies what is new since the last backup, so each night stays near 30. A differential copies what is new since Sunday, so Tuesday already needs about 60. The price is a slower restore, which is acceptable here. For a short window choose incremental; for a quicker restore, differential.",
+    "distractor_rationales": {
+      "A": "A full backup copies old files as well as new ones, so it takes far longer than one day's files.",
+      "B": "A differential grows each night. By Tuesday it holds two days of files and needs about 60 minutes.",
+      "C": "A snapshot is quick, but it sits on the same array and is lost if that array fails."
+    },
+    "references_topic": "Incremental backups",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0055",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Disaster recovery",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A major outage hits the primary data center. The recovery site is ready, the steps are documented, and the teams are trained, but managers argue for two hours about whether to fail over. What was MOST likely missing from the disaster recovery plan?",
+    "options": {
+      "A": "Who can declare a disaster, and on what criteria",
+      "B": "How to reach the recovery team after a disaster",
+      "C": "Which systems to recover first, and in what order",
+      "D": "How long each of the recovery steps should take"
+    },
+    "answer": "A",
+    "explanation": "A plan names the person who can declare a disaster, a deputy, and the criteria to use, such as an outage expected to last longer than the business can accept. With that settled in advance, the decision takes minutes, and nobody has to negotiate it during the outage.",
+    "distractor_rationales": {
+      "B": "A contact list matters, but the people were already there. They could not agree on a decision.",
+      "C": "The recovery order matters once the failover starts. Here nobody had the authority to start it.",
+      "D": "Step times help with planning, but they do not say who makes the decision."
+    },
+    "references_topic": "Disaster declaration authority",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0056",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "DR plan testing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A bank wants to show that its recovery site can carry the workload, without taking the primary site offline. Which test type fits?",
+    "options": {
+      "A": "A tabletop walk-through",
+      "B": "A parallel test run",
+      "C": "A full-interruption test",
+      "D": "A checklist review"
+    },
+    "answer": "B",
+    "explanation": "In a parallel test, the recovery site comes up and runs the workload while production carries on as usual. The bank can compare the results of the two sites. It does not prove that the final switch from one site to the other works, which takes a full-interruption test.",
+    "distractor_rationales": {
+      "A": "A tabletop is a discussion of the plan. No systems run at the recovery site.",
+      "C": "A full interruption takes the primary site offline, which the bank wants to avoid.",
+      "D": "A checklist review confirms what the plan says. It does not run any systems."
+    },
+    "references_topic": "Parallel testing",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0057",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Physical security operations",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Staff at a warehouse loading dock often wedge the door open against its closer for deliveries, and the area is unattended between trucks. Which control is BEST?",
+    "options": {
+      "A": "Post a guard at the dock during scheduled delivery hours",
+      "B": "Install a camera that records the loading dock door at all hours",
+      "C": "Add a door-prop alarm and have staff receive and escort deliveries",
+      "D": "Fit a heavier self-closing closer to the loading dock door"
+    },
+    "answer": "C",
+    "explanation": "A door-prop alarm alerts when the door is left open, and having staff receive deliveries ensures no one enters unescorted.",
+    "distractor_rationales": {
+      "A": "A guard covers only part of the time and does not stop staff from propping the door open.",
+      "B": "A camera records the propped door but does not alert anyone or change behavior.",
+      "D": "Staff already wedge the door against its closer, so a heavier one is defeated the same way."
+    },
+    "references_topic": "Securing loading docks",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0058",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Investigations and evidence",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A manager suspects an employee of fraud and wants to confront them this afternoon. What should the security team advise?",
+    "options": {
+      "A": "Confront the employee right away so they can explain before the story spreads",
+      "B": "Monitor the employee's email covertly without legal advice",
+      "C": "Disable the employee's access and escort them out immediately without explanation",
+      "D": "Preserve evidence quietly and involve counsel and HR before any interview"
+    },
+    "answer": "D",
+    "explanation": "Confronting the suspect early can prompt destruction of evidence. Preserving evidence first and involving legal and HR keeps the investigation sound and fair.",
+    "distractor_rationales": {
+      "A": "Early confrontation tips off the suspect.",
+      "B": "Covert monitoring without legal advice can break law or policy and taint the evidence.",
+      "C": "Abrupt action without evidence or HR input risks legal problems."
+    },
+    "references_topic": "Internal investigations and HR",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0059",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Digital forensics",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A cloud virtual machine shows signs of compromise, and the responder has already isolated it from the network. The operations team wants to terminate it and launch a clean one. What should the responder do FIRST?",
+    "options": {
+      "A": "Capture memory and snapshot the disk before termination",
+      "B": "Terminate it now, and rely on the cloud audit logs",
+      "C": "Reboot it to clear the malware, then copy the disk",
+      "D": "Snapshot the disk, then terminate it and start clean"
+    },
+    "answer": "A",
+    "explanation": "Terminating a cloud machine usually destroys its memory and often its disk. Malware may exist only in memory, so both are captured while the machine still runs. It is already isolated, so taking the time to do this adds little risk. Then the team can terminate it and launch a clean one.",
+    "distractor_rationales": {
+      "B": "Audit logs show calls to the cloud provider, not what ran inside the machine. Terminating it destroys that evidence.",
+      "C": "A reboot erases what was running in memory, and it changes files on the disk.",
+      "D": "The snapshot saves the disk, but whatever was running in memory is lost."
+    },
+    "references_topic": "Cloud forensic acquisition",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0060",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Change management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "The change advisory board (CAB) is three weeks behind. A third of its queue is monthly certificate renewals, which follow the same tested steps each time and have not failed in two years. What is the BEST improvement?",
+    "options": {
+      "A": "Let one CAB member approve the renewals by email between meetings",
+      "B": "Make renewals a pre-approved standard change, and record each one",
+      "C": "Submit each month's renewals to the CAB as a single combined change",
+      "D": "Handle the renewals as emergency changes, and review them afterward"
+    },
+    "answer": "B",
+    "explanation": "A low-risk change that follows a tested procedure can be approved once, as a standard change. Teams then do it without waiting, and each renewal is still recorded. The CAB gets time for changes that need judgment. If a renewal ever fails, the approval for that type of change is reviewed.",
+    "distractor_rationales": {
+      "A": "This is quicker, but a person still has to approve work whose risk is already known.",
+      "C": "The CAB gets fewer requests, but it still reviews the same routine work each month.",
+      "D": "The emergency process is for urgent fixes. Using it for planned work weakens it and adds reviews afterward."
+    },
+    "references_topic": "Standard changes",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0061",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Patch and vulnerability management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A critical patch is out for the operator workstations in a plant that runs nonstop. The control system vendor has not yet approved the patch, and running unapproved software ends its support. What is the BEST approach?",
+    "options": {
+      "A": "Test the patch in a lab and deploy it at the next shift handover",
+      "B": "Submit an emergency change and patch one workstation at a time",
+      "C": "Restrict access to them now and patch once the vendor clears it",
+      "D": "Ask the vendor for a date and leave the workstations as they are"
+    },
+    "answer": "C",
+    "explanation": "Plant safety and uptime lead, so the manager reduces exposure now without putting unapproved code on control systems. Restricting access buys time until the vendor is ready. A lab test is good practice, but it does not restore the vendor's support. An emergency change gives permission, not assurance. Asking for a date is sensible, but on its own it leaves a critical flaw exposed.",
+    "distractor_rationales": {
+      "A": "Good step, not enough: the plant would run without vendor support after a local test.",
+      "B": "Authorized but unsafe: the change process does not make the patch compatible or supported.",
+      "D": "Leaves the exposure: the flaw stays reachable while the vendor works."
+    },
+    "references_topic": "Patching operational technology",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0062",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Backup and recovery strategies",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "Ransomware operators increasingly delete or encrypt backups before launching attacks. Which backup design BEST resists this?",
+    "options": {
+      "A": "Backups replicated to a second site in the same domain",
+      "B": "Daily backups to a NAS appliance with its snapshots enabled",
+      "C": "Encrypted backups stored on the primary file server",
+      "D": "An immutable or offline copy managed with separate credentials"
+    },
+    "answer": "D",
+    "explanation": "An immutable or offline copy cannot be changed by an attacker who controls the production domain, especially if backup administration uses separate credentials.",
+    "distractor_rationales": {
+      "A": "Replicas under the same domain credentials can be deleted together.",
+      "B": "An attacker with admin rights can delete NAS snapshots.",
+      "C": "Encryption protects confidentiality, but attackers can still delete backups on a reachable server."
+    },
+    "references_topic": "Immutable and offline backups",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0063",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "DR plan testing",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A newly written disaster recovery plan has never been exercised. The CIO proposes a full-interruption test next month to prove it works. What is the BEST advice?",
+    "options": {
+      "A": "Begin with a tabletop, then simulation and parallel tests as it matures",
+      "B": "Proceed with the full-interruption test, since it gives the most realistic results",
+      "C": "Run a parallel test first, since it avoids disruption",
+      "D": "Have an external auditor review the plan instead"
+    },
+    "answer": "A",
+    "explanation": "An untested plan likely has gaps. Low-risk tests find them first; a full interruption at this stage could cause the very outage the plan is meant to handle.",
+    "distractor_rationales": {
+      "B": "Full interruption on an untested plan risks a real outage.",
+      "C": "A parallel test of an unexercised plan skips the walk-throughs that find basic gaps safely.",
+      "D": "A review checks the document, not whether people and systems can execute it."
+    },
+    "references_topic": "Choosing a first DR test",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0064",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Personnel safety",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "Vault staff at a cash handling facility worry about being forced at gunpoint to open the vault. Which control BEST protects them while alerting responders?",
+    "options": {
+      "A": "A panic button mounted beside the vault door",
+      "B": "A duress code that appears to open normally while silently raising an alarm",
+      "C": "A policy that requires two supervisors to be present whenever the vault is opened",
+      "D": "A time-delay lock that slows every opening by ten minutes"
+    },
+    "answer": "B",
+    "explanation": "A duress code lets staff comply, protecting their lives, while silently summoning help.",
+    "distractor_rationales": {
+      "A": "A visible panic button can be seen and blocked by the attacker.",
+      "C": "Two-person rules help against insiders but do not alert anyone during a robbery.",
+      "D": "A time lock slows a robbery but does not silently alert responders."
+    },
+    "references_topic": "Duress codes",
+    "version": "0.3"
+  },
+  {
+    "id": "D7-0065",
+    "domain": 7,
+    "domain_name": "Security Operations",
+    "subtopic": "Physical security operations",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A badge audit shows that a former employee's badge opened a side door two weeks after they left. What is the BEST response?",
+    "options": {
+      "A": "Change the lock on the side door and keep the rest of the process unchanged",
+      "B": "Remind managers by email to collect badges on employees' final day at work",
+      "C": "Investigate the entry and tie HR terminations to automatic badge removal",
+      "D": "Post a guard at the side door for the next month to watch who enters"
+    },
+    "answer": "C",
+    "explanation": "The entry needs investigation, and the root cause is a gap between HR and physical access. Automating badge deactivation from HR termination closes it for everyone.",
+    "distractor_rationales": {
+      "A": "A new lock does not fix the process gap for other doors.",
+      "B": "Collecting badges helps, but deactivation should not depend on it.",
+      "D": "A temporary guard treats one door and one month, not the root cause."
+    },
+    "references_topic": "Linking HR terminations to badge access",
+    "version": "0.3"
+  }
+]

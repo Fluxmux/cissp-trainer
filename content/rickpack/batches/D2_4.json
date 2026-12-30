@@ -1,0 +1,602 @@
+[
+  {
+    "id": "D2-0051",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data classification",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the main benefit of a data classification program?",
+    "options": {
+      "A": "It shows auditors which systems hold regulated data",
+      "B": "It sets the retention period for each type of record",
+      "C": "It identifies the owner accountable for each data set",
+      "D": "It scales protection to the data's value and sensitivity"
+    },
+    "answer": "D",
+    "explanation": "Classification groups data by the harm its disclosure or alteration would cause, so stronger controls go where they matter and less-sensitive data is not over-protected.",
+    "distractor_rationales": {
+      "A": "Showing regulated data helps audits, but the program's main benefit is proportionate protection.",
+      "B": "Retention periods come from the retention schedule and legal requirements, not from classification itself.",
+      "C": "Ownership is assigned through governance and policy, and the inventory records it. Classification decides how much protection the data needs."
+    },
+    "references_topic": "Purpose of classification",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0052",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset inventory and ownership",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "Expense reports reveal that several teams pay for SaaS tools that IT has never reviewed. The reports name each tool and the team that pays for it. What should happen FIRST?",
+    "options": {
+      "A": "Add them to the inventory, assign owners, and assess their risk",
+      "B": "Block the unreviewed SaaS domains at the web proxy",
+      "C": "Require all software to be bought through IT from now on",
+      "D": "Run a CASB scan to see what data the tools hold"
+    },
+    "answer": "A",
+    "explanation": "Unknown assets cannot be protected. Recording them, naming an owner, and assessing the risk brings them under governance before deciding what to keep.",
+    "distractor_rationales": {
+      "B": "Blocking without review may break business processes and drives use further underground.",
+      "C": "A purchasing rule helps in future, but the existing tools still need owners and risk assessment.",
+      "D": "The expense reports already identify each tool. Scanning for data comes after the tools are inventoried, owned, and assessed."
+    },
+    "references_topic": "Shadow IT discovery",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0053",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data roles",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which role is responsible for data quality, business definitions, and metadata for a data set, on behalf of the data owner?",
+    "options": {
+      "A": "Data subject",
+      "B": "Data steward",
+      "C": "Data processor",
+      "D": "Data custodian"
+    },
+    "answer": "B",
+    "explanation": "A data steward manages the data's content and quality, such as definitions and metadata, so it is used consistently and correctly.",
+    "distractor_rationales": {
+      "A": "The data subject is the person the data describes.",
+      "C": "A data processor handles personal data on behalf of a controller.",
+      "D": "The custodian handles technical safekeeping, such as storage and backups."
+    },
+    "references_topic": "Data steward",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0054",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data lifecycle and collection",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "In the data lifecycle, what is the phase called when data is no longer in active use but is moved to long-term, lower-cost storage for later retrieval?",
+    "options": {
+      "A": "Create",
+      "B": "Share",
+      "C": "Archive",
+      "D": "Destruction"
+    },
+    "answer": "C",
+    "explanation": "Archiving retains data that is no longer used day to day but must be kept, typically on cheaper storage, until it can be destroyed.",
+    "distractor_rationales": {
+      "A": "Create is when data is first generated or collected.",
+      "B": "Share is when data is made available to others.",
+      "D": "Destruction is the final phase, when data is permanently removed."
+    },
+    "references_topic": "Archive phase",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0055",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data remanence and destruction",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "On which type of media is degaussing ineffective as a sanitization method?",
+    "options": {
+      "A": "Spinning hard drives",
+      "B": "Backup tape cartridges",
+      "C": "Legacy floppy disks",
+      "D": "Solid-state drives"
+    },
+    "answer": "D",
+    "explanation": "Degaussing disrupts magnetic fields. Solid-state drives store data in flash memory cells, so degaussing does not erase them.",
+    "distractor_rationales": {
+      "A": "Degaussing does work on magnetic hard drives, although it usually renders them unusable.",
+      "B": "Magnetic tape can be degaussed.",
+      "C": "Floppy disks are magnetic media."
+    },
+    "references_topic": "Limits of degaussing",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0056",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data states and protection",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Where does full-disk encryption on a laptop protect data?",
+    "options": {
+      "A": "At rest on the laptop's drive",
+      "B": "In transit over the network",
+      "C": "In use in the laptop's memory",
+      "D": "At rest in a cloud backup"
+    },
+    "answer": "A",
+    "explanation": "Full-disk encryption protects stored data when the device is powered off or hibernated, such as when a laptop is lost. While the laptop is running and unlocked, the volume is accessible and protection comes from other controls.",
+    "distractor_rationales": {
+      "B": "Network encryption such as TLS or a VPN protects data in transit.",
+      "C": "Once the user unlocks the laptop, data is decrypted for use.",
+      "D": "Files copied to a backup leave the encrypted drive, so the backup needs its own encryption."
+    },
+    "references_topic": "Full-disk encryption",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0057",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset handling and labeling",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "An unlabeled USB drive is found in a secure area that handles restricted data. How should it be handled?",
+    "options": {
+      "A": "Plug it into a workstation to find out who owns it",
+      "B": "Treat it as the highest classification until examined safely",
+      "C": "Wipe it in a secure kiosk, then return it to the supply stock",
+      "D": "Hand it to the help desk so they can identify the owner"
+    },
+    "answer": "B",
+    "explanation": "Unlabeled media in a sensitive area could contain restricted data or malware. It should be protected at the highest level present and examined in a controlled way.",
+    "distractor_rationales": {
+      "A": "Plugging in unknown media risks malware infection.",
+      "C": "Wiping destroys possible evidence and assumes it is harmless. It should be examined safely first.",
+      "D": "The help desk may plug it in to identify it, which is exactly the risk."
+    },
+    "references_topic": "Handling unlabeled media",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0058",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data classification",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Product specifications were labeled Confidential before launch. The company has now announced the product and published the full specifications on its website. The internal files still carry the old label, and the yearly label review is eight months away. What should happen to the label?",
+    "options": {
+      "A": "Keep it until the yearly review can confirm the change",
+      "B": "Have IT remove it, because the content is now public",
+      "C": "Have the data owner lower it to match the impact today",
+      "D": "Keep it on the internal files, and mark the web copy public"
+    },
+    "answer": "C",
+    "explanation": "A label should reflect the harm that disclosure would cause now. The full specifications are already published, so that harm is gone, and strict handling only adds cost. The data owner makes the change, because classification is the owner's decision. The yearly review is there to catch labels that were missed. The same content should not carry two different labels.",
+    "distractor_rationales": {
+      "A": "Too slow: reviews are useful, but a known change does not have to wait eight months.",
+      "B": "Wrong authority: IT can apply the new label, but the data owner has to decide on it.",
+      "D": "Inconsistent: the internal files hold the same content, so the same label should apply to both."
+    },
+    "references_topic": "Reclassification over time",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0059",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset inventory and ownership",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "The hardware inventory is kept in a spreadsheet that is always out of date. Which approach BEST keeps it accurate?",
+    "options": {
+      "A": "Ask every employee to update the spreadsheet whenever they receive new equipment",
+      "B": "Rebuild the spreadsheet from scratch once a year during the external audit",
+      "C": "Have IT scan the network monthly and update it by hand",
+      "D": "Use automated discovery tools and reconcile their results with the inventory"
+    },
+    "answer": "D",
+    "explanation": "Automated discovery finds devices continuously, and reconciling results with the inventory catches assets that were never registered.",
+    "distractor_rationales": {
+      "A": "Relying on individuals produces gaps.",
+      "B": "An annual rebuild is out of date soon after it is finished.",
+      "C": "Monthly manual updates still drift between scans. Automated discovery with reconciliation keeps it current."
+    },
+    "references_topic": "Automated asset discovery",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0060",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data roles",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which role is responsible for a system that processes data, including making sure it is patched and meets security requirements, as distinct from the owner of the data itself?",
+    "options": {
+      "A": "System owner",
+      "B": "Data subject",
+      "C": "Data owner",
+      "D": "Data processor"
+    },
+    "answer": "A",
+    "explanation": "The system owner is accountable for the system's security and operation. The data owner is accountable for the data the system processes.",
+    "distractor_rationales": {
+      "B": "The data subject is the person described by personal data.",
+      "C": "The data owner decides classification and access for the data, not the system's upkeep.",
+      "D": "A data processor handles personal data on behalf of a controller; it is not the internal role responsible for the system."
+    },
+    "references_topic": "System owner",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0061",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data lifecycle and collection",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Marketing wants to use recorded customer support calls to train an AI model. Each call opens with a notice that it is recorded for quality assurance. The AI vendor has passed a security review and signed a data processing agreement. What should happen FIRST?",
+    "options": {
+      "A": "Remove callers' names and numbers from the recordings",
+      "B": "Check whether this use fits with what callers were told",
+      "C": "Agree on when the vendor will delete the recordings",
+      "D": "Limit the training to recordings from the past year"
+    },
+    "answer": "B",
+    "explanation": "Personal data collected for one purpose cannot simply be used for another. Callers heard \"quality assurance,\" so a privacy review must decide whether training a model is compatible, or whether new notice or consent is needed. The other steps reduce exposure and may well be required later. They matter only if the new use is allowed at all. The vendor's agreement does not settle that question.",
+    "distractor_rationales": {
+      "A": "Wrong order: removing names lowers the risk, but voices can still identify people, and the use itself is not yet cleared.",
+      "C": "Wrong order: deletion terms are needed, but they come after deciding that the recordings may be used.",
+      "D": "Wrong question: using less data is good practice, but recent callers were told the same thing."
+    },
+    "references_topic": "Reusing data for new purposes",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0062",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data retention",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Why should an organization avoid keeping data longer than its retention requirements?",
+    "options": {
+      "A": "Old data slows systems and raises storage costs",
+      "B": "Regulators fine any data held past its schedule",
+      "C": "Excess data increases breach exposure and discovery costs",
+      "D": "Old data cannot be protected with current algorithms"
+    },
+    "answer": "C",
+    "explanation": "Every record kept is something that could be breached or must be searched in litigation. Disposing of data when retention ends reduces both.",
+    "distractor_rationales": {
+      "A": "Cost and performance matter, but the security concern is breach exposure and discovery burden.",
+      "B": "Over-retention can bring penalties in some regimes, but not automatic fines everywhere. The core risk is exposure.",
+      "D": "Old data can be re-encrypted. The problem is that every extra record is something to lose or produce."
+    },
+    "references_topic": "Benefits of limiting retention",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0063",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data remanence and destruction",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company has hundreds of old DVDs containing confidential project files. Which method BEST destroys the data?",
+    "options": {
+      "A": "Degaussing each disc with a high-strength degausser",
+      "B": "Overwriting the discs with random data using a disc burner",
+      "C": "Cutting each disc in half with heavy-duty office shears",
+      "D": "Shredding the discs in a shredder rated for optical media"
+    },
+    "answer": "D",
+    "explanation": "Discs that are written once cannot be overwritten, and optical discs are not magnetic, so degaussing has no effect. Physical destruction with an optical-media shredder is the reliable method.",
+    "distractor_rationales": {
+      "A": "Optical discs are not magnetic, so degaussing has no effect.",
+      "B": "Pressed or write-once discs cannot be overwritten, and overwriting hundreds of discs is impractical even where the media allows it.",
+      "C": "Large pieces can still hold readable data. Optical media needs a rated shredder that leaves small particles."
+    },
+    "references_topic": "Destroying optical media",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0064",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data states and protection",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A database encrypts card numbers at rest, but the application server writes full card numbers into its debug logs. What is the BEST fix?",
+    "options": {
+      "A": "Mask or remove card numbers before they are written to logs",
+      "B": "Encrypt the log files on the application server",
+      "C": "Restrict access to the log folder to administrators",
+      "D": "Keep debug logging but delete the logs manually once a month"
+    },
+    "answer": "A",
+    "explanation": "Protection must follow the data wherever it goes. Masking or removing sensitive values at the point of logging stops the exposure at its source.",
+    "distractor_rationales": {
+      "B": "Encrypting logs reduces exposure but leaves card numbers stored where they should never be.",
+      "C": "Access limits reduce exposure, but the card numbers still sit in logs, widening the PCI scope.",
+      "D": "Monthly deletion leaves the data exposed in the meantime."
+    },
+    "references_topic": "Sensitive data in logs",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0065",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Scoping, tailoring, and baselines",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "An organization adopts a control baseline but raises the required password length from 12 to 16 characters to meet its own risk needs. What is this adjustment called?",
+    "options": {
+      "A": "Control scoping",
+      "B": "Control tailoring",
+      "C": "Control baselining",
+      "D": "Control inheritance"
+    },
+    "answer": "B",
+    "explanation": "Tailoring adjusts baseline controls, such as their parameters, to fit the organization's risk and environment.",
+    "distractor_rationales": {
+      "A": "Scoping removes controls that do not apply. This change keeps the control and adjusts its value.",
+      "C": "Baselining sets the starting set of controls. The organization is adapting a baseline that already exists.",
+      "D": "Inheritance means relying on a control that another party operates, such as a cloud provider."
+    },
+    "references_topic": "Tailoring control parameters",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0066",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Scoping, tailoring, and baselines",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "An auditor asks why several controls in the company's adopted baseline were removed or changed, but no one remembers. What practice would have prevented this?",
+    "options": {
+      "A": "Reviewing the whole baseline every year together with the auditors",
+      "B": "Using the baseline exactly as published, with no changes",
+      "C": "Recording each scoping and tailoring decision with its approval",
+      "D": "Keeping a change ticket for each individual system that deviates"
+    },
+    "answer": "C",
+    "explanation": "Documented rationale and approval show that each change was deliberate and risk-based, and give auditors the evidence they need.",
+    "distractor_rationales": {
+      "A": "Annual reviews do not recover the reasons for past decisions that were never written down.",
+      "B": "Most organizations must scope and tailor a baseline. The fix is documenting decisions, not avoiding them.",
+      "D": "Per-system tickets show deviations, but not the baseline-level rationale and approval auditors ask for."
+    },
+    "references_topic": "Documenting tailoring decisions",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0067",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "DLP, DRM, and CASB",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company wants to find sensitive files already stored in its sanctioned cloud file-sharing service, including files shared before any controls were in place. Which CASB approach fits BEST?",
+    "options": {
+      "A": "A forward proxy that inspects new uploads from managed laptops only",
+      "B": "A reverse proxy that controls access from unmanaged devices at login",
+      "C": "Network DLP on the corporate internet link that watches outgoing traffic",
+      "D": "An API-based CASB connected directly to the cloud service"
+    },
+    "answer": "D",
+    "explanation": "API-based CASBs connect to the service and can scan data at rest, including existing files and sharing settings. Proxies see only new traffic passing through them.",
+    "distractor_rationales": {
+      "A": "A forward proxy sees only traffic from managed devices going forward.",
+      "B": "A reverse proxy controls sessions but does not scan files already stored.",
+      "C": "Network DLP sees only traffic crossing the corporate link."
+    },
+    "references_topic": "API-mode CASB",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0068",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset handling and labeling",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Nurses take photos of patient charts with their personal phones because the clinic's approved chart app takes minutes to load at the bedside. Policy forbids the photos, and every nurse completed training on the rule last month. What is the BEST response?",
+    "options": {
+      "A": "Have the app made faster, and then enforce the rule",
+      "B": "Repeat the training, and have nurses sign the policy",
+      "C": "Ban personal phones from the areas that hold patients",
+      "D": "Allow the photos on phones that the clinic has enrolled"
+    },
+    "answer": "A",
+    "explanation": "The nurses know the rule. They break it because the approved way is too slow for bedside care. Fixing the app removes the reason for the workaround, and enforcement then has a fair basis. More training repeats what they already know. A phone ban leaves them with a slow app and no alternative. Enrolled phones would be safer, but patient data would still pile up in photos outside the chart.",
+    "distractor_rationales": {
+      "B": "Wrong cause: training helps people who do not know the rule, but these nurses completed it last month.",
+      "C": "Half the problem: a ban may stop the photos, but the nurses would still lack a usable way to see charts.",
+      "D": "Safer but still wrong: enrollment protects the phone, but copies of charts would build up outside the record."
+    },
+    "references_topic": "Removing the need for unsafe workarounds",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0069",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "End-of-life assets",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Several critical systems reached end of support with no replacement budget, surprising leadership. What practice would BEST prevent this?",
+    "options": {
+      "A": "Buy extended support for every system as it nears end of life",
+      "B": "Track vendor end-of-life dates in the inventory and budget ahead",
+      "C": "Replace every system on a fixed five-year cycle",
+      "D": "Review support status during each annual audit"
+    },
+    "answer": "B",
+    "explanation": "Recording lifecycle dates in the inventory gives leadership time to plan and budget replacements before support ends.",
+    "distractor_rationales": {
+      "A": "Extended support is costly and temporary. The fix is seeing dates in advance and budgeting.",
+      "C": "A fixed cycle ignores actual vendor dates, which may come sooner or later.",
+      "D": "An annual audit may catch dates too late to budget. They belong in the inventory, tracked continuously."
+    },
+    "references_topic": "Planning for end of support",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0070",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data classification",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Two merged companies label data differently: one uses four classification levels, the other three. Some levels share a name but not a meaning. What should the combined security team do FIRST?",
+    "options": {
+      "A": "Adopt the stricter company's levels and retrain the other's staff",
+      "B": "Deploy a labeling tool that translates between the two schemes",
+      "C": "Compare the levels by the harm that disclosure would cause",
+      "D": "Have senior management approve a combined classification policy"
+    },
+    "answer": "C",
+    "explanation": "Before anyone can merge the schemes, the team has to assess what each level means. Comparing by impact gives a common measure; owners and management can then approve one scheme. Adopting one company's labels assumes that equal names mean equal harm. A tool can translate only after the mapping exists. Approval comes after there is a scheme to approve.",
+    "distractor_rationales": {
+      "A": "Skips the assessment: matching names may hide different levels of harm.",
+      "B": "Technical fix too early: the tool needs the mapping that has not been worked out.",
+      "D": "Right action, wrong sequence: management approves the combined scheme after the levels are mapped."
+    },
+    "references_topic": "Merging classification schemes",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0071",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data lifecycle and collection",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A university research partner asks for a copy of the company's customer data set for a joint study. What is the BEST approach?",
+    "options": {
+      "A": "Send the full data set under an NDA signed with the university",
+      "B": "Give the partner read access to a full copy of the production data",
+      "C": "Share the full data set encrypted, sending the key by a separate channel",
+      "D": "Share a minimized, de-identified extract under a use and deletion agreement"
+    },
+    "answer": "D",
+    "explanation": "Sharing should be limited to what the study needs, reduced in identifiability, and governed by an agreement on permitted use, protection, and destruction.",
+    "distractor_rationales": {
+      "A": "An NDA restricts disclosure, but it still hands over far more personal data than the study needs.",
+      "B": "A copy of production still contains all the identifiable customer data.",
+      "C": "Encryption protects transfer, but the partner still receives the full identifiable data set."
+    },
+    "references_topic": "Controlled data sharing with partners",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0072",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data retention",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "The retention schedule says customer records must be deleted after three years, but backup tapes are kept for ten years. What is the BEST fix?",
+    "options": {
+      "A": "Align backup retention with the schedule, or document why it is longer",
+      "B": "Keep the tapes, but encrypt them with a key held by the legal team",
+      "C": "Delete expired customer records from old tapes only when they are restored",
+      "D": "Extend the retention schedule to ten years so that it matches the backup tapes"
+    },
+    "answer": "A",
+    "explanation": "Data in backups is still data. Backup retention must follow the schedule, or any legitimate reason for a longer period must be documented and controlled.",
+    "distractor_rationales": {
+      "B": "Encryption protects the tapes, but keeping data for ten years still conflicts with the three-year schedule.",
+      "C": "Deleting at restore time keeps the expired data on tapes for up to ten years, so the retention conflict remains.",
+      "D": "Extending retention for convenience increases exposure without a business reason."
+    },
+    "references_topic": "Backups and retention schedules",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0073",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "DLP, DRM, and CASB",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "Network DLP stopped detecting sensitive uploads after most web traffic moved to HTTPS. What is the BEST way to restore coverage?",
+    "options": {
+      "A": "Block uploads to all unsanctioned cloud services at the firewall",
+      "B": "Add TLS inspection at the proxy, with privacy exceptions, or endpoint DLP",
+      "C": "Scan stored files on the file servers for sensitive data instead",
+      "D": "Add DNS filtering to block access to known file-sharing sites"
+    },
+    "answer": "B",
+    "explanation": "DLP needs to see content. Inspecting TLS at a controlled point, with exceptions for sensitive categories such as banking and health, or inspecting on the endpoint before encryption, restores visibility.",
+    "distractor_rationales": {
+      "A": "Blocking unsanctioned services helps, but sensitive uploads to sanctioned services still go uninspected.",
+      "C": "Scanning at rest finds stored files but does not see what leaves over encrypted channels.",
+      "D": "DNS filtering blocks some sites but does not inspect what is uploaded to allowed ones."
+    },
+    "references_topic": "DLP and encrypted traffic",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0074",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "End-of-life assets",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A retired application server was powered off and left in the rack. Months later, its DNS name, service accounts, and TLS certificate were all still active. What should the decommissioning process include?",
+    "options": {
+      "A": "Powering off the server and removing it from monitoring",
+      "B": "Removing it from the asset inventory and from DNS records only",
+      "C": "Revoking its credentials, removing its records, and sanitizing its drives",
+      "D": "Wiping the drives and returning the hardware to the spares stock"
+    },
+    "answer": "C",
+    "explanation": "Decommissioning must remove everything that could be reused by an attacker, including credentials, certificates, and name records, and must sanitize storage before disposal.",
+    "distractor_rationales": {
+      "A": "Powering off leaves the accounts, certificates, and DNS name live and usable.",
+      "B": "Records are only part of it. Accounts and certificates stay active, and the drives still hold data.",
+      "D": "Wiping handles the data, but accounts, certificates, and DNS entries stay active."
+    },
+    "references_topic": "Decommissioning checklist",
+    "version": "0.4"
+  },
+  {
+    "id": "D2-0075",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "DLP, DRM, and CASB",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A manufacturer emails price lists to 200 independent distributors, who save them on their own computers. The lists change every quarter, and distributors keep quoting from old copies. Which technology would BEST stop an old copy from being opened?",
+    "options": {
+      "A": "DLP on the mail gateway that inspects each price list",
+      "B": "A CASB that controls who can download each price list",
+      "C": "A file-sharing link that expires at the quarter's end",
+      "D": "Digital rights management that sets a date on each file"
+    },
+    "answer": "D",
+    "explanation": "The files sit on computers that the manufacturer does not control, so the protection has to travel with the file. Digital rights management does this: the file checks its usage rules when someone opens it, and it stops opening after the date set. DLP, a CASB, and an expiring link all act on the way to the distributor. None of them affects a copy that has already been saved.",
+    "distractor_rationales": {
+      "A": "Wrong moment: DLP can stop a file from leaving, but these files are meant to leave.",
+      "B": "Wrong moment: a CASB can control the download, but not the saved copy afterward.",
+      "C": "Close, but not enough: the link stops new downloads, but copies already saved still open."
+    },
+    "references_topic": "Choosing DRM for post-delivery control",
+    "version": "0.4"
+  }
+]

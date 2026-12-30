@@ -1,0 +1,962 @@
+[
+  {
+    "id": "D1-0081",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Professional ethics",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "A salesperson at a small retailer asks a friend, who is a security professional, to check the retailer's website for weaknesses. What should the professional do FIRST?",
+    "options": {
+      "A": "Agree with the friend in writing on the scope and test dates",
+      "B": "Study the site through public sources and report what is seen",
+      "C": "Ask who at the retailer has the authority to approve a test",
+      "D": "Sign a nondisclosure agreement that covers the test results"
+    },
+    "answer": "C",
+    "explanation": "This is the authorization stage, before any testing. Only someone with authority over the site can permit a test, and a salesperson does not have it. A written scope is good practice, but this one would be agreed with the wrong person. Public sources are open to anyone, but reporting weaknesses to an unauthorized employee starts work nobody approved. A nondisclosure agreement protects findings but grants no permission.",
+    "distractor_rationales": {
+      "A": "Wrong role: the scope is in writing, but a salesperson cannot authorize the test.",
+      "B": "Technical care ahead of authorization: even passive reconnaissance and reporting weaknesses to an unauthorized employee start an unapproved engagement.",
+      "D": "Right action, wrong sequence: confidentiality terms matter once the test is authorized."
+    },
+    "references_topic": "Testing without owner authorization",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0082",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Professional ethics",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A colleague who is preparing for a certification exam asks for help from someone who passed it last week. Candidates agree not to disclose what is in the exam. What is the appropriate response?",
+    "options": {
+      "A": "Name the topics that came up most often, but no questions",
+      "B": "Write new practice questions and answers based on real ones",
+      "C": "Describe the questions that seemed unclear or out of date",
+      "D": "Suggest the public exam outline and share study habits"
+    },
+    "answer": "D",
+    "explanation": "The agreement covers what is in the exam, not only the exact wording of the questions. The public outline and personal study habits help the colleague without revealing anything. Naming the topics that came up, copying the style of real questions, and describing unclear ones all pass on content that candidates agreed to protect. Feedback about a poor question belongs with the exam provider.",
+    "distractor_rationales": {
+      "A": "Still disclosure: which topics came up is part of what the exam contained.",
+      "B": "Still disclosure: questions modeled on real ones pass on their content in other words.",
+      "C": "Wrong audience: concerns about a question should go to the exam provider."
+    },
+    "references_topic": "Protecting certification exam content",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0083",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security concepts",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Ransomware encrypts a clinic's scheduling database. Investigators confirm that no data left the network. Which effect did the attack MOST directly have?",
+    "options": {
+      "A": "Loss of availability",
+      "B": "Loss of confidentiality",
+      "C": "Loss of nonrepudiation",
+      "D": "Loss of authenticity"
+    },
+    "answer": "A",
+    "explanation": "The data was not disclosed, but staff can no longer use it. Loss of access to systems and data is an availability impact.",
+    "distractor_rationales": {
+      "B": "With no data taken, confidentiality was not the main impact.",
+      "C": "Nonrepudiation concerns proof of who performed an action.",
+      "D": "Nothing indicates the software itself was not genuine."
+    },
+    "references_topic": "Ransomware and availability",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0084",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security governance and roles",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the main purpose of an information security steering committee?",
+    "options": {
+      "A": "To perform the daily monitoring of security alerts from across the enterprise",
+      "B": "To align security priorities with business strategy across departments",
+      "C": "To write and maintain the configuration standards for all network devices",
+      "D": "To conduct penetration tests of new applications before they go live"
+    },
+    "answer": "B",
+    "explanation": "A steering committee brings together leaders from across the business to set security direction, approve priorities, and resolve conflicts so security supports business goals.",
+    "distractor_rationales": {
+      "A": "Alert monitoring is a security operations function.",
+      "C": "Configuration standards are written by technical teams.",
+      "D": "Penetration testing is performed by testers, not a governance committee."
+    },
+    "references_topic": "Security steering committee",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0085",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Legal, regulatory, and contractual compliance",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A merchant must comply with the Payment Card Industry Data Security Standard (PCI DSS). What type of obligation is this for the merchant?",
+    "options": {
+      "A": "A law passed by a national legislature",
+      "B": "A regulation issued by a public agency",
+      "C": "A contract duty under card brand rules",
+      "D": "A voluntary guide to good practice"
+    },
+    "answer": "C",
+    "explanation": "PCI DSS is an industry standard. Merchants are bound to it through their merchant agreements with acquiring banks, which pass down the card brands' rules and can impose fines or end card acceptance.",
+    "distractor_rationales": {
+      "A": "PCI DSS is not a law passed by a legislature.",
+      "B": "It is not issued by a government regulator, although some laws reference it.",
+      "D": "PCI DSS is not voluntary for a merchant that accepts cards. Noncompliance has real consequences under the contract."
+    },
+    "references_topic": "PCI DSS as a contractual obligation",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0086",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Privacy and transborder data flow",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A newsletter signup form asks for name, email, birth date, gender, and household income, although only the email is needed to send the newsletter. Which privacy principle does this form violate?",
+    "options": {
+      "A": "Accuracy of personal data",
+      "B": "Storage limitation",
+      "C": "Transparency to data subjects",
+      "D": "Data minimization"
+    },
+    "answer": "D",
+    "explanation": "Data minimization means collecting only the personal data needed for the stated purpose. The extra fields are unnecessary for sending a newsletter.",
+    "distractor_rationales": {
+      "A": "Accuracy concerns keeping data correct, not how much is collected.",
+      "B": "Storage limitation concerns how long data is kept.",
+      "C": "Transparency concerns telling people how their data is used."
+    },
+    "references_topic": "Data minimization",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0087",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Intellectual property and licensing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which form of intellectual property protection mainly covers a company's brand name and logo?",
+    "options": {
+      "A": "Trademark protection",
+      "B": "Patent protection",
+      "C": "Trade secret protection",
+      "D": "Copyright protection"
+    },
+    "answer": "A",
+    "explanation": "Trademarks protect names, logos, and other marks that identify the source of goods or services.",
+    "distractor_rationales": {
+      "B": "Patents protect inventions, not brand names.",
+      "C": "Trade secrets protect confidential business information.",
+      "D": "Copyright protects original works such as documents and code. A logo's artwork may qualify too, but a brand name does not."
+    },
+    "references_topic": "Trademarks",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0088",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Investigation types",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Two companies disagree over whether one breached a contract to deliver secure software. Which type of investigation supports this dispute?",
+    "options": {
+      "A": "Criminal investigation",
+      "B": "Civil investigation",
+      "C": "Administrative investigation",
+      "D": "Regulatory investigation"
+    },
+    "answer": "B",
+    "explanation": "Disputes between private parties, such as breach of contract claims, are civil matters and are decided on the preponderance of the evidence.",
+    "distractor_rationales": {
+      "A": "Criminal investigations concern violations of criminal law prosecuted by the state.",
+      "C": "Administrative investigations usually cover operational or policy matters, often internal, and they are not the investigation described here.",
+      "D": "Regulatory investigations are driven by a government agency's authority."
+    },
+    "references_topic": "Civil investigations",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0089",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Policies, standards, procedures, and guidelines",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the term for the minimum security configuration that every system of a given type must meet, such as all Windows servers?",
+    "options": {
+      "A": "Guideline",
+      "B": "Policy",
+      "C": "Baseline",
+      "D": "Procedure"
+    },
+    "answer": "C",
+    "explanation": "A baseline defines the minimum security settings required for a category of systems. Systems may exceed it but must not fall below it.",
+    "distractor_rationales": {
+      "A": "Guidelines are recommendations, not mandatory minimums.",
+      "B": "Policies are high-level statements of intent.",
+      "D": "Procedures are step-by-step instructions for performing tasks."
+    },
+    "references_topic": "Security baselines",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0090",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Business continuity and BIA",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A business can tolerate losing no more than four hours of transaction data. Which approach meets this recovery point objective?",
+    "options": {
+      "A": "Nightly backups at midnight retained for thirty days",
+      "B": "Weekly full backups with daily differential backups in between",
+      "C": "A recovery site that can be running within four hours of a disaster",
+      "D": "Backups or replication at least every four hours"
+    },
+    "answer": "D",
+    "explanation": "The RPO is the maximum acceptable data loss measured in time, so data must be captured at least every four hours.",
+    "distractor_rationales": {
+      "A": "Nightly backups could lose up to 24 hours of data.",
+      "B": "Daily differentials could still lose a full day of data.",
+      "C": "Being running within four hours describes the recovery time objective, not the RPO."
+    },
+    "references_topic": "Recovery point objective",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0091",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Personnel security",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which document do new employees typically sign at onboarding to confirm they understand how they may and may not use company systems?",
+    "options": {
+      "A": "Acceptable use policy",
+      "B": "Business impact analysis",
+      "C": "Nondisclosure agreement",
+      "D": "Information classification policy"
+    },
+    "answer": "A",
+    "explanation": "An acceptable use policy defines permitted and prohibited use of company systems, and signing it records the employee's acknowledgment.",
+    "distractor_rationales": {
+      "B": "A business impact analysis assesses the effect of disruptions.",
+      "C": "An NDA protects confidential information. It does not set the rules for using company systems.",
+      "D": "The classification policy says how to label and handle information, not how systems may be used."
+    },
+    "references_topic": "Acceptable use policy",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0092",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk assessment and analysis",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A server farm is valued at $500,000. A fire would destroy 30% of its value. What is the single loss expectancy (SLE)?",
+    "options": {
+      "A": "$350,000",
+      "B": "$150,000",
+      "C": "$15,000",
+      "D": "$1,666,667"
+    },
+    "answer": "B",
+    "explanation": "SLE = asset value × exposure factor = $500,000 × 0.30 = $150,000.",
+    "distractor_rationales": {
+      "A": "$350,000 is the value that would remain, not the loss.",
+      "C": "$15,000 misplaces the decimal point.",
+      "D": "$1,666,667 divides by the exposure factor instead of multiplying."
+    },
+    "references_topic": "Single loss expectancy",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0093",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security concepts",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which control PRIMARILY supports integrity rather than confidentiality?",
+    "options": {
+      "A": "Encrypting laptops so that data on lost devices cannot be read",
+      "B": "Classifying documents so that staff know who may view them",
+      "C": "Raising an alert when system files are changed without approval",
+      "D": "Privacy screens that stop onlookers from reading a display"
+    },
+    "answer": "C",
+    "explanation": "File integrity monitoring detects unauthorized changes to files, which is an integrity concern.",
+    "distractor_rationales": {
+      "A": "Disk encryption protects confidentiality.",
+      "B": "Classification guides who may see data, supporting confidentiality.",
+      "D": "Privacy screens prevent disclosure, supporting confidentiality."
+    },
+    "references_topic": "Integrity controls",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0094",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security concepts",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A clerk whose job includes updating supplier records changed one supplier's bank details and diverted a payment. The change was logged correctly and was found a month later. Which control would MOST directly have prevented the loss?",
+    "options": {
+      "A": "An alert to a manager each time bank details are changed",
+      "B": "A second sign-in step before bank details can be changed",
+      "C": "A monthly match of payments against supplier invoices",
+      "D": "A colleague's approval before new details take effect"
+    },
+    "answer": "D",
+    "explanation": "The clerk was authorized, so the control has to stop one person from completing the change alone. Approval by a colleague does that before any money moves. An alert arrives after the change, and the payment may already have gone. A second sign-in step proves that it is the clerk. A monthly match might find the loss sooner, but it cannot prevent it.",
+    "distractor_rationales": {
+      "A": "Detective, not preventive: the alert comes after the change and depends on a quick reaction.",
+      "B": "Wrong threat: it proves who the user is, and this user really was the clerk.",
+      "C": "Detective, not preventive: the match would find the payment after the money had gone."
+    },
+    "references_topic": "Protecting integrity with dual control",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0095",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security governance and roles",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A board gives its CISO ten minutes at a meeting where it will decide how much risk the company should carry next year. What should the briefing focus on?",
+    "options": {
+      "A": "The events that could hurt the business most next year",
+      "B": "The results of recent audits and the plan to close gaps",
+      "C": "The maturity of the program against its target and peers",
+      "D": "The incidents of last year and the lessons they taught"
+    },
+    "answer": "A",
+    "explanation": "The board is deciding how much risk to carry, so it needs to know what the main threats could cost the business and which go beyond its appetite. Audit results show gaps in controls, not what they could cost. Maturity scores compare the program with a target or with companies that may accept different risks. Past incidents add useful examples, but they do not show what could happen next year.",
+    "distractor_rationales": {
+      "B": "Partial: audits cover what was examined, and closing gaps is a matter for management.",
+      "C": "Context, not a basis: a maturity score does not say what a threat could cost the business.",
+      "D": "Looks backward: past incidents may not show the most serious risks for next year."
+    },
+    "references_topic": "Reporting security to the board",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0096",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Due care and due diligence",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Before it agrees to buy a smaller company, a buyer has its security team study the target's past breaches, controls, and open audit findings. Which concept does this work show?",
+    "options": {
+      "A": "Due care by the buyer",
+      "B": "Due diligence by the buyer",
+      "C": "Risk transfer to the buyer",
+      "D": "Risk avoidance by the buyer"
+    },
+    "answer": "B",
+    "explanation": "Due diligence is investigating and understanding risk before acting. Assessing the target before the deal is exactly that.",
+    "distractor_rationales": {
+      "A": "Due care is acting reasonably on known risks. This work gathers information before any action.",
+      "C": "Risk would pass to the buyer only if the deal closes, and nothing has been agreed yet.",
+      "D": "Avoidance would mean dropping the deal because of its risk. The buyer is still finding out what the risk is."
+    },
+    "references_topic": "Due diligence in acquisitions",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0097",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Legal, regulatory, and contractual compliance",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company must comply with several overlapping security regulations and customer contracts, and each audit team tests the same controls separately. What is the BEST way to reduce this duplication?",
+    "options": {
+      "A": "Buy a compliance tool that tracks each regulation's audits",
+      "B": "Assign a separate compliance team for each regulation so each can work independently",
+      "C": "Map all requirements to one set of controls and test each control once",
+      "D": "Schedule all the audits in the same quarter"
+    },
+    "answer": "C",
+    "explanation": "A common control framework maps many requirements to a single control set, so each control is implemented and evidenced once and reused across audits.",
+    "distractor_rationales": {
+      "A": "A tool can track the separate audits, but without a unified control set it only tracks the duplication.",
+      "B": "Separate teams increase duplication.",
+      "D": "Scheduling them together saves calendar time, not the duplicated testing of the same controls."
+    },
+    "references_topic": "Common control frameworks",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0098",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Legal, regulatory, and contractual compliance",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An auditor asks for proof that quarterly access reviews were performed last year. Which evidence is BEST?",
+    "options": {
+      "A": "A statement from the IT manager confirming that the reviews took place as planned",
+      "B": "The access review policy document describing how often reviews should be done",
+      "C": "A screenshot of the review tool's home page taken on the day of the audit",
+      "D": "Dated review records showing reviewers' decisions and resulting removals"
+    },
+    "answer": "D",
+    "explanation": "Dated records with reviewer decisions and follow-up actions show that each review actually happened and was acted on.",
+    "distractor_rationales": {
+      "A": "A verbal or written assurance is weak evidence.",
+      "B": "A policy shows intent, not performance.",
+      "C": "A current screenshot says nothing about last year's reviews."
+    },
+    "references_topic": "Retaining compliance evidence",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0099",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Privacy and transborder data flow",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Analysts replace customer names with random tokens, while a separate team keeps the table that maps tokens back to names. How should this data set be treated?",
+    "options": {
+      "A": "As pseudonymized personal data that still needs protection",
+      "B": "As anonymous data that is no longer subject to privacy law",
+      "C": "As sensitive data that must be deleted after the analysis",
+      "D": "As non-personal data, provided the token table is encrypted"
+    },
+    "answer": "A",
+    "explanation": "Because the mapping table exists, the data can be re-identified. Pseudonymization reduces risk, but the data is still personal data.",
+    "distractor_rationales": {
+      "B": "True anonymization is irreversible, which is not the case here.",
+      "C": "Retention depends on purpose and law, not on tokenization. The key point is that it remains personal data.",
+      "D": "Encrypting the mapping table protects it, but the data can still be re-identified, so it stays personal data."
+    },
+    "references_topic": "Pseudonymization",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0100",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Intellectual property and licensing",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which statement about patents is TRUE?",
+    "options": {
+      "A": "They protect an invention indefinitely as long as it is kept confidential by the owner",
+      "B": "They grant exclusive rights for a limited term in exchange for public disclosure",
+      "C": "They protect the expression of an idea, such as source code, from being copied",
+      "D": "They protect a company's logo and product names used in the marketplace"
+    },
+    "answer": "B",
+    "explanation": "A patent gives its owner exclusive rights to an invention for a limited period, typically about 20 years, in exchange for publicly disclosing how it works.",
+    "distractor_rationales": {
+      "A": "Indefinite protection through secrecy describes a trade secret.",
+      "C": "Protecting the expression of an idea describes copyright.",
+      "D": "Logos and names are protected by trademarks."
+    },
+    "references_topic": "Patents",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0101",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Investigation types",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Attackers who copied a customer database demand payment and threaten to publish it in 72 hours. Containment is complete and evidence is preserved. The response plan does not cover extortion. What should the incident manager do NEXT?",
+    "options": {
+      "A": "Report the extortion to the police and share the evidence",
+      "B": "Notify the affected customers and the regulator of the theft",
+      "C": "Take the decision on police to counsel and the executives",
+      "D": "Have senior management approve a reply to buy more time"
+    },
+    "answer": "C",
+    "explanation": "With no plan for extortion, the next step is to put the decision with those who hold the authority. Involving the police has legal and business consequences, so counsel and the executives decide. Reporting directly may prove right, but it is not the incident manager's call. Notices follow once counsel confirms who must be told. Replying to the attackers assumes a strategy nobody has chosen.",
+    "distractor_rationales": {
+      "A": "Wrong role: the step may be right, but the incident manager cannot decide it alone.",
+      "B": "Right action, wrong sequence: a legal deadline may already be running, but counsel first confirms who must be told, by when, and how.",
+      "D": "Action before strategy: a reply opens negotiations before anyone has decided to negotiate."
+    },
+    "references_topic": "Involving law enforcement",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0102",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Policies, standards, procedures, and guidelines",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "The security policy was last updated six years ago and refers to technologies the company no longer uses. What is the BEST long-term fix?",
+    "options": {
+      "A": "Rewrite the policy now and then leave it unchanged until the next audit finding",
+      "B": "Add an appendix that lists the technologies now in use",
+      "C": "Ask each department to write its own policy that matches its current technology",
+      "D": "Review it on a set schedule and after major changes, keeping it tech-neutral"
+    },
+    "answer": "D",
+    "explanation": "Policies should be reviewed regularly and when the business changes. Keeping them free of specific technologies means they stay valid while standards change underneath.",
+    "distractor_rationales": {
+      "A": "A one-time rewrite repeats the problem.",
+      "B": "An appendix of current technology will go stale the same way. Policy should stay technology-neutral, with specifics in standards.",
+      "C": "Separate departmental policies create inconsistency."
+    },
+    "references_topic": "Policy review cycles",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0103",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Policies, standards, procedures, and guidelines",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which type of document is high-level, technology-neutral, and approved by senior management?",
+    "options": {
+      "A": "Security policy",
+      "B": "Security standard",
+      "C": "Security procedure",
+      "D": "Security guideline"
+    },
+    "answer": "A",
+    "explanation": "Policies state management's intent and direction at a high level. Standards, procedures, and guidelines add the specific detail beneath them.",
+    "distractor_rationales": {
+      "B": "Standards are specific, and they often name technologies or settings.",
+      "C": "Procedures give detailed, step-by-step instructions for one task.",
+      "D": "Guidelines are optional recommendations."
+    },
+    "references_topic": "Characteristics of policies",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0104",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Personnel security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A senior network administrator gives two weeks' notice to join a competitor. Management requires the administrator to transition critical, undocumented production systems to colleagues before leaving. What is the BEST approach for the notice period?",
+    "options": {
+      "A": "Disable the accounts today and pay out the notice period",
+      "B": "Restrict the accounts to least-privilege access and log their use",
+      "C": "Keep the accounts as they are and record the sessions",
+      "D": "Hold the exit interview now and restate the NDA terms"
+    },
+    "answer": "B",
+    "explanation": "During a notice period the manager balances insider risk against continuity, and management has ruled that the transition must happen. Restricting the accounts to what that work needs, and logging their use, lowers the risk while it goes on. Disabling the accounts suits a hostile exit but would break management's requirement. Recording sessions shows misuse after it happens. Restating the terms is worthwhile but leaves full privileges in place.",
+    "distractor_rationales": {
+      "A": "Violates a management directive: cutting access today is a common choice for someone joining a competitor, but these systems are undocumented and management requires their transition first.",
+      "C": "Detective in place of preventive: full privileges remain for two weeks.",
+      "D": "Governance step that leaves the exposure: a reminder does not limit what the accounts can do."
+    },
+    "references_topic": "Privileged users giving notice",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0105",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk assessment and analysis",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "What is a common weakness of purely quantitative risk analysis?",
+    "options": {
+      "A": "It cannot express risk in monetary terms that executives understand",
+      "B": "It ignores the value of assets when estimating the size of losses",
+      "C": "It relies on accurate probability and loss data that is often unavailable",
+      "D": "It produces results too subjective to audit"
+    },
+    "answer": "C",
+    "explanation": "Quantitative analysis needs reliable numbers for asset values, exposure, and frequency. When data is sparse, the precise-looking results can be misleading.",
+    "distractor_rationales": {
+      "A": "Monetary results are a strength of quantitative analysis.",
+      "B": "Asset value is central to quantitative analysis.",
+      "D": "Subjectivity is the usual criticism of qualitative analysis. Quantitative analysis struggles instead with missing data."
+    },
+    "references_topic": "Limits of quantitative analysis",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0106",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk response and control selection",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company buys a cyber insurance policy that covers the costs of breach response and notification. Which risk response is this?",
+    "options": {
+      "A": "Risk avoidance",
+      "B": "Risk acceptance",
+      "C": "Risk mitigation",
+      "D": "Risk transfer"
+    },
+    "answer": "D",
+    "explanation": "Insurance shifts the financial impact of a loss to a third party, which is risk transfer. The company still owns the risk and its reputational effects.",
+    "distractor_rationales": {
+      "A": "Avoidance stops the activity that creates the risk.",
+      "B": "Acceptance keeps the risk without further action.",
+      "C": "Mitigation reduces likelihood or impact with controls."
+    },
+    "references_topic": "Risk transfer through insurance",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0107",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk response and control selection",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A project team wants to launch with a compliance gap that is rated high. Under the board's risk appetite, project sponsors may accept only low regulatory risks. The sponsor is ready to sign, and compensating controls would bring the gap down to medium. What should the security manager do?",
+    "options": {
+      "A": "Take the decision to an executive with the authority for it",
+      "B": "Have the sponsor sign a policy exception with a closing date",
+      "C": "Add the compensating controls, and then have the sponsor sign",
+      "D": "Hold the launch back until the team has closed the gap fully"
+    },
+    "answer": "A",
+    "explanation": "The sponsor can accept only low risks. This one is high today and would still be medium with the extra controls, so either way the decision belongs to someone more senior. Compensating controls and a dated exception are useful parts of the proposal, but they do not give the sponsor the authority. Holding the launch may turn out to be right, yet that choice is also for the executive.",
+    "distractor_rationales": {
+      "B": "Wrong authority: a dated exception is good practice, but the sponsor may accept only low risks.",
+      "C": "Not enough: the controls help, but a medium risk is still above what the sponsor may accept.",
+      "D": "Wrong authority: delay is a real choice, but weighing it against the risk is the executive's decision."
+    },
+    "references_topic": "Risk appetite limits",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0108",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Threat modeling",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Customers of an online store can place orders, but the system keeps no reliable record of who placed each one. A customer denies placing an order, and the store cannot prove otherwise. Which STRIDE category describes this threat?",
+    "options": {
+      "A": "Tampering",
+      "B": "Repudiation",
+      "C": "Information disclosure",
+      "D": "Denial of service"
+    },
+    "answer": "B",
+    "explanation": "Repudiation is the ability to deny having performed an action because there is no trustworthy evidence. Secure logging and signatures address it.",
+    "distractor_rationales": {
+      "A": "Tampering is unauthorized modification of data.",
+      "C": "Information disclosure is exposure of data to unauthorized parties.",
+      "D": "Denial of service makes a system unavailable."
+    },
+    "references_topic": "STRIDE repudiation",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0109",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Threat modeling",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "When threat modeling from a data flow diagram, where should the team look MOST closely for threats?",
+    "options": {
+      "A": "Inside each process, where the business logic runs",
+      "B": "At external entities, where users first appear",
+      "C": "Where data crosses trust boundaries between components",
+      "D": "At data stores that hold the most records"
+    },
+    "answer": "C",
+    "explanation": "Trust boundaries are where data moves between zones of different privilege, such as from the internet to an application. Most attacks target these crossings.",
+    "distractor_rationales": {
+      "A": "Processes matter, but threats concentrate where data moves between different levels of trust.",
+      "B": "External entities are one side of a boundary. The crossing itself is where to look most closely.",
+      "D": "Record volume affects impact, but trust boundaries are where most threats arise."
+    },
+    "references_topic": "Trust boundaries in data flow diagrams",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0110",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security awareness, education, and training",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Attackers are sending convincing fake invoices and CEO payment requests to the finance team, mostly from lookalike domains and compromised partner mailboxes. General annual awareness training has not stopped the losses. What is the BEST next step?",
+    "options": {
+      "A": "Repeat the same general awareness training every month for all employees",
+      "B": "Enable DMARC and add external-sender banners to all incoming email",
+      "C": "Run monthly invoice-fraud phishing simulations for the finance team",
+      "D": "Give finance targeted training and require call-back checks on payment changes"
+    },
+    "answer": "D",
+    "explanation": "Role-specific training for the people targeted, backed by a verification procedure, addresses business email compromise directly.",
+    "distractor_rationales": {
+      "A": "More generic training does not address the specific attack.",
+      "B": "Email authentication and banners help, but DMARC does not stop lookalike domains, and compromised partner mailboxes can pass authentication. The payment process needs verification.",
+      "C": "Simulations measure behavior, but without a verification step one convincing request can still move money."
+    },
+    "references_topic": "Targeted training for business email compromise",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0111",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Professional ethics",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Management asks the security team to track employees' phone locations around the clock, including off duty. Local law allows it. What should the security professional do?",
+    "options": {
+      "A": "Advise limiting tracking to work needs, since legal is not the same as ethical",
+      "B": "Implement it as requested, since the law allows it and management has already decided",
+      "C": "Implement it, but publish the tracking in the employee handbook",
+      "D": "Ask legal to confirm the law before implementing it"
+    },
+    "answer": "A",
+    "explanation": "Ethics can require more than the law. The professional should advise limiting collection to legitimate business needs and being transparent, while respecting management's final authority.",
+    "distractor_rationales": {
+      "B": "Legality alone does not make excessive monitoring appropriate.",
+      "C": "Transparency helps, but off-duty tracking still goes far beyond what the job needs.",
+      "D": "The stem already says the law allows it. The question is whether it is proportionate and ethical."
+    },
+    "references_topic": "Legal but unethical monitoring",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0112",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security governance and roles",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "After a cloud storage bucket was left public, the infrastructure team and the application team each said the other was responsible for its configuration. The bucket has since been made private and the exposure reviewed. What should happen FIRST?",
+    "options": {
+      "A": "Have both teams document the incident and close the ticket",
+      "B": "Have management define and document ownership, for example in a RACI chart",
+      "C": "Turn on a cloud posture tool that flags public buckets",
+      "D": "Ask the security team to take over the configuration of every cloud resource"
+    },
+    "answer": "B",
+    "explanation": "The root cause is unclear accountability. Management should assign ownership explicitly so every resource has a responsible and accountable party.",
+    "distractor_rationales": {
+      "A": "Closing the ticket leaves ownership undefined, so the dispute will recur on the next resource.",
+      "C": "Detection helps, but alerts still need an owner. The root cause is undefined ownership.",
+      "D": "Centralizing all configuration in security creates a bottleneck and blurs accountability."
+    },
+    "references_topic": "Defining ownership with RACI",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0113",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Due care and due diligence",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A vendor advisory warned of a critical flaw in a company's VPN appliance and supplied a fix. The security team read the advisory, rated it critical, and logged it. Nine months later the fix had not been applied, and attackers used the flaw to steal customer data. What is the STRONGEST basis for a claim against the company?",
+    "options": {
+      "A": "Poor due diligence, because it had not learned of the flaw",
+      "B": "Vicarious liability, because the vendor's product was at fault",
+      "C": "Negligence, because it knew of the flaw and did not act on it",
+      "D": "Strict liability, because the stolen data was about customers"
+    },
+    "answer": "C",
+    "explanation": "Due diligence is finding out about a risk, and the team did that when it read and rated the advisory. Due care is acting reasonably on what is known. Leaving a critical flaw open for nine months with a fix in hand falls short of that, which supports a negligence claim. Such claims usually turn on whether reasonable care was taken, not on the loss alone.",
+    "distractor_rationales": {
+      "A": "Wrong failure: the team had read the advisory and rated it, so the company did know of the flaw.",
+      "B": "Wrong relationship: this usually makes an employer answer for its staff, not a customer for its vendor.",
+      "D": "Wrong standard: strict liability needs no fault, but data breach claims usually ask whether reasonable care was taken."
+    },
+    "references_topic": "Negligence from unaddressed known risk",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0114",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Privacy and transborder data flow",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company receives an email asking for all the personal data it holds about one of its customers. The message came from an address that is not on file. The data sits in twelve systems, all listed in a current data inventory, and the legal deadline is 30 days away. What should the privacy team do FIRST?",
+    "options": {
+      "A": "Ask for more time, because the data is in twelve systems",
+      "B": "Tell the sender what is held and when to expect the copy",
+      "C": "Collect the data and remove details about other people",
+      "D": "Check the sender's identity, and then locate the data"
+    },
+    "answer": "D",
+    "explanation": "The address is not on file, so the sender could be an impostor. Checking identity comes before anything is collected or confirmed. The inventory then shows where to look, and 30 days leaves time to do it. Removing details about other people is a necessary step, but it comes later. Even a list of what is held would tell a stranger something about the customer.",
+    "distractor_rationales": {
+      "A": "Not needed yet: extensions exist for complex requests, but the inventory shows where the data is and there is time.",
+      "B": "Wrong order: a prompt reply is good service, but this one confirms facts about the customer to an unverified sender.",
+      "C": "Wrong order: other people's details must come out before release, but first the team must know who is asking."
+    },
+    "references_topic": "Handling data subject access requests",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0115",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk assessment and analysis",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Business units rate risks with different scales and definitions, so leadership cannot compare them in the enterprise risk register. What is the BEST fix?",
+    "options": {
+      "A": "Adopt one rating method with defined likelihood and impact criteria for everyone",
+      "B": "Let each unit keep its scale and add a mapping table to the register",
+      "C": "Rate every risk by its estimated annual dollar loss alone",
+      "D": "Ask the external auditors to re-rate all of the risks once each year"
+    },
+    "answer": "A",
+    "explanation": "A common methodology with defined criteria makes ratings comparable, so leadership can prioritize across the whole organization.",
+    "distractor_rationales": {
+      "B": "A mapping table is a weaker, less consistent fix than one method, because the scales define likelihood and impact differently.",
+      "C": "Dollar-only ratings need quantitative loss data the units may not have, and they ignore non-monetary impacts.",
+      "D": "Annual external re-rating does not fix day-to-day consistency and removes ownership."
+    },
+    "references_topic": "Consistent risk rating criteria",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0116",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Risk response and control selection",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Two years ago, senior management accepted the risk of a legacy server that can no longer be patched. The server was reachable only from inside the company. The acceptance runs for three years. Last month the server was opened to the internet for a new partner. What should the risk manager do FIRST?",
+    "options": {
+      "A": "Review the risk when the acceptance is due for renewal",
+      "B": "Reassess the risk, because the facts behind it changed",
+      "C": "Ask management to extend the acceptance to the partner",
+      "D": "Plan the replacement of the server with a supported one"
+    },
+    "answer": "B",
+    "explanation": "Management accepted the risk of an internal server. Opening it to the internet makes an attack far more likely, so the old decision no longer covers the situation, even though its end date is a year away. A fresh assessment tells management what it is now being asked to accept. Extending the acceptance or replacing the server may follow, but both depend on that result.",
+    "distractor_rationales": {
+      "A": "Relies on the date: scheduled reviews are sound, but a major change calls for a review now.",
+      "C": "Wrong order: management may agree in the end, but it would be signing without a current picture of the risk.",
+      "D": "Wrong order: replacement may be the best treatment, but the size of the risk decides how soon and at what cost."
+    },
+    "references_topic": "Revisiting accepted risks",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0117",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Business continuity and BIA",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company's order process depends on a third-party payment gateway, but the business impact analysis lists only internal systems. What is the BEST correction?",
+    "options": {
+      "A": "Note the gateway as an accepted risk outside the BIA's scope",
+      "B": "Rely on the gateway's SLA credits to cover outage losses",
+      "C": "Add upstream dependencies, including vendors, to the BIA and continuity plans",
+      "D": "Contract a second payment gateway as a hot standby for orders"
+    },
+    "answer": "C",
+    "explanation": "A BIA must capture every dependency a critical process needs, including external providers, so continuity plans cover their failure.",
+    "distractor_rationales": {
+      "A": "The order process cannot run without the gateway, so its outage impact must be analyzed, not set aside.",
+      "B": "SLA credits are usually small and do not restore orders. The dependency still needs analysis and a continuity plan.",
+      "D": "A standby gateway may be the right strategy, but the BIA must first capture the dependency and its impact."
+    },
+    "references_topic": "Third-party dependencies in the BIA",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0118",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Supply chain risk management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A cloud vendor that processes the company's customer data uses several subcontractors, which the company learned about only by accident. What contract provision BEST addresses this?",
+    "options": {
+      "A": "A right to audit the vendor once a year",
+      "B": "A clause making the vendor liable for subcontractor breaches",
+      "C": "A requirement that the company audit each subcontractor directly every month",
+      "D": "Disclosure and approval of subprocessors, with security terms flowed down"
+    },
+    "answer": "D",
+    "explanation": "The company must know who handles its data and ensure the same protections apply. Disclosure, approval rights, and flow-down clauses extend oversight to fourth parties.",
+    "distractor_rationales": {
+      "A": "An audit may reveal subcontractors, but it gives no approval or control over which subprocessors handle the data, and once a year is not proactive disclosure.",
+      "B": "Liability helps after a breach, but the company still would not know or approve who processes its data.",
+      "C": "Monthly direct audits of every subcontractor are impractical."
+    },
+    "references_topic": "Subprocessor oversight",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0119",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Supply chain risk management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A small third-party risk team must oversee 500 vendors. What is the BEST approach?",
+    "options": {
+      "A": "Tier vendors by data access and criticality, and assess the highest tiers most deeply",
+      "B": "Send the same long questionnaire to all 500 vendors every year and review each one",
+      "C": "Rely on each vendor's SOC 2 report in place of assessments",
+      "D": "Assess only the vendors that have reported a security breach in the past"
+    },
+    "answer": "A",
+    "explanation": "Risk-based tiering puts limited effort where the exposure is greatest, with lighter review for low-risk vendors.",
+    "distractor_rationales": {
+      "B": "Treating every vendor the same wastes effort and overwhelms the team.",
+      "C": "Many vendors have no SOC 2, and reports may not cover the services used. Effort should follow risk tiers.",
+      "D": "Past breaches are only one signal; high-risk vendors without breaches would be missed."
+    },
+    "references_topic": "Tiering vendors by risk",
+    "version": "0.4"
+  },
+  {
+    "id": "D1-0120",
+    "domain": 1,
+    "domain_name": "Security and Risk Management",
+    "subtopic": "Security awareness, education, and training",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Development teams ignore generic security training, and security reviews keep finding the same flaws. What is the BEST way to improve secure development behavior?",
+    "options": {
+      "A": "Require each developer to repeat the same generic training module every month",
+      "B": "Build a security champions program with role-based training for developers",
+      "C": "Add a static analysis gate that blocks builds with findings",
+      "D": "Commission an external code audit before every release"
+    },
+    "answer": "B",
+    "explanation": "Champions embedded in each team, supported by role-specific training, bring security knowledge into daily work and scale the security team's reach.",
+    "distractor_rationales": {
+      "A": "Repeating generic training that already failed will not change behavior.",
+      "C": "Scanning catches some flaws late, but it does not build the skills that stop developers introducing them.",
+      "D": "External audits find flaws after they are written, at high cost. Embedded champions change behavior at the source."
+    },
+    "references_topic": "Security champions",
+    "version": "0.4"
+  }
+]

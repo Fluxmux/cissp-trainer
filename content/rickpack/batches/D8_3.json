@@ -1,0 +1,602 @@
+[
+  {
+    "id": "D8-0026",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "SDLC integration",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "In which SDLC phase should security requirements FIRST be defined?",
+    "options": {
+      "A": "Testing, once the application is feature complete and ready for review",
+      "B": "Deployment, when the operations team configures the production servers",
+      "C": "Maintenance, after the first round of user feedback has been collected",
+      "D": "Requirements gathering, alongside the functional requirements"
+    },
+    "answer": "D",
+    "explanation": "Security requirements belong with functional requirements from the start, so design, coding, and testing can all build toward them.",
+    "distractor_rationales": {
+      "A": "Defining requirements at testing time means rework and missed controls.",
+      "B": "Deployment is too late to shape the design.",
+      "C": "Maintenance is far too late; flaws are already built in."
+    },
+    "references_topic": "Security requirements in early phases",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0027",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development methodologies",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which development methodology completes each phase fully before the next phase begins?",
+    "options": {
+      "A": "Waterfall",
+      "B": "Agile with two-week sprints and a continuously reprioritized backlog",
+      "C": "Spiral, which repeats planning, risk analysis, and building in cycles",
+      "D": "DevOps with continuous integration and frequent automated deployments"
+    },
+    "answer": "A",
+    "explanation": "Waterfall is sequential: requirements, design, implementation, testing, and deployment each finish before the next starts.",
+    "distractor_rationales": {
+      "B": "Agile works in short iterations that overlap these activities.",
+      "C": "Spiral repeats phases in risk-driven loops.",
+      "D": "DevOps delivers continuously rather than in sequential phases."
+    },
+    "references_topic": "Waterfall model",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0028",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software maturity models",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which software security maturity model is built from observing the practices that real organizations actually perform?",
+    "options": {
+      "A": "The Capability Maturity Model Integration for general process improvement",
+      "B": "BSIMM",
+      "C": "The OWASP Top 10 list of common web application risks",
+      "D": "The Common Criteria framework for evaluating security products"
+    },
+    "answer": "B",
+    "explanation": "BSIMM is descriptive: it reports what many organizations actually do, so a company can compare itself with peers. SAMM, by contrast, is prescriptive.",
+    "distractor_rationales": {
+      "A": "CMMI is a general process maturity model, not built from software security observations.",
+      "C": "The OWASP Top 10 is an awareness list of risks, not a maturity model.",
+      "D": "Common Criteria evaluates products, not an organization's practices."
+    },
+    "references_topic": "BSIMM as a descriptive model",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0029",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development ecosystem security",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "What is the BEST control to stop unreviewed code from being merged into the main branch?",
+    "options": {
+      "A": "Require developers to sign their commits with their GPG keys",
+      "B": "Run automated tests on every merge into the main branch",
+      "C": "Branch protection that requires an approved review before merging",
+      "D": "Review the main branch's commit history every week"
+    },
+    "answer": "C",
+    "explanation": "Branch protection enforces the rule in the platform itself: nothing merges to main without an approved review and passing checks.",
+    "distractor_rationales": {
+      "A": "Signed commits prove who wrote the code, not that anyone reviewed it.",
+      "B": "Tests check behavior but do not replace a human review before merging.",
+      "D": "A weekly review finds unreviewed merges after they are already in."
+    },
+    "references_topic": "Branch protection",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0030",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What should a web application show a user when an unexpected error occurs?",
+    "options": {
+      "A": "An error page with the name of the failed component",
+      "B": "A short message with the type of database error",
+      "C": "A detailed message, but after the user signs in",
+      "D": "A general message and a reference number"
+    },
+    "answer": "D",
+    "explanation": "Error details help attackers learn how an application is built. The user gets a general message and a reference number. The details go to a log on the server under the same number, so support staff and developers can find out what happened.",
+    "distractor_rationales": {
+      "A": "The name of a component tells an attacker which known flaws to look for.",
+      "B": "The type of database error can guide an attacker who is testing for injection, one request at a time.",
+      "C": "Attackers can have accounts too, and signed-in users do not need to see how the application works inside."
+    },
+    "references_topic": "Secure error messages",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0031",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A code review finds a production database password written directly in a source file. What is the BEST fix?",
+    "options": {
+      "A": "Load it from a secrets manager at runtime and rotate the exposed password",
+      "B": "Move the password to a config file kept in the same repository",
+      "C": "Restrict repository access to the database team only",
+      "D": "Remove it in a new commit and keep using the same password"
+    },
+    "answer": "A",
+    "explanation": "Secrets belong in a secrets manager, not in code. Because the password was in source control, it must also be rotated.",
+    "distractor_rationales": {
+      "B": "A config file in the repository is still committed source with the secret in it.",
+      "C": "Fewer readers help, but the password stays in code and history, and it is not rotated.",
+      "D": "The password remains in history and must be treated as exposed, so it needs rotating."
+    },
+    "references_topic": "Removing hard-coded credentials",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0032",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "API security",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "A public login API receives millions of password guesses per day from automated tools. What is the BEST control?",
+    "options": {
+      "A": "CAPTCHA on every login attempt for every user",
+      "B": "Rate limiting per account and per client, with alerts",
+      "C": "Lock each account permanently after five failed attempts",
+      "D": "Block the IP addresses that send the most guesses"
+    },
+    "answer": "B",
+    "explanation": "Rate limiting slows automated guessing sharply and alerts defenders, while leaving legitimate users largely unaffected. It is not perfect, since distributed or low-and-slow attacks can evade limits, so it works best alongside MFA.",
+    "distractor_rationales": {
+      "A": "CAPTCHA on every attempt burdens real users, and solving services can bypass it.",
+      "C": "Permanent lockouts let attackers lock out real customers.",
+      "D": "Automated tools rotate through many addresses."
+    },
+    "references_topic": "API rate limiting",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0033",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Change and release management",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which practice ensures that the code deployed to production is exactly the code that was tested?",
+    "options": {
+      "A": "Rebuilding the application from source separately in each environment before deploying it",
+      "B": "Tagging the release in version control before testing",
+      "C": "Promoting the same signed build artifact through each environment",
+      "D": "Running the same tests again in production after deploying"
+    },
+    "answer": "C",
+    "explanation": "Building once and promoting the same signed artifact from test to production means the tested bits are the deployed bits.",
+    "distractor_rationales": {
+      "A": "Separate rebuilds can differ due to changed dependencies or settings.",
+      "B": "A tag marks the source, but separate builds can still differ. Building once, signing that single artifact, and verifying the signature at each promotion keeps its identity consistent.",
+      "D": "Retesting finds differences after deployment instead of preventing them."
+    },
+    "references_topic": "Promoting the same build artifact",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0034",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development methodologies",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A team has moved from six-month projects to two-week sprints. The security team still does one review before each quarterly release, and it keeps finding flaws in code that is weeks old. What change BEST fits security into the new process?",
+    "options": {
+      "A": "Do the same full review at the end of each sprint, before the code is merged",
+      "B": "Hold a separate security sprint before each release to fix the findings",
+      "C": "Give the developers a secure coding course, and keep the release review",
+      "D": "Add security tasks to the backlog and checks to the definition of done"
+    },
+    "answer": "D",
+    "explanation": "With security tasks in the backlog, the work is planned and sized like any other. With checks in the definition of done, a story is not finished until its security tests pass. Flaws then come up while the code is fresh. The security team can still review high-risk changes in depth.",
+    "distractor_rationales": {
+      "A": "A full review takes days that a two-week sprint does not have, and it still comes after the code is written.",
+      "B": "This makes time for fixes, but the flaws are still found weeks after the code was written.",
+      "C": "Training helps, but the remaining flaws would still come to light at the release review."
+    },
+    "references_topic": "Security in agile sprints",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0035",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "SDLC integration",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "An internal application is being retired. Which security activity is MOST important in the disposal phase?",
+    "options": {
+      "A": "Dispose of its data per retention; revoke credentials and integrations",
+      "B": "Shut down the servers and keep their disks in long-term storage",
+      "C": "Delete the source code repository to prevent reuse",
+      "D": "Remove the application from the service catalog"
+    },
+    "answer": "A",
+    "explanation": "Retirement must handle the data according to retention rules and remove the accounts, keys, and connections the application used, so nothing is left behind for attackers.",
+    "distractor_rationales": {
+      "B": "Stored disks still hold data, and credentials and integrations stay active.",
+      "C": "Source code may need keeping. The key risks are data and live credentials.",
+      "D": "Removing it from the catalog leaves data and credentials in place."
+    },
+    "references_topic": "Secure disposal phase",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0036",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software maturity models",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A SAMM assessment scores a company low in most practices. The budget allows modest progress this year. What is the BEST use of this year's budget?",
+    "options": {
+      "A": "Bring the lowest-scoring practices up to the company's average",
+      "B": "Improve a few practices tied to its main risks and defer others",
+      "C": "Set a target level for each practice and begin work on each",
+      "D": "Match the levels that similar companies have in each practice"
+    },
+    "answer": "B",
+    "explanation": "A limited budget goes where it reduces the most risk, and the model is built for step-by-step progress. The lowest scores are not always the most important gaps. Targets for each practice make a good long-term plan, but starting on all of them spreads this year's money too thin. Similar companies may face different risks, so their levels are a reference, not a goal.",
+    "distractor_rationales": {
+      "A": "Score-driven, not risk-driven: a low score may sit in a practice that matters little here.",
+      "C": "Wrong scope for the budget: work on each practice at once changes little.",
+      "D": "Borrowed priorities: other companies' levels reflect their risks, not this company's."
+    },
+    "references_topic": "Incremental maturity improvement",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0037",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development ecosystem security",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Developers keep committing API keys to repositories by accident. Which control BEST prevents new occurrences?",
+    "options": {
+      "A": "A quarterly reminder email that tells developers not to commit any secrets",
+      "B": "A monthly manual review of every repository by the security team",
+      "C": "Pre-commit secret scanning plus server-side push protection",
+      "D": "Making every repository private so that the keys are not publicly visible"
+    },
+    "answer": "C",
+    "explanation": "Scanning at commit time and blocking pushes that contain secrets stops them before they enter history, which is far cheaper than cleaning up later.",
+    "distractor_rationales": {
+      "A": "Reminders do not prevent mistakes.",
+      "B": "Monthly manual review finds secrets long after they are exposed.",
+      "D": "Private repositories still expose keys to everyone with access and to anyone who breaches them."
+    },
+    "references_topic": "Preventing secrets in commits",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0038",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "CI/CD and pipeline security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A public project's CI pipeline runs automatically on pull requests from forks, and those jobs can read the deployment secrets. What is the BEST fix?",
+    "options": {
+      "A": "Mask the secrets in CI logs so that they are never printed",
+      "B": "Rotate the deployment secrets once every month so that any leaked copies expire",
+      "C": "Scan fork pull requests for malicious code before merging",
+      "D": "Withhold secrets from untrusted fork builds and require approval to run them"
+    },
+    "answer": "D",
+    "explanation": "Code from a fork is untrusted. It should run without secrets, and privileged workflows should run only after a maintainer approves.",
+    "distractor_rationales": {
+      "A": "Masking can be bypassed by encoding or exfiltrating secrets directly.",
+      "B": "Monthly rotation still leaves secrets exposed to anyone who submits a pull request.",
+      "C": "The job runs before any merge, so scanning at merge time is too late."
+    },
+    "references_topic": "Untrusted pull request workflows",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0039",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Application security testing",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Software composition analysis flags a critical vulnerability in a library, but the vulnerable function is never called by the application. How should the team handle the finding?",
+    "options": {
+      "A": "Lower its priority based on reachability and schedule the upgrade",
+      "B": "Close it permanently, since the vulnerable function is not used by the application today",
+      "C": "Stop all releases immediately until the library has been removed from every application",
+      "D": "Suppress the finding in the SCA tool with no review date"
+    },
+    "answer": "A",
+    "explanation": "Reachability and exploitability should shape priority. The finding is real, so the upgrade should still be scheduled, but it need not block urgent work.",
+    "distractor_rationales": {
+      "B": "The code could start calling the function later, so the finding should not be closed permanently.",
+      "C": "Halting all releases is disproportionate for an unreachable flaw.",
+      "D": "Reachability can change as code changes. The finding needs a lower priority and a scheduled upgrade, not silence."
+    },
+    "references_topic": "Reachability in SCA triage",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0040",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software composition and supply chain",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "An attacker publishes a public package with the same name as a company's internal package, but a higher version number, and the build system downloads it. What is this attack called?",
+    "options": {
+      "A": "Typosquatting on a misspelled package name",
+      "B": "Dependency confusion",
+      "C": "A signing failure in the internal package registry",
+      "D": "Repojacking of a renamed source code repository"
+    },
+    "answer": "B",
+    "explanation": "Dependency confusion exploits build tools that prefer the highest version across public and private registries. Pinning, scoped names, and private registry precedence prevent it.",
+    "distractor_rationales": {
+      "A": "Typosquatting relies on misspelled names, not identical ones.",
+      "C": "Nothing here involves signatures. The build pulled the public package because of its higher version.",
+      "D": "Repojacking takes over a renamed repository. This attack exploits package name resolution."
+    },
+    "references_topic": "Dependency confusion",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0041",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Acquired software security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company depends on a critical application from a small vendor that may not stay in business. Which contract provision BEST protects the company?",
+    "options": {
+      "A": "A right to audit the vendor's financial statements yearly",
+      "B": "A longer contract term with fixed license pricing",
+      "C": "A source code escrow agreement with defined release conditions",
+      "D": "A clause requiring the vendor to carry business insurance"
+    },
+    "answer": "C",
+    "explanation": "Escrow places the source code with a neutral third party, to be released to the customer if the vendor fails, so the software can still be maintained.",
+    "distractor_rationales": {
+      "A": "Financial audits may warn of trouble but do not give access to the code if the vendor fails.",
+      "B": "Price stability does not help if the vendor goes out of business.",
+      "D": "Insurance may pay some losses, but it does not keep the application maintainable."
+    },
+    "references_topic": "Source code escrow",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0042",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A download endpoint takes a filename parameter. A tester requests \"../../etc/passwd\" and receives the system password file. What is the BEST root-cause fix?",
+    "options": {
+      "A": "Block requests containing ../ at the web application firewall",
+      "B": "Run the web server in a container with a read-only file system",
+      "C": "Encode the filename parameter before the server uses it to open files",
+      "D": "Use allow-listed file IDs, or canonicalize and confine paths"
+    },
+    "answer": "D",
+    "explanation": "Path traversal happens when user input builds file paths. Using indirect IDs, or resolving the path and confirming it stays inside the allowed directory, removes the flaw.",
+    "distractor_rationales": {
+      "A": "Encodings and variants get past blocklists. The application must constrain paths itself.",
+      "B": "A read-only container limits writes but still lets attackers read sensitive files.",
+      "C": "Encoding for output does not stop path traversal on the file system."
+    },
+    "references_topic": "Path traversal",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0043",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "API security",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "An ordinary user who is signed in discovers that calling the API endpoint /admin/deleteUser directly succeeds, even though the admin menu is hidden in the app. What weakness is this?",
+    "options": {
+      "A": "Broken function-level authorization",
+      "B": "Broken object-level authorization",
+      "C": "Missing authentication on the endpoint",
+      "D": "Misconfiguration of the API gateway"
+    },
+    "answer": "A",
+    "explanation": "The server does not check whether the caller's role permits the administrative function. Hiding the menu in the client is not access control.",
+    "distractor_rationales": {
+      "B": "Object-level flaws expose other users' records. Here an ordinary user can call an admin function.",
+      "C": "The user is signed in, so authentication works. The missing check is whether their role may use the function.",
+      "D": "The gap is in the application's authorization, not gateway configuration."
+    },
+    "references_topic": "Broken function-level authorization",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0044",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Change and release management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A major release changes the checkout of a large online store. It has passed the full regression suite. What is the BEST way to limit the harm if a defect shows up only with real customers?",
+    "options": {
+      "A": "Release to everyone in the quietest hours, with the team on call",
+      "B": "Release to a small share of customers, and widen it if metrics hold",
+      "C": "Release to employees for a week, and then to customers at once",
+      "D": "Release to everyone with a tested plan to go back to the old version"
+    },
+    "answer": "B",
+    "explanation": "A staged, or canary, release exposes a small group first. If errors rise or completed orders fall, the team stops and rolls back before most customers see the defect. It works together with a tested rollback plan and with monitoring that compares the new version with the old one.",
+    "distractor_rationales": {
+      "A": "Fewer customers are shopping at first, but a defect found later still reaches the whole customer base.",
+      "C": "Employees find some defects, but they are not a good sample of real customers, and the whole customer base still gets the release at once.",
+      "D": "A way back is needed, but everyone has the defect until the team notices it and switches back."
+    },
+    "references_topic": "Canary releases",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0045",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "CI/CD and pipeline security",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "The private key used to sign the company's software releases is stored as a file on the build server, readable by every pipeline job. What is the BEST improvement?",
+    "options": {
+      "A": "Encrypt the key file and give its password to the pipeline",
+      "B": "Restrict the key file so that only the build service account can read it",
+      "C": "Sign in an HSM or managed signing service, for release jobs only",
+      "D": "Rotate the signing key every month on the build server"
+    },
+    "answer": "C",
+    "explanation": "If an attacker can use the signing key, they can sign malware as the company. A hardware-backed signing service limited to approved release jobs protects the key and logs every use.",
+    "distractor_rationales": {
+      "A": "Any job that can read the password can still use the key.",
+      "B": "If every job runs as that account, every job can still read the key.",
+      "D": "Rotation shortens exposure, but each new key is just as exposed."
+    },
+    "references_topic": "Protecting code-signing keys",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0046",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software composition and supply chain",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A critical flaw is announced in a widely used logging library. A company builds 300 applications, and many of them include the library indirectly, through other components. What would let the company find the affected ones fastest?",
+    "options": {
+      "A": "Searching the source repositories for imports of the library",
+      "B": "Running a network vulnerability scan of the application servers",
+      "C": "Asking each application team to check its own build files",
+      "D": "Querying the SBOM of each build for the library and version"
+    },
+    "answer": "D",
+    "explanation": "A software bill of materials lists the components in a build, including the indirect ones, with their versions. If each build produces one and they are stored in one place, a single query finds the affected applications in minutes. The list is only as good as the tool that made it, so critical systems deserve a second check.",
+    "distractor_rationales": {
+      "A": "A search finds direct use. It misses the library when another component brings it in.",
+      "B": "A network scan tests what it can reach from outside, and it often misses a library nested inside an application.",
+      "C": "This takes days, and the teams may not know what their components include."
+    },
+    "references_topic": "Using SBOMs during a disclosure",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0047",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A profile update API accepts a JSON body and binds all fields to the user object. A tester adds \"role\": \"admin\" to the request and gains administrator rights. What is the BEST root-cause fix?",
+    "options": {
+      "A": "Bind only an allow-list of editable fields on the server",
+      "B": "Hide the role field in the web form so that users do not see it on the page",
+      "C": "Log every profile update so that role changes can be reviewed later on",
+      "D": "Check the role field's value against the list of valid roles"
+    },
+    "answer": "A",
+    "explanation": "Mass assignment occurs when the server binds whatever fields the client sends. Explicitly allowing only editable fields prevents privilege fields from being set by users.",
+    "distractor_rationales": {
+      "B": "Hiding a field in the client does not stop crafted requests.",
+      "C": "Logging detects the abuse but does not prevent it.",
+      "D": "\"admin\" is a valid role, so the check passes. The field should never be bindable by users."
+    },
+    "references_topic": "Mass assignment",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0048",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Acquired software security",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A SaaS vendor that would hold sensitive customer data does not let customers run penetration tests and will not change that term. The business has decided that it needs the service. What is the BEST approach?",
+    "options": {
+      "A": "Make the right to test a condition of signing the contract",
+      "B": "Rely on independent reports and duties set in the contract",
+      "C": "Have the data owner accept the risk and review it yearly",
+      "D": "Encrypt stored data with keys that the company controls"
+    },
+    "answer": "B",
+    "explanation": "Due diligence has to work within the facts: the test is refused and the service is needed. Independent reports show how the vendor performs, and contract terms make its duties enforceable. Insisting on testing ends the deal. The data owner may accept what risk remains, but only after someone has examined it. Holding the keys protects stored data but says nothing about the rest of the vendor's security.",
+    "distractor_rationales": {
+      "A": "Not feasible: the vendor has refused, and the business needs the service.",
+      "C": "Misplaced governance: risk acceptance comes after the risk has been assessed.",
+      "D": "Point fix: holding the keys is a useful extra where the product allows it, but it leaves the vendor's own security unexamined."
+    },
+    "references_topic": "Assurance without testing rights",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0049",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Application security testing",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A DAST scan in the pipeline reports no findings, but a review shows it only ever reached the login page. What is the BEST correction?",
+    "options": {
+      "A": "Run the same scan more often so that it has many more chances to find issues",
+      "B": "Add SAST to the pipeline instead of fixing the DAST setup",
+      "C": "Configure authenticated scanning with a test account and session handling",
+      "D": "Point the scanner at the API documentation page as well"
+    },
+    "answer": "C",
+    "explanation": "A scanner that cannot log in tests almost nothing. Giving it a dedicated test account and handling sessions lets it crawl and test the authenticated application.",
+    "distractor_rationales": {
+      "A": "Repeating an unauthenticated scan still reaches only the login page.",
+      "B": "SAST is valuable but different. The DAST scan still covers nothing behind the login.",
+      "D": "Another public page does not get the scanner past authentication."
+    },
+    "references_topic": "Authenticated DAST",
+    "version": "0.3"
+  },
+  {
+    "id": "D8-0050",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A developer encrypts customer data with AES, but wrote custom code for the mode, the nonces, and the integrity check. The application's tests pass. What should the security team require?",
+    "options": {
+      "A": "A review of the custom code by a second developer",
+      "B": "A penetration test of the application before release",
+      "C": "A longer AES key and a new nonce for each message",
+      "D": "A vetted library that handles those details itself"
+    },
+    "answer": "D",
+    "explanation": "AES is sound, but most failures come from how it is used, such as a repeated nonce or a missing integrity check. Tests pass anyway, because the data still encrypts and decrypts. A vetted library offers authenticated encryption, such as AES-GCM, through a simple interface that leaves fewer chances for mistakes.",
+    "distractor_rationales": {
+      "A": "A second reader helps with ordinary bugs. Flaws in cryptography are subtle, and most developers are not trained to see them.",
+      "B": "A penetration test has limited time and rarely examines cryptographic code closely. A clean result would not show that it is sound.",
+      "C": "A new nonce for each message is right, but the mode and the integrity check would still be homemade."
+    },
+    "references_topic": "Using vetted cryptographic libraries",
+    "version": "0.3"
+  }
+]

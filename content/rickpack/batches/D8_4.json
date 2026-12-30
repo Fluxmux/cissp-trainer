@@ -1,0 +1,602 @@
+[
+  {
+    "id": "D8-0051",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "SDLC integration",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which of these security requirements is written BEST, so that a tester can verify it?",
+    "options": {
+      "A": "Accounts lock for 15 minutes after five failed logins in 10 minutes",
+      "B": "Accounts lock for a reasonable time after repeated failed logins",
+      "C": "Accounts lock as described in the current industry standards",
+      "D": "Accounts lock soon enough to stop most password guessing"
+    },
+    "answer": "A",
+    "explanation": "A good requirement is specific and testable. This one gives the number of failures, the period, and the length of the lock, so a developer knows what to build and a tester can prove that it works. Whether these are the right values is a separate question for the risk owner.",
+    "distractor_rationales": {
+      "B": "\"Reasonable\" and \"repeated\" mean different things to different people.",
+      "C": "Nobody can test this until someone says which standard and which values apply.",
+      "D": "This states the goal, which is useful, but it gives a tester no number to check."
+    },
+    "references_topic": "Testable security requirements",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0052",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development methodologies",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which development model repeats cycles of planning, risk analysis, engineering, and evaluation, with explicit risk analysis in every loop?",
+    "options": {
+      "A": "Waterfall, which completes each phase once before moving to the next",
+      "B": "Spiral",
+      "C": "Big bang, which builds everything at once with little planning",
+      "D": "Code-and-fix, which writes code first and repairs issues as they appear"
+    },
+    "answer": "B",
+    "explanation": "The spiral model is risk-driven: each loop starts by identifying and reducing the biggest risks before building the next increment.",
+    "distractor_rationales": {
+      "A": "Waterfall is sequential and has no repeated risk loops.",
+      "C": "Big bang has little formal planning or risk analysis.",
+      "D": "Code-and-fix lacks structured risk analysis."
+    },
+    "references_topic": "Spiral model",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0053",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development ecosystem security",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "What is the BEST way to protect developers' accounts on the company's source code hosting platform?",
+    "options": {
+      "A": "Require long passwords and SSH keys for every account",
+      "B": "Restrict platform access to the corporate network only",
+      "C": "Require SSO with MFA for all accounts on the code platform",
+      "D": "Review the platform's user accounts once every quarter"
+    },
+    "answer": "C",
+    "explanation": "Source code platforms hold valuable code and feed the builds. SSO ties access to managed accounts, so it ends when a person leaves. MFA blocks most attacks that rely on a stolen password, and passkeys or security keys also resist fake login pages. Stolen session tokens need other controls, such as short sessions.",
+    "distractor_rationales": {
+      "A": "Strong passwords and SSH keys help, but there is no central identity lifecycle control or MFA enforcement for web and token access.",
+      "B": "Network restriction helps, but phished credentials still work once used from a compromised endpoint or VPN, and it adds no second factor.",
+      "D": "Reviews find stale accounts but do not stop credential theft."
+    },
+    "references_topic": "Protecting source code platform accounts",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0054",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Application security testing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which check examines container images for vulnerable operating system packages and libraries before they are deployed?",
+    "options": {
+      "A": "Static analysis of the application's source code",
+      "B": "Software composition analysis of the repository's manifests",
+      "C": "Runtime monitoring of containers once they are running",
+      "D": "Container image scanning"
+    },
+    "answer": "D",
+    "explanation": "Image scanners inspect the packages and libraries inside each image layer and compare them with vulnerability databases, so risky images can be blocked before deployment.",
+    "distractor_rationales": {
+      "A": "SAST looks at custom code, not packages in the image.",
+      "B": "Manifest scanning sees declared libraries but misses operating system packages baked into the image.",
+      "C": "Runtime monitoring happens after deployment, too late for this check."
+    },
+    "references_topic": "Container image scanning",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0055",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software composition and supply chain",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A developer accidentally installs a malicious package named \"requets\" instead of the popular \"requests\" library. What is this attack called?",
+    "options": {
+      "A": "Typosquatting",
+      "B": "Dependency confusion caused by a private and a public package with the same name",
+      "C": "Starjacking using a faked popularity score",
+      "D": "Repojacking of an abandoned source repository"
+    },
+    "answer": "A",
+    "explanation": "Typosquatting publishes malicious packages with names close to popular ones, relying on typing mistakes.",
+    "distractor_rationales": {
+      "B": "Dependency confusion uses the exact name of an internal package, not a misspelling.",
+      "C": "Starjacking fakes popularity. This attack relies on a misspelled name.",
+      "D": "Repojacking takes over a renamed or abandoned repository, not a lookalike name."
+    },
+    "references_topic": "Typosquatting",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0056",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the safest way to generate password reset tokens in code?",
+    "options": {
+      "A": "Use the current time in milliseconds as the token value",
+      "B": "Use a cryptographically secure random number generator",
+      "C": "Use the user's ID number combined with the date of the request",
+      "D": "Use a general-purpose random function seeded with a fixed value"
+    },
+    "answer": "B",
+    "explanation": "Security tokens must be unpredictable. A cryptographically secure random number generator produces values an attacker cannot guess or reproduce.",
+    "distractor_rationales": {
+      "A": "Timestamps are predictable.",
+      "C": "User IDs and dates are guessable.",
+      "D": "A fixed seed makes the sequence repeatable, and general-purpose generators are predictable."
+    },
+    "references_topic": "Secure random numbers for tokens",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0057",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "API security",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A partner integration sends its API key as a query string parameter in every request URL. What is the MAIN risk?",
+    "options": {
+      "A": "The key is sent unencrypted even when TLS is used",
+      "B": "The key cannot be rotated without changing the API",
+      "C": "The key can end up in server logs and monitoring tools",
+      "D": "The key is exposed to cross-site scripting in the page"
+    },
+    "answer": "C",
+    "explanation": "Many systems record full URLs, such as web servers, proxies that inspect traffic, and analytics tools. Anyone who can read those records can copy the key. Sending it in a header keeps it out of most of them, and short-lived tokens limit the harm if one leaks.",
+    "distractor_rationales": {
+      "A": "TLS encrypts the query string in transit. The risk is where URLs get stored afterward.",
+      "B": "Rotation is possible either way. The risk is leakage through logs and history.",
+      "D": "This is a connection between servers, with no web page involved. The risk is that URLs are recorded."
+    },
+    "references_topic": "API keys in URLs",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0058",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "SDLC integration",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Releases often ship with known high-severity security findings, because nobody is sure whether a finding should block a release. Each case turns into a debate on the last day. What is the BEST fix?",
+    "options": {
+      "A": "Have the security team decide for each release which findings block it",
+      "B": "Block a release until the high and medium findings have been fixed",
+      "C": "Fix the high findings in the first sprint after each release",
+      "D": "Agree in advance what blocks a release and who grants exceptions"
+    },
+    "answer": "D",
+    "explanation": "Release criteria that are settled in advance end the debate. Teams know early which findings they must fix. When there is a good reason to ship anyway, a named risk owner accepts the risk in writing, for a limited time. The pipeline can then check the criteria automatically.",
+    "distractor_rationales": {
+      "A": "This gives the decision an owner, but the debate returns with each release, and the teams cannot plan for it.",
+      "B": "With no way to grant an exception, an urgent release can be held up by a finding that carries little real risk.",
+      "C": "The releases would still ship with known high findings, and the work after a release often slips."
+    },
+    "references_topic": "Security release criteria",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0059",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software maturity models",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "In the original Capability Maturity Model, at which level are processes documented, standardized, and followed across the whole organization?",
+    "options": {
+      "A": "Level 3, Defined",
+      "B": "Level 1, Initial",
+      "C": "Level 2, Repeatable",
+      "D": "Level 5, Optimizing"
+    },
+    "answer": "A",
+    "explanation": "At the Defined level, the organization has its own standard processes, and projects adapt them instead of inventing their own. CMMI has since replaced the original model. It keeps the name Defined for level 3 but calls level 2 Managed.",
+    "distractor_rationales": {
+      "B": "At this level, processes are ad hoc, and success depends on individuals.",
+      "C": "At this level, projects follow basic management practices, but each project may do so in its own way.",
+      "D": "At this level, the organization already has standard processes and works on improving them continuously."
+    },
+    "references_topic": "Capability maturity levels",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0060",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software maturity models",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "After a software security maturity assessment, leadership sets targets for the next year. What is the BEST way to track progress?",
+    "options": {
+      "A": "Have the teams repeat the assessment themselves each quarter",
+      "B": "Repeat the assessment with the same method, and check evidence",
+      "C": "Track the number of vulnerabilities found in each release",
+      "D": "Track the share of staff who completed secure coding courses"
+    },
+    "answer": "B",
+    "explanation": "Using the same method makes the two results comparable. Checking evidence, such as threat models, scan results, and review records, shows whether a practice is really followed. Measures such as training and vulnerability counts can support the picture, but they do not replace the assessment.",
+    "distractor_rationales": {
+      "A": "Self-scoring is quick, but without evidence the scores tend to rise faster than the practices improve.",
+      "C": "A higher number can mean better testing, and a lower one can mean less testing. Neither shows how mature the practices are.",
+      "D": "Training is one practice. Course completion does not show whether people apply what they learned."
+    },
+    "references_topic": "Measuring maturity progress",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0061",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "CI/CD and pipeline security",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "What is build provenance?",
+    "options": {
+      "A": "A record of who approved each release for production use",
+      "B": "The software bill of materials listing components",
+      "C": "A verifiable record of how, where, and from what an artifact was built",
+      "D": "A checksum published next to the download link for each release"
+    },
+    "answer": "C",
+    "explanation": "Provenance records the source revision, build steps, and build environment for an artifact, and it can be signed so consumers can verify the artifact came from the expected pipeline.",
+    "distractor_rationales": {
+      "A": "Approval records show governance, not how the artifact was built.",
+      "B": "An SBOM lists what is inside, not how and where it was built.",
+      "D": "A checksum shows the file is intact, not where it came from."
+    },
+    "references_topic": "Build provenance",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0062",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Application security testing",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A team wants automated security findings to fail the build. In a trial, half of the builds failed because of old or minor issues. Which rule would work BEST?",
+    "options": {
+      "A": "Fail on high-severity findings, whether they are new or old",
+      "B": "Warn on findings this quarter, and fail on them from next quarter",
+      "C": "Fail on findings that the security team has confirmed by hand",
+      "D": "Fail on new high-severity findings, and track the others"
+    },
+    "answer": "D",
+    "explanation": "The rule has to stop serious risk at a cost the team will accept. Failing on new, serious findings keeps the problem from growing, and tracking keeps the backlog visible. Failing on old findings blocks work that did not cause them, as the trial showed. A delay moves the same failures to next quarter. Hand confirmation puts a person in the middle of an automated build.",
+    "distractor_rationales": {
+      "A": "Partial fix: minor issues are filtered, but old ones would still stop builds.",
+      "B": "Postpones the problem: the same old and minor issues fail the builds later.",
+      "C": "Does not scale: builds would wait for a person to review each finding."
+    },
+    "references_topic": "Build-breaking thresholds",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0063",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software composition and supply chain",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A build automatically pulled a new minor version of a dependency that had been published by an attacker who took over the maintainer's account. Which practice BEST prevents this?",
+    "options": {
+      "A": "Pin exact versions with a lockfile and hashes; review each update",
+      "B": "Use semantic version ranges that allow minor updates",
+      "C": "Scan each new dependency version with SCA after the build completes",
+      "D": "Mirror the public registry through an internal proxy"
+    },
+    "answer": "A",
+    "explanation": "Lockfiles with hashes make builds use exactly the reviewed versions. Updates then arrive through a deliberate, reviewed change rather than automatically.",
+    "distractor_rationales": {
+      "B": "Allowing minor updates is exactly how the malicious version got in.",
+      "C": "SCA flags known vulnerabilities. A freshly published malicious version may not be known yet.",
+      "D": "A mirror still passes new versions through unless pinning and review stop them."
+    },
+    "references_topic": "Pinning dependencies with lockfiles",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0064",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Acquired software security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company is negotiating a contract for commercial software that it will install on its own servers to process customer data. Which security term is MOST important to include?",
+    "options": {
+      "A": "A service level guaranteeing 99.9% software uptime",
+      "B": "Vulnerability notification and patch timelines based on severity",
+      "C": "A right to audit the vendor's offices once a year",
+      "D": "Indemnity covering the company's losses from software defects"
+    },
+    "answer": "B",
+    "explanation": "No software is flawless. Commitments to notify the customer and patch within defined timelines give the customer a way to manage vulnerabilities as they appear.",
+    "distractor_rationales": {
+      "A": "Uptime is about availability, not how security flaws are handled.",
+      "C": "Office audits do not set obligations for fixing vulnerabilities.",
+      "D": "Broad indemnity is rarely agreed and still does not ensure timely patches."
+    },
+    "references_topic": "Vulnerability terms in software contracts",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0065",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "When the authorization service times out, an application's code grants access so users are not blocked. What is the BEST fix?",
+    "options": {
+      "A": "Increase the timeout so that the authorization service is rarely slow enough to fail",
+      "B": "Log the timeout, but keep granting access so that users stay productive",
+      "C": "Deny access on timeout and handle the error with a clear message",
+      "D": "Cache every user's permissions permanently so the service is never needed"
+    },
+    "answer": "C",
+    "explanation": "Security checks should fail closed. If authorization cannot be confirmed, access should be denied and the error handled cleanly.",
+    "distractor_rationales": {
+      "A": "A longer timeout reduces but does not remove the fail-open behavior.",
+      "B": "Logging does not fix the insecure default.",
+      "D": "Permanent caching ignores permission changes and revocations."
+    },
+    "references_topic": "Failing securely",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0066",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "An application fetches images from URLs that users supply. An attacker submits an internal address and makes the server retrieve data from the cloud metadata service. What is this weakness?",
+    "options": {
+      "A": "Cross-site scripting that runs in other users' browsers",
+      "B": "SQL injection against the application's image database",
+      "C": "Cross-site request forgery that abuses a user's logged-in session",
+      "D": "Server-side request forgery"
+    },
+    "answer": "D",
+    "explanation": "SSRF tricks the server into making requests on the attacker's behalf, reaching internal systems the attacker cannot reach directly. Allow-listing destinations and blocking internal ranges prevent it.",
+    "distractor_rationales": {
+      "A": "XSS runs scripts in browsers, not requests from the server.",
+      "B": "No database query is being injected.",
+      "C": "CSRF abuses a user's browser session, not the server's network position."
+    },
+    "references_topic": "Server-side request forgery",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0067",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "API security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company released version 2 of its API with stronger authentication, but the old version 1 endpoints are still live and forgotten. What is the BEST action?",
+    "options": {
+      "A": "Keep an API inventory, and retire old versions on a published schedule",
+      "B": "Leave version 1 running indefinitely, since some clients might still depend on it",
+      "C": "Hide version 1 by removing it from the public API documentation",
+      "D": "Add a banner to version 1 responses telling clients to upgrade"
+    },
+    "answer": "A",
+    "explanation": "Forgotten old API versions often lack newer protections. An inventory and a planned retirement schedule remove them while giving clients time to migrate.",
+    "distractor_rationales": {
+      "B": "Leaving weak endpoints live indefinitely keeps the exposure.",
+      "C": "Removing documentation does not stop attackers who find the endpoints.",
+      "D": "A banner does not remove the weak endpoints."
+    },
+    "references_topic": "Retiring old API versions",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0068",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Change and release management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "The codebase contains hundreds of old feature flags that nobody owns, new ones are added every sprint, and some switch on untested code paths. What is the BEST practice?",
+    "options": {
+      "A": "Add automated tests for every combination of flag states across the codebase",
+      "B": "Give each flag an owner and removal date, and restrict who can change flags",
+      "C": "Move flag configuration into a dedicated feature-management service",
+      "D": "Run a one-time cleanup sprint to delete flags that are no longer used"
+    },
+    "answer": "B",
+    "explanation": "Feature flags are changes to production behavior. Owners, expiry, and restricted, logged changes keep them from becoming hidden, untested paths.",
+    "distractor_rationales": {
+      "A": "Combinations multiply across hundreds of flags, so full testing cannot scale, and unowned stale flags remain.",
+      "C": "A dedicated service centralizes the flags, but without owners, expiry, and change restrictions the sprawl continues there.",
+      "D": "A one-time cleanup helps today, but without owners and removal dates the flags pile up again."
+    },
+    "references_topic": "Managing feature flags",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0069",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Change and release management",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "The test environment is refreshed every month with a full copy of production customer data, and many contractors can access it. What is the BEST fix?",
+    "options": {
+      "A": "Encrypt the test database with a key held by the DBAs",
+      "B": "Remove contractor access to the test environment entirely",
+      "C": "Mask or replace sensitive data before it is loaded into test",
+      "D": "Refresh test data quarterly instead of monthly"
+    },
+    "answer": "C",
+    "explanation": "Test environments usually have weaker controls and wider access. Masking or generating synthetic data keeps realistic test data without exposing real customers.",
+    "distractor_rationales": {
+      "A": "Encryption at rest does not stop authorized test users seeing the real data.",
+      "B": "Removing contractors may block needed work, and staff still see real data. Masking fixes the cause.",
+      "D": "Less frequent refreshes still copy real customer data."
+    },
+    "references_topic": "Data in non-production environments",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0070",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development methodologies",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company adopts DevOps, where teams build and run their own services. Who should own the security of each service?",
+    "options": {
+      "A": "The central security team alone, since developers lack security skills",
+      "B": "The operations team alone, since it runs the servers in production",
+      "C": "The product manager, since they own the service's roadmap",
+      "D": "The service team, with the security team providing guardrails and expertise"
+    },
+    "answer": "D",
+    "explanation": "In DevOps, the team that builds and runs a service is accountable for it, including security. The security team enables them with standards, tooling, and support.",
+    "distractor_rationales": {
+      "A": "A central team alone becomes a bottleneck and lacks service context.",
+      "B": "Operations alone lacks control over the code.",
+      "C": "Product managers set priorities, but the team that builds and runs the service owns its security."
+    },
+    "references_topic": "Security ownership in DevOps",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0071",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development ecosystem security",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A malicious IDE extension installed by several developers stole their source code platform tokens. What is the BEST preventive control?",
+    "options": {
+      "A": "Allow only approved extensions on managed developer workstations",
+      "B": "Scan developer laptops weekly for malicious extensions",
+      "C": "Ask developers to read the extension reviews carefully before installing them",
+      "D": "Shorten token lifetimes on the source code platform"
+    },
+    "answer": "A",
+    "explanation": "Developer tools run with the developer's access. Managing workstations and allowing only vetted extensions reduces this supply chain risk.",
+    "distractor_rationales": {
+      "B": "Weekly scans find malicious extensions after they have already stolen tokens.",
+      "C": "Reviews can be faked and do not reveal hidden malware.",
+      "D": "Shorter lifetimes limit stolen tokens, but malicious extensions can steal fresh ones."
+    },
+    "references_topic": "Controlling IDE extensions",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0072",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "CI/CD and pipeline security",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A shared, self-hosted CI runner keeps files and credentials between jobs from different projects. One project was compromised and its build script read another project's secrets from the runner. What is the BEST fix?",
+    "options": {
+      "A": "Add a cleanup script at the end of each job and trust that it always completes",
+      "B": "Use ephemeral, isolated runners that are created fresh for each job",
+      "C": "Run a separate runner for each team on a shared host",
+      "D": "Encrypt secrets at rest on the runner's disk"
+    },
+    "answer": "B",
+    "explanation": "Fresh, isolated runners start clean for each job and are destroyed afterward, so nothing from one job or project is left for another to read.",
+    "distractor_rationales": {
+      "A": "Cleanup scripts can fail or be skipped by a malicious job.",
+      "C": "Persistent runners still leak between jobs in a team, and a shared host can leak between runners.",
+      "D": "Encryption at rest does not help when a job on the runner can read the decrypted secrets."
+    },
+    "references_topic": "Ephemeral build runners",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0073",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software composition and supply chain",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A critical open-source library the company depends on has been abandoned by its maintainer, and a known vulnerability remains unpatched. What is the BEST approach?",
+    "options": {
+      "A": "Keep using it unchanged, since open-source software is reviewed by the community",
+      "B": "Remove the library immediately, even if it breaks production applications",
+      "C": "Assess alternatives, then replace it or maintain a patched fork internally",
+      "D": "Ask the original maintainer to return and fix it within a week"
+    },
+    "answer": "C",
+    "explanation": "When a dependency loses its maintainer, the company must take ownership of the risk: move to a maintained alternative or take on the fix itself, and add project health to dependency reviews.",
+    "distractor_rationales": {
+      "A": "Community review is no longer reliable for an abandoned project, and the known vulnerability stays unpatched.",
+      "B": "Abrupt removal can cause outages.",
+      "D": "The company cannot compel a volunteer maintainer."
+    },
+    "references_topic": "Abandoned open-source dependencies",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0074",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Acquired software security",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A security researcher discloses that a commercial product the company uses contains a hidden, hard-coded administrator account. The vendor has not released a fix, and the product's management interfaces are reachable from untrusted networks. What should the company do FIRST?",
+    "options": {
+      "A": "Change the hard-coded account's password on each of the affected devices",
+      "B": "Monitor the product's logs for logins by that account",
+      "C": "Replace the product with a competitor's within a week",
+      "D": "Restrict the product's management interfaces and press the vendor"
+    },
+    "answer": "D",
+    "explanation": "Until a fix exists, the company should reduce exposure, for example by blocking network access to management interfaces and monitoring for use of the account, while escalating with the vendor under the contract.",
+    "distractor_rationales": {
+      "A": "Hard-coded credentials usually cannot be changed by customers.",
+      "B": "Monitoring detects use but leaves the backdoor reachable.",
+      "C": "A rushed replacement is disruptive. First restrict access to the management interfaces."
+    },
+    "references_topic": "Responding to vendor backdoors",
+    "version": "0.4"
+  },
+  {
+    "id": "D8-0075",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An application parses uploaded XML documents. A tester submits a document that defines an external entity pointing to a local file and receives that file's contents in the response. What is the BEST fix?",
+    "options": {
+      "A": "Disable external entity and DTD processing in the XML parser",
+      "B": "Validate uploads against the expected XML schema",
+      "C": "Run the parser under a low-privilege service account",
+      "D": "Block uploads that contain the word ENTITY"
+    },
+    "answer": "A",
+    "explanation": "XXE attacks abuse parser features that load external entities. Turning off DTD and external entity processing removes the attack.",
+    "distractor_rationales": {
+      "B": "Entities may be processed before schema validation runs.",
+      "C": "Low privilege limits which files can be read but does not stop entity processing.",
+      "D": "Keyword blocking is easily bypassed. The parser itself must refuse external entities."
+    },
+    "references_topic": "XML external entities",
+    "version": "0.4"
+  }
+]

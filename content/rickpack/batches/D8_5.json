@@ -1,0 +1,602 @@
+[
+  {
+    "id": "D8-0076",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "SDLC integration",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What does it mean for software to be \"secure by default\"?",
+    "options": {
+      "A": "It ships with every feature enabled so that users can choose what to turn off later",
+      "B": "It ships with secure settings enabled, so users must opt in to riskier options",
+      "C": "It passes an independent security certification first",
+      "D": "It includes a hardening guide explaining safe settings"
+    },
+    "answer": "B",
+    "explanation": "Secure-by-default products protect users out of the box, for example with MFA on, unused services off, and no default passwords.",
+    "distractor_rationales": {
+      "A": "Enabling everything maximizes attack surface.",
+      "C": "Certification can happen either way. Secure by default is about the settings it ships with.",
+      "D": "A guide still relies on users to secure it. Secure by default means it ships that way."
+    },
+    "references_topic": "Secure by default",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0077",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development methodologies",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which development model pairs each development phase with a matching testing phase, such as requirements with acceptance testing?",
+    "options": {
+      "A": "Spiral model built around repeated risk-driven loops",
+      "B": "Agile Scrum with two-week sprints and a product backlog",
+      "C": "V-model",
+      "D": "Code-and-fix with no formal phases"
+    },
+    "answer": "C",
+    "explanation": "The V-model extends waterfall by linking each specification phase on one side of the V to a verification phase on the other.",
+    "distractor_rationales": {
+      "A": "Spiral is organized around risk-driven iterations.",
+      "B": "Scrum uses iterative sprints rather than paired phases.",
+      "D": "Code-and-fix has no structured phases."
+    },
+    "references_topic": "V-model",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0078",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development ecosystem security",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the main purpose of cryptographically signing commits in a source code repository?",
+    "options": {
+      "A": "To link a commit to the ticket that approved it",
+      "B": "To make the commit history impossible to rewrite",
+      "C": "To prove the code was reviewed before merging",
+      "D": "To show who signed a commit and that it is unaltered"
+    },
+    "answer": "D",
+    "explanation": "A signature shows which key signed the commit and that the content has not changed since. When each key is tied to a known developer, this helps detect commits made in someone else's name. It does not prove who wrote the code or whether it is safe.",
+    "distractor_rationales": {
+      "A": "Ticket links are commit message conventions, not cryptographic proof.",
+      "B": "History can still be rewritten. Signatures let others detect unsigned or altered commits.",
+      "C": "A signature shows who signed the commit. It does not show whether anyone reviewed the code."
+    },
+    "references_topic": "Signed commits",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0079",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "CI/CD and pipeline security",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "Who should be allowed to change the CI/CD pipeline definitions that build and deploy production software?",
+    "options": {
+      "A": "Only authorized people, with changes reviewed like code",
+      "B": "Any developer, with changes logged for a later audit",
+      "C": "Only the security team, who edit pipelines on request",
+      "D": "Any developer who has write access to the code repository"
+    },
+    "answer": "A",
+    "explanation": "Pipeline definitions control what reaches production. Changes should be restricted and reviewed so no one can quietly add malicious steps or skip checks.",
+    "distractor_rationales": {
+      "B": "Logging after the fact does not stop a malicious pipeline change from deploying.",
+      "C": "Centralizing every edit in security creates a bottleneck. Authorized owners with review work better.",
+      "D": "Write access without review lets one person change how production software is built."
+    },
+    "references_topic": "Protecting pipeline definitions",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0080",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software composition and supply chain",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which are common standard formats for a software bill of materials?",
+    "options": {
+      "A": "JSON Web Token and SAML",
+      "B": "SPDX and CycloneDX",
+      "C": "CVSS and EPSS",
+      "D": "STIX and TAXII"
+    },
+    "answer": "B",
+    "explanation": "SPDX and CycloneDX are widely used, machine-readable SBOM formats that list components, versions, and relationships.",
+    "distractor_rationales": {
+      "A": "JWT and SAML are identity token formats.",
+      "C": "CVSS and EPSS score vulnerabilities.",
+      "D": "STIX and TAXII describe and exchange threat intelligence."
+    },
+    "references_topic": "SBOM formats",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0081",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A code review finds that the login handler logs the full request body, including users' passwords, for debugging. What is the BEST fix?",
+    "options": {
+      "A": "Encrypt the log file with the same key used for the database",
+      "B": "Keep the logging but delete log files every month",
+      "C": "Remove or redact sensitive fields before anything is logged",
+      "D": "Move the logs to a folder that only developers can open"
+    },
+    "answer": "C",
+    "explanation": "Secrets should never be written to logs. Redacting sensitive fields at the source prevents exposure to anyone who reads or collects logs.",
+    "distractor_rationales": {
+      "A": "Encryption still leaves passwords in readable form to anyone with the key.",
+      "B": "Monthly deletion leaves weeks of exposure.",
+      "D": "Developers should not see users' passwords either."
+    },
+    "references_topic": "Keeping secrets out of logs",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0082",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "API security",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which component commonly provides central authentication, rate limiting, and routing for many backend APIs?",
+    "options": {
+      "A": "A content delivery network cache",
+      "B": "A database connection pool",
+      "C": "A message queue broker",
+      "D": "An API gateway"
+    },
+    "answer": "D",
+    "explanation": "An API gateway sits in front of backend services and applies shared controls such as authentication, rate limiting, and logging.",
+    "distractor_rationales": {
+      "A": "A CDN caches content, mainly for performance.",
+      "B": "A connection pool manages database connections.",
+      "C": "A message broker passes messages between services."
+    },
+    "references_topic": "API gateways",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0083",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Change and release management",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which release technique runs two identical production environments and switches traffic from the old one to the new one, allowing a quick switch back?",
+    "options": {
+      "A": "Blue-green deployment",
+      "B": "Canary release to a small share of users",
+      "C": "Rolling update across servers one at a time",
+      "D": "Feature flags that switch code paths on and off"
+    },
+    "answer": "A",
+    "explanation": "Blue-green deployment keeps the previous version ready, so a failed release can be rolled back simply by switching traffic back.",
+    "distractor_rationales": {
+      "B": "A canary sends some traffic to a new version, not a switch between two whole environments.",
+      "C": "A rolling update replaces servers gradually and has no idle second environment to switch back to.",
+      "D": "Feature flags control features in code, not whole environments."
+    },
+    "references_topic": "Blue-green deployment",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0084",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development methodologies",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A prototype built in two weeks to show an idea is so popular that the business wants it live next month. Its builders skipped requirements and design reviews. What should the development manager do?",
+    "options": {
+      "A": "Commission a code review and penetration test and fix the findings",
+      "B": "Return it to the planning stage and take it through the usual steps",
+      "C": "Plan a phased release with monitoring and a way to roll it back",
+      "D": "Assign an owner and add the product to the patch schedule"
+    },
+    "answer": "B",
+    "explanation": "The manager's duty is due process: a product that goes live follows the same development life cycle as any other, starting from the steps that were skipped. A code review and penetration test are valuable, but they check what was built, not whether the design is sound. A phased release still exposes real users. An owner and patch schedule belong to a product that is ready to operate.",
+    "distractor_rationales": {
+      "A": "Point fix: testing at the end finds some flaws but does not repair a weak design.",
+      "C": "Right action, wrong sequence: release planning follows design and testing.",
+      "D": "Governance too early: operating a product well does not make up for skipped design."
+    },
+    "references_topic": "Prototypes promoted to production",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0085",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software maturity models",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which set of business functions does version 2 of OWASP SAMM use to organize software assurance practices?",
+    "options": {
+      "A": "Identify, protect, detect, respond, and recover",
+      "B": "Prepare, detect, contain, eradicate, recover, and review",
+      "C": "Governance, design, implementation, verification, and operations",
+      "D": "Initial, repeatable, defined, managed, and optimizing"
+    },
+    "answer": "C",
+    "explanation": "SAMM groups its security practices under five business functions that follow the software lifecycle and its governance.",
+    "distractor_rationales": {
+      "A": "These are the original five NIST Cybersecurity Framework functions (CSF 2.0 adds Govern), not SAMM's business functions.",
+      "B": "These describe the phases of incident response.",
+      "D": "These are Capability Maturity Model levels."
+    },
+    "references_topic": "SAMM business functions",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0086",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development ecosystem security",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A developer's personal access token with full rights to every repository in the organization was leaked in a public forum post. What should be done now and for the future?",
+    "options": {
+      "A": "Revoke the token and issue an identical full-access token",
+      "B": "Keep the token active but alert on every use of it",
+      "C": "Remove the developer's access to all repositories permanently",
+      "D": "Revoke the token, and require narrowly scoped, short-lived tokens"
+    },
+    "answer": "D",
+    "explanation": "A leaked token must be revoked at once. Fine-grained tokens that expire limit the damage of any future leak.",
+    "distractor_rationales": {
+      "A": "Revocation stops this leak, but another full-access token repeats the risk. Tokens should be narrow and short-lived.",
+      "B": "The leaked token is usable by anyone, so it must be revoked, not just watched.",
+      "C": "Permanent removal is disproportionate; the token was the problem."
+    },
+    "references_topic": "Scoping developer access tokens",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0087",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "CI/CD and pipeline security",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A pipeline uses several third-party build actions referenced by the tag \"latest.\" What is the BEST improvement?",
+    "options": {
+      "A": "Pin each action to a reviewed commit hash",
+      "B": "Pin each action to a version tag such as v2 or v3",
+      "C": "Fork the actions and keep using their latest tag in the fork",
+      "D": "Scan the actions' repositories for known vulnerabilities"
+    },
+    "answer": "A",
+    "explanation": "A floating tag can change underneath the pipeline. Pinning to an immutable reference means only reviewed code runs with access to pipeline secrets.",
+    "distractor_rationales": {
+      "B": "Tags can be moved to point at new code. A commit hash cannot.",
+      "C": "A fork pinned to \"latest\" still pulls whatever lands there next.",
+      "D": "Scanning finds known issues but does not stop a tag being repointed to malicious code."
+    },
+    "references_topic": "Pinning third-party pipeline components",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0088",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Application security testing",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which technology runs inside an application at runtime and can detect and block attacks, such as injection, as they happen?",
+    "options": {
+      "A": "Static application security testing of source code",
+      "B": "Runtime application self-protection (RASP)",
+      "C": "Software composition analysis",
+      "D": "Manual threat modeling"
+    },
+    "answer": "B",
+    "explanation": "RASP instruments the running application so it can see how input is used and block attacks in context.",
+    "distractor_rationales": {
+      "A": "SAST analyzes code before it runs.",
+      "C": "SCA identifies vulnerable components.",
+      "D": "Threat modeling is a design activity."
+    },
+    "references_topic": "Runtime application self-protection",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0089",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software composition and supply chain",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A vendor now delivers an SBOM with each release of its product. What is the BEST way to use it?",
+    "options": {
+      "A": "Review it once, when the product is first purchased and deployed",
+      "B": "Keep it with the contract for auditors to request",
+      "C": "Ingest it and check its components continuously for new flaws",
+      "D": "Compare it only with the previous release's SBOM"
+    },
+    "answer": "C",
+    "explanation": "An SBOM is valuable when it is monitored. Matching components against new vulnerability data shows quickly when the product is affected.",
+    "distractor_rationales": {
+      "A": "New vulnerabilities appear after purchase. The SBOM needs continuous checking.",
+      "B": "Filing it away gives no early warning of new flaws.",
+      "D": "Comparing releases shows changes but does not check components against new advisories."
+    },
+    "references_topic": "Using vendor-supplied SBOMs",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0090",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Acquired software security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A SaaS scheduling tool asks for administrator-level OAuth access to the company's whole email tenant, although it only needs to read calendars. What should the company do?",
+    "options": {
+      "A": "Grant it, but monitor the app's mailbox access in the logs",
+      "B": "Grant it for a 90-day trial with a review afterward",
+      "C": "Grant it once the vendor signs a data processing agreement",
+      "D": "Require narrower permissions, or reject the tool if it cannot comply"
+    },
+    "answer": "D",
+    "explanation": "Third-party apps should get only the access their function needs. Tenant-wide admin rights would expose all mail if the vendor were compromised.",
+    "distractor_rationales": {
+      "A": "Monitoring does not reduce the excessive access.",
+      "B": "Even a trial gives tenant-wide email access the tool does not need.",
+      "C": "A contract helps, but least privilege still requires narrower permissions."
+    },
+    "references_topic": "Least privilege for SaaS integrations",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0091",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A web application's JavaScript bundle contains an API secret for a paid third-party service. What is the BEST fix?",
+    "options": {
+      "A": "Move the call to the backend so the secret stays on the server",
+      "B": "Obfuscate the JavaScript bundle so the secret is harder for users to spot",
+      "C": "Restrict the secret to the app's domain using CORS",
+      "D": "Rotate the secret every week and keep it in the bundle"
+    },
+    "answer": "A",
+    "explanation": "Anything sent to the browser can be read. Calls that need secrets belong on the server, which holds the secret and exposes only a safe interface.",
+    "distractor_rationales": {
+      "B": "Obfuscation delays but does not prevent extraction.",
+      "C": "CORS controls browsers, not someone copying the secret and calling the service directly.",
+      "D": "Each new secret is exposed in the bundle just the same."
+    },
+    "references_topic": "Secrets in client-side code",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0092",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "An order form multiplies quantity by price using a fixed-size integer. A tester enters a huge quantity, and the total wraps around to a negative number, creating a credit. What is the weakness and fix?",
+    "options": {
+      "A": "Cross-site scripting; encode the output shown on the order page",
+      "B": "Integer overflow; validate input ranges and use checked arithmetic",
+      "C": "SQL injection; use parameterized queries when saving the order total",
+      "D": "Race condition; lock the order record during checkout"
+    },
+    "answer": "B",
+    "explanation": "Values that exceed the integer's range wrap around. Enforcing sensible input limits and overflow-checked arithmetic prevents the error.",
+    "distractor_rationales": {
+      "A": "No script is injected.",
+      "C": "No database query is manipulated.",
+      "D": "Nothing here involves timing. A huge number wrapped around the integer's range."
+    },
+    "references_topic": "Integer overflow",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0093",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "After login, an application redirects users to whatever URL is in the \"next\" parameter. Attackers send links that redirect to a phishing site. What is the BEST fix?",
+    "options": {
+      "A": "Show users a warning page before any external redirect",
+      "B": "Encrypt the \"next\" parameter with a shared key in the URL",
+      "C": "Allow redirects only to an allow-list of internal paths",
+      "D": "Strip the http:// prefix from the next parameter"
+    },
+    "answer": "C",
+    "explanation": "Open redirects lend the trusted domain's credibility to attacker sites. Restricting redirect targets to known internal destinations removes the abuse.",
+    "distractor_rationales": {
+      "A": "A warning still forwards users to the attacker's site, and many click through.",
+      "B": "Encryption does not validate the destination.",
+      "D": "Attackers can write the address in other forms, such as one that starts with two slashes. Listing the allowed paths is safer."
+    },
+    "references_topic": "Open redirects",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0094",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "API security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A public GraphQL API allows deeply nested queries, and a single crafted query recently exhausted server resources. What is the BEST control?",
+    "options": {
+      "A": "Rate-limit each client to 100 requests per minute",
+      "B": "Cache the results of repeated queries at the server",
+      "C": "Require clients to authenticate before they query",
+      "D": "Enforce limits on the depth and cost of a query"
+    },
+    "answer": "D",
+    "explanation": "The server can work out how deep and how expensive a query is before it runs, and refuse one that goes over the limit. Timeouts and request limits add protection. Turning off introspection hides the schema from outsiders, but it does not limit what a query costs.",
+    "distractor_rationales": {
+      "A": "A request limit counts each query as equal. Here a single query was enough to use up the server.",
+      "B": "Attackers send new queries that are not cached.",
+      "C": "Authentication shows who sent the query, but a signed-in client can still send one that is too expensive."
+    },
+    "references_topic": "Limiting GraphQL query complexity",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0095",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "SDLC integration",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A penetration test two weeks before launch finds a design flaw: the application encrypts the data of different customers with one shared key. A redesign would take two months. What should the security manager do?",
+    "options": {
+      "A": "Give the business owner the options, the risk, and a recommendation",
+      "B": "Delay the launch until the redesign has been finished and retested",
+      "C": "Approve the launch with extra monitoring, and plan the redesign",
+      "D": "Order a second penetration test to confirm the flaw before acting"
+    },
+    "answer": "A",
+    "explanation": "The person who owns the business result also owns the risk. The security manager explains what could happen, what each option costs, and which one is best, and the decision is recorded. For later projects, threat modeling and design reviews can find a flaw like this before the code is written.",
+    "distractor_rationales": {
+      "B": "This may be the outcome, but weighing the delay against the risk is the business owner's decision.",
+      "C": "This may also be the outcome, but it accepts a risk on behalf of the person who owns it.",
+      "D": "The team can confirm a design flaw from its own documents. Another test uses up time that is needed for the decision."
+    },
+    "references_topic": "Late discovery of design flaws",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0096",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software maturity models",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Leadership plans to link bonuses to each team's software security maturity score, which the teams report themselves. What is the BEST advice?",
+    "options": {
+      "A": "Keep the link, but have an independent assessor set the scores",
+      "B": "Use the scores to guide investment, and leave pay out of it",
+      "C": "Keep the link, but reward improvement instead of the score itself",
+      "D": "Drop the team scores, and report one score for the whole company"
+    },
+    "answer": "B",
+    "explanation": "A maturity score is useful when teams are honest about their gaps. If pay depends on the score, people protect the score. Used to decide where to put training, tools, and staff, the same score gives teams a reason to point out what is missing.",
+    "distractor_rationales": {
+      "A": "This stops inflated self-scoring, but teams would still have a reason to hide weaknesses from the assessor.",
+      "C": "This is fairer to teams that start low, but it still pays people to show a better number.",
+      "D": "One score hides which teams need help, and that is the most useful thing the assessment shows."
+    },
+    "references_topic": "Using maturity assessments constructively",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0097",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "CI/CD and pipeline security",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "Developers can push container images directly to the production registry, so some images run without the pipeline's tests and scans. Which control BEST keeps untested images from running?",
+    "options": {
+      "A": "Ask developers to run the pipeline tests locally before pushing",
+      "B": "Scan the production registry each week for vulnerable images",
+      "C": "Have the cluster refuse images that the pipeline did not sign",
+      "D": "Require two developers to approve each direct push"
+    },
+    "answer": "C",
+    "explanation": "The pipeline signs an image after its tests and scans pass. An admission control in the cluster checks the signature and refuses an image without one, so a direct push does no good. Removing the developers' right to push to the production registry is worth doing as well.",
+    "distractor_rationales": {
+      "A": "This depends on each developer remembering, and nothing stops an image that skipped the tests.",
+      "B": "A weekly scan finds problems after the images have been running for days.",
+      "D": "Two people can approve a push, but the image has still not been through the tests and scans."
+    },
+    "references_topic": "Admission control for signed images",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0098",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Application security testing",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A DAST scan of a single-page application reports few findings, but most of the app's functions are backend API calls the crawler never discovered. What is the BEST improvement?",
+    "options": {
+      "A": "Run the same scan more often with the default settings",
+      "B": "Replace DAST with a review of the front-end HTML files",
+      "C": "Add a WAF in front of the API instead of scanning it",
+      "D": "Give the scanner the API specification and authenticated sessions"
+    },
+    "answer": "D",
+    "explanation": "Crawlers struggle with script-heavy apps. Supplying an OpenAPI definition and valid sessions lets the scanner test the real API surface.",
+    "distractor_rationales": {
+      "A": "Repeating a scan with the same coverage gap finds nothing new.",
+      "B": "The front-end HTML does not include backend API logic.",
+      "C": "A WAF is a protective layer, not a test of the undiscovered API functions."
+    },
+    "references_topic": "DAST coverage for API-driven apps",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0099",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Acquired software security",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "After an update, a vendor's product began sending customer names to the vendor, which the contract forbids. The transfers continue, on a connection the product does not need to work. The business relies on the product daily. What is the BEST response?",
+    "options": {
+      "A": "Block the outbound data and raise the breach with the vendor",
+      "B": "Assess the privacy impact and report it to the data owner",
+      "C": "Suspend the product until the vendor removes the collection",
+      "D": "Ask the vendor to explain the change and to supply a fix"
+    },
+    "answer": "A",
+    "explanation": "Personal data is leaving now, so contain first and then use the contract to fix the cause, while the business keeps running. An impact assessment is needed soon, but names keep leaving while it is written. Suspending the product stops the leak at a cost the business cannot bear. Asking the vendor for a fix leaves the timing in its hands.",
+    "distractor_rationales": {
+      "B": "Right action, wrong sequence: containment comes before a longer assessment.",
+      "C": "Out of proportion: the data can be blocked without stopping daily work.",
+      "D": "Remedy without containment: the transfers continue until the vendor acts."
+    },
+    "references_topic": "Reviewing vendor updates",
+    "version": "1.0"
+  },
+  {
+    "id": "D8-0100",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Change and release management",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A security hotfix was applied on a release branch, but the next regular release reintroduced the vulnerability because the fix never reached the main branch. What is the BEST process fix?",
+    "options": {
+      "A": "Document every hotfix carefully in the release notes",
+      "B": "Merge every hotfix into the main branch and add a regression test",
+      "C": "Re-run the penetration test before each release",
+      "D": "Keep a list of hotfixes and check it before each release"
+    },
+    "answer": "B",
+    "explanation": "Hotfixes must flow back to the main line, and a regression test confirms the vulnerability does not return in later releases.",
+    "distractor_rationales": {
+      "A": "Documentation does not put the fix into the main branch.",
+      "C": "Testing may catch the regression, but late. Merging and a regression test prevent it.",
+      "D": "A manual list depends on people. Merging with a regression test makes it automatic."
+    },
+    "references_topic": "Merging hotfixes back",
+    "version": "1.0"
+  }
+]

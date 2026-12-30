@@ -1,0 +1,602 @@
+[
+  {
+    "id": "D2-0076",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data classification",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "In a typical government classification scheme, which level is the highest?",
+    "options": {
+      "A": "Top Secret",
+      "B": "Secret",
+      "C": "Confidential",
+      "D": "Unclassified"
+    },
+    "answer": "A",
+    "explanation": "The usual order from highest to lowest is Top Secret, Secret, Confidential, then Unclassified. Higher levels mean greater damage if disclosed.",
+    "distractor_rationales": {
+      "B": "Secret sits below Top Secret.",
+      "C": "Confidential sits below Secret.",
+      "D": "Unclassified is the lowest level."
+    },
+    "references_topic": "Government classification levels",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0077",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset inventory and ownership",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "What is the MOST important security reason to keep an inventory of installed software?",
+    "options": {
+      "A": "To track license counts and renewal dates for budgeting",
+      "B": "To know what must be patched and spot unauthorized software",
+      "C": "To plan hardware upgrades from each application's needs",
+      "D": "To decide which applications need user training"
+    },
+    "answer": "B",
+    "explanation": "A software inventory shows what is running, so the organization can patch it, remove unauthorized programs, and respond quickly to new vulnerabilities.",
+    "distractor_rationales": {
+      "A": "License tracking is a financial use. The security reason is knowing what to patch and what should not be there.",
+      "C": "Capacity planning is an operations use, not the security reason.",
+      "D": "Training needs are a separate question from patching and spotting unauthorized software."
+    },
+    "references_topic": "Software inventory",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0078",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data roles",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What is the main responsibility of a data user?",
+    "options": {
+      "A": "Deciding the classification level of the data they work with",
+      "B": "Designing the backup schedule for the systems that hold the data",
+      "C": "Using data only for authorized purposes and following policy",
+      "D": "Approving other people's access requests for the data set"
+    },
+    "answer": "C",
+    "explanation": "Data users are the people who work with data day to day. They must use it only as authorized and follow handling rules.",
+    "distractor_rationales": {
+      "A": "Classification is decided by the data owner.",
+      "B": "Backup design is a custodian task.",
+      "D": "Approving access is the owner's role."
+    },
+    "references_topic": "Data user responsibilities",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0079",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data lifecycle and collection",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "When should data be classified?",
+    "options": {
+      "A": "When it is first shared outside its team",
+      "B": "When it is moved to long-term archive",
+      "C": "During the annual data inventory review",
+      "D": "When it is created or collected"
+    },
+    "answer": "D",
+    "explanation": "Classifying data at creation means the right protections apply from the start, rather than after the data has already been handled without them.",
+    "distractor_rationales": {
+      "A": "By then the data may already have been handled without the right protection.",
+      "B": "Archiving comes late in the lifecycle. Data needs a classification from the start.",
+      "C": "An annual review leaves data unclassified for months. It should be classified when created or collected."
+    },
+    "references_topic": "Classifying data at creation",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0080",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data retention",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What does a records retention schedule define?",
+    "options": {
+      "A": "How long each type of record is kept and how it is disposed of",
+      "B": "Which employees and roles may read each type of record",
+      "C": "Which encryption algorithm protects each type of record",
+      "D": "Where each type of record must be physically or digitally stored"
+    },
+    "answer": "A",
+    "explanation": "A retention schedule lists record types with their required retention periods and disposal methods, based on legal, regulatory, and business needs.",
+    "distractor_rationales": {
+      "B": "Read access is governed by access control policy.",
+      "C": "Encryption choices are set by standards.",
+      "D": "Storage location may be set elsewhere. A retention schedule defines how long records are kept and how they are disposed of."
+    },
+    "references_topic": "Retention schedules",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0081",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data remanence and destruction",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "An office has boxes of old paper files containing customer account details. What is the BEST way to dispose of them?",
+    "options": {
+      "A": "Lock them in a bin until the next office move",
+      "B": "Use cross-cut shredding or a secure shredding service",
+      "C": "Send them to a general recycler with other office paper",
+      "D": "Strip-cut shred them with the office shredder"
+    },
+    "answer": "B",
+    "explanation": "Cross-cut shredding, or a vetted service that provides locked bins and proof of destruction, makes paper records unreadable.",
+    "distractor_rationales": {
+      "A": "Storing them delays disposal and leaves sensitive files sitting around.",
+      "C": "An ordinary recycler gives no secure custody and no proof of destruction, and the files stay readable until they are processed.",
+      "D": "Strip-cut shreds can be reassembled. Cross-cut shredding or a secure service is the standard for customer data."
+    },
+    "references_topic": "Destroying paper records",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0082",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "DLP, DRM, and CASB",
+    "difficulty": "easy",
+    "type": "managerial_best_first_most",
+    "stem": "A company does not know where sensitive customer data is stored across its file shares. Which capability BEST answers this?",
+    "options": {
+      "A": "A CASB that monitors which SaaS applications employees sign in to",
+      "B": "A firewall rule that blocks outbound connections on unusual ports",
+      "C": "DLP discovery scanning of stored data",
+      "D": "A DRM policy applied to newly created documents only"
+    },
+    "answer": "C",
+    "explanation": "DLP discovery scans data at rest, such as file shares and databases, to find where sensitive content lives so it can be protected.",
+    "distractor_rationales": {
+      "A": "CASB usage monitoring does not scan internal file shares.",
+      "B": "Firewall rules do not find stored data.",
+      "D": "DRM on new documents does not locate existing data."
+    },
+    "references_topic": "DLP data discovery",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0083",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset handling and labeling",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "Confidential reports are often left sitting on a shared printer for anyone to pick up. Which control BEST fixes this?",
+    "options": {
+      "A": "Place the printer in a room locked to staff only",
+      "B": "Add a cover sheet to every confidential print job",
+      "C": "Put up a sign reminding staff to collect printouts promptly",
+      "D": "Hold jobs until the user badges in at the printer"
+    },
+    "answer": "D",
+    "explanation": "Secure print release keeps the job in a queue until the owner authenticates at the device, so documents are not left unattended.",
+    "distractor_rationales": {
+      "A": "Any staff member in the room can still pick up the reports.",
+      "B": "A cover sheet hides the first page, but the report still sits unattended for anyone to take.",
+      "C": "Reminders help a little but do not stop printouts being left out."
+    },
+    "references_topic": "Secure print release",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0084",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data classification",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A backup set contains public, internal, and restricted data. How should the backup media be classified and protected?",
+    "options": {
+      "A": "At the highest classification of any data it contains",
+      "B": "At the lowest classification, since most of the data is public",
+      "C": "Each file at its own level, with the media unlabeled",
+      "D": "At Internal, with the restricted files encrypted separately"
+    },
+    "answer": "A",
+    "explanation": "A container of mixed data must be protected at the level of its most sensitive contents, or the restricted data would be exposed.",
+    "distractor_rationales": {
+      "B": "The lowest level would underprotect the restricted data.",
+      "C": "Media holding restricted data must be labeled and protected for it. Unlabeled media will be mishandled.",
+      "D": "Encrypting some files helps, but the media still holds restricted data and must be handled at that level."
+    },
+    "references_topic": "Classifying backups",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0085",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data roles",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "The owner of a customer database is away for a month, and access requests are piling up. Each one needs a business judgment that the custodian is not allowed to make. Which measure would BEST have prevented the delay?",
+    "options": {
+      "A": "An emergency access procedure with a review after each use",
+      "B": "A deputy named in writing to decide during an absence",
+      "C": "A role-based model with access rules agreed on in advance",
+      "D": "A path that sends requests to the CISO when they are late"
+    },
+    "answer": "B",
+    "explanation": "Judging access is the data owner's duty, and an owner can delegate it in advance while staying accountable. A deputy keeps the judgment with the business. An emergency procedure is for emergencies and grants access before anyone has judged it. Preset rules handle routine cases, but these need judgment. The CISO is senior but does not own the data.",
+    "distractor_rationales": {
+      "A": "Wrong scope: emergency access skips the judgment that each request needs.",
+      "C": "Fits routine access only: these requests cannot be settled by a preset rule.",
+      "D": "Misplaced governance: seniority does not make the CISO accountable for this data."
+    },
+    "references_topic": "Delegating owner approvals",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0086",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data lifecycle and collection",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A data warehouse copies customer data from 20 source systems, but no one knows which copies exist or where they flow. What is the BEST improvement?",
+    "options": {
+      "A": "Restrict warehouse access to a small analytics team",
+      "B": "Encrypt the warehouse and every source system",
+      "C": "Map data flows and lineage so each copy is known and governed",
+      "D": "Run DLP discovery across the warehouse each quarter"
+    },
+    "answer": "C",
+    "explanation": "Lineage shows where data comes from and where it goes, so retention, access, and deletion can be applied to every copy.",
+    "distractor_rationales": {
+      "A": "Fewer users reduce exposure, but nobody still knows which copies exist or where data flows.",
+      "B": "Encryption protects storage but does not reveal or govern the copies and flows.",
+      "D": "Discovery finds sensitive data at rest but does not map how it moves between systems."
+    },
+    "references_topic": "Data lineage",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0087",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data retention",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "A policy says customer records must be kept for seven years after the customer closes their account. What type of retention is this?",
+    "options": {
+      "A": "Indefinite retention",
+      "B": "Fixed calendar retention",
+      "C": "Legal hold retention",
+      "D": "Event-based retention"
+    },
+    "answer": "D",
+    "explanation": "The retention period starts from an event, account closure, rather than from creation or a fixed calendar date.",
+    "distractor_rationales": {
+      "A": "The period has a defined end.",
+      "B": "Each record's end date depends on its own closure date.",
+      "C": "A legal hold is triggered by litigation, not a standard policy."
+    },
+    "references_topic": "Event-based retention",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0088",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data remanence and destruction",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Departing staff return company smartphones, which encrypt their storage by default. The phones will be reissued to new employees. How should they be sanitized?",
+    "options": {
+      "A": "Do a factory reset, which destroys the key, and verify it",
+      "B": "Remove the user's accounts and apps through the MDM console",
+      "C": "Overwrite the free storage space with a dedicated wiping app",
+      "D": "Re-enroll the phone in device management under the new user"
+    },
+    "answer": "A",
+    "explanation": "These phones encrypt their storage. A factory reset destroys the encryption key, which is a cryptographic erase, and verifying it confirms that the data is gone.",
+    "distractor_rationales": {
+      "B": "Removing accounts and apps can leave data behind in storage.",
+      "C": "Wiping free space leaves the existing data in place.",
+      "D": "Re-enrollment changes management, not the previous user's data."
+    },
+    "references_topic": "Sanitizing mobile devices",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0089",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data states and protection",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "How does tokenization protect sensitive data such as card numbers?",
+    "options": {
+      "A": "It encrypts the data with a key that is shared by every system in the company",
+      "B": "It swaps the data for a surrogate value, with the mapping kept in a vault",
+      "C": "It hashes the data so that the original value can never be recovered",
+      "D": "It masks all but the last four digits wherever the number is displayed"
+    },
+    "answer": "B",
+    "explanation": "Tokenization swaps sensitive values for tokens that have no exploitable meaning. In the common design, the real values are kept in a tightly controlled vault. Some products can generate tokens without one.",
+    "distractor_rationales": {
+      "A": "Tokenization does not rely on a shared encryption key across systems.",
+      "C": "Hashing is one-way. Tokenization keeps a secure mapping so authorized systems can retrieve the original.",
+      "D": "Masking hides digits on display. The full number is still stored behind it."
+    },
+    "references_topic": "Tokenization",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0090",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Scoping, tailoring, and baselines",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company is applying its control baseline to a new SaaS platform. Many physical and infrastructure controls are operated by the provider. How should the company handle them?",
+    "options": {
+      "A": "Mark them as not applicable and remove them from the baseline for good",
+      "B": "Audit the provider's data centers in person every year",
+      "C": "Treat them as inherited from the provider, backed by provider assurance",
+      "D": "Assume the provider handles every control, including user access settings"
+    },
+    "answer": "C",
+    "explanation": "Under shared responsibility, provider-operated controls can be inherited when supported by evidence such as audit reports. The customer still owns its share, such as user access and data settings.",
+    "distractor_rationales": {
+      "A": "The controls still apply; someone else operates them.",
+      "B": "Physical audits by each customer are usually impractical. Provider assurance reports support inherited controls.",
+      "D": "Customer-side controls remain the customer's job."
+    },
+    "references_topic": "Inheriting controls from cloud providers",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0091",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "DLP, DRM, and CASB",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Security leaders suspect employees use many unapproved cloud apps. What is the BEST first step to understand the scope?",
+    "options": {
+      "A": "Block all cloud applications at the firewall until a review is complete",
+      "B": "Send a survey asking employees to list the apps they use",
+      "C": "Ask each department head to list their team's apps",
+      "D": "Analyze proxy and firewall logs with CASB discovery"
+    },
+    "answer": "D",
+    "explanation": "CASB discovery analyzes network logs to reveal which cloud services are in use, by whom, and how much, which gives a factual starting point for governance.",
+    "distractor_rationales": {
+      "A": "Blocking everything disrupts business before the facts are known.",
+      "B": "Surveys are incomplete and self-reported.",
+      "C": "Managers rarely know every app their staff use. Log analysis shows actual usage."
+    },
+    "references_topic": "CASB discovery of shadow SaaS",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0092",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset handling and labeling",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Staff need to send confidential contract drafts to an outside law firm. What is the BEST method?",
+    "options": {
+      "A": "A secure share or encrypted email limited to named recipients",
+      "B": "Plain email marked confidential, over server-to-server TLS",
+      "C": "A file-sharing link that is set to expire after seven days",
+      "D": "A fax sent to the law firm's main office line for staff to collect"
+    },
+    "answer": "A",
+    "explanation": "Encryption and access limited to the intended recipients protect the drafts in transit and at the recipient, with an audit trail.",
+    "distractor_rationales": {
+      "B": "TLS protects only the transport hop, and the message stays readable on mail servers and in mailboxes.",
+      "C": "A link that expires but is not limited to named recipients can be opened by anyone who obtains it before it expires.",
+      "D": "A fax to a shared line can be read by anyone nearby and leaves no access control."
+    },
+    "references_topic": "Sending confidential files externally",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0093",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset handling and labeling",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "A system processes data at several classification levels but cannot separate them reliably. At what level should the system and its outputs be protected?",
+    "options": {
+      "A": "At the lowest level, which applies to most of the data processed",
+      "B": "At the highest level of data it processes",
+      "C": "At the level of the data most users handle",
+      "D": "At each output's own level, as labeled by users"
+    },
+    "answer": "B",
+    "explanation": "If a system cannot reliably separate levels, everything it handles must be treated at the highest level present, and all users need clearance for that level.",
+    "distractor_rationales": {
+      "A": "The lowest level would expose the sensitive data.",
+      "C": "Protecting for the common case leaves the most sensitive data under-protected.",
+      "D": "If the system cannot separate levels, user labels on outputs cannot be trusted."
+    },
+    "references_topic": "System high operation",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0094",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "End-of-life assets",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A scan finds that finance runs a reporting tool whose vendor ended support two years ago. Finance needs the tool for the monthly close, and moving to a supported product would take about four months. What should the security manager do?",
+    "options": {
+      "A": "Remove the tool, and have finance use a spreadsheet meanwhile",
+      "B": "Isolate the tool, and have finance sign to accept the risk",
+      "C": "Agree on interim controls with finance, and plan a migration",
+      "D": "Keep the tool as it is, and put a migration in the next budget"
+    },
+    "answer": "C",
+    "explanation": "Unsupported software gets no fixes, so it needs protection now and an end date. Interim controls, such as isolation and limited access, reduce the exposure for four months, and the migration removes it. Finance owns the process and has to agree on both. Signing to accept the risk leaves the tool in place with no end in sight. Untracked spreadsheets would bring new errors into the monthly close.",
+    "distractor_rationales": {
+      "A": "Trades one risk for another: removal ends the exposure, but it disrupts the close and creates untracked files.",
+      "B": "Half the answer: isolation is a good interim step, but a signature does not set an end date.",
+      "D": "Half the answer: the migration is needed, but the tool would stay exposed until then."
+    },
+    "references_topic": "Discovering unsupported software",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0095",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Asset inventory and ownership",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "Development teams create cloud resources through infrastructure as code, and many never appear in the CMDB. What is the BEST way to keep the inventory complete?",
+    "options": {
+      "A": "Ask developers to enter each resource into the CMDB by hand",
+      "B": "Scan the cloud network every week for unknown hosts and services",
+      "C": "Review the cloud bill every month to find unknown resources",
+      "D": "Feed the inventory from cloud APIs and require owner tags on resources"
+    },
+    "answer": "D",
+    "explanation": "Pulling inventory directly from cloud APIs captures everything that exists, and enforced ownership tags make sure each resource has an accountable owner.",
+    "distractor_rationales": {
+      "A": "Manual entry falls behind quickly.",
+      "B": "Weekly scans lag behind automated changes and miss resources with no network presence, such as storage.",
+      "C": "Billing review is slow and indirect, and it does not record owners."
+    },
+    "references_topic": "Inventory for cloud resources",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0096",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data lifecycle and collection",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Analysts regularly export customer data to spreadsheets on their laptops to build reports, creating copies no one tracks. What is the BEST long-term approach?",
+    "options": {
+      "A": "Provide governed analytics tools and restrict exports, with DLP",
+      "B": "Encrypt every analyst laptop with full-disk encryption right away",
+      "C": "Ask analysts to delete exported spreadsheets monthly",
+      "D": "Block USB storage and personal cloud uploads on analyst laptops"
+    },
+    "answer": "A",
+    "explanation": "Giving analysts a governed way to work removes the need for uncontrolled copies, while restrictions and DLP catch the exceptions.",
+    "distractor_rationales": {
+      "B": "Encryption protects lost laptops, but the untracked copies keep multiplying.",
+      "C": "Monthly deletion relies on memory and leaves copies scattered in between.",
+      "D": "Blocking some channels helps, but analysts still export to laptops. A governed tool removes the need."
+    },
+    "references_topic": "Controlling uncontrolled exports",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0097",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data remanence and destruction",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A failed disk from a database server holds sensitive data that was never encrypted. The vendor requires the drive to be returned to replace it under warranty. What is the BEST approach?",
+    "options": {
+      "A": "Return it sealed, with a signed chain-of-custody form",
+      "B": "Use a keep-your-drive option, or destroy it and forgo the warranty",
+      "C": "Delete the database files with vendor tools before returning it",
+      "D": "Return it under the vendor's NDA covering returned media"
+    },
+    "answer": "B",
+    "explanation": "A failed drive may still hold readable data. Keep-your-drive support contracts, or destroying the drive, keep sensitive data from leaving the company's control.",
+    "distractor_rationales": {
+      "A": "Custody tracking shows who held the drive, but the sensitive data still leaves the company.",
+      "C": "A failed drive may not accept commands, and deletion leaves data recoverable.",
+      "D": "An NDA is a promise. The data still leaves the company's control."
+    },
+    "references_topic": "Returning failed drives under warranty",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0098",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Data states and protection",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "Memory-scraping malware on a retailer's point-of-sale terminals steals card numbers while they are being processed. Which control BEST protects card data at this point?",
+    "options": {
+      "A": "Full-disk encryption on the point-of-sale terminals",
+      "B": "TLS between the store and the payment processor",
+      "C": "Point-to-point encryption starting in the card reader",
+      "D": "Application allowlisting on the POS terminals"
+    },
+    "answer": "C",
+    "explanation": "With point-to-point encryption, the card reader encrypts the data immediately, and the terminal has no key to decrypt it. The terminal's memory therefore holds no readable card numbers for the malware to steal.",
+    "distractor_rationales": {
+      "A": "Disk encryption does not protect data in memory.",
+      "B": "TLS protects data in transit after it has already been in memory.",
+      "D": "Allowlisting makes malware harder to run, but if it gets past, the card data is still exposed in memory. Encrypting in the reader removes it."
+    },
+    "references_topic": "Point-to-point encryption",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0099",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "Scoping, tailoring, and baselines",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A project team wants to remove several controls from a system that processes highly sensitive data. The system follows a high baseline. The team's proposal shows the savings, but it does not show what the change would expose. The project sponsor supports it. What should the security manager do?",
+    "options": {
+      "A": "Approve it if the sponsor signs to accept the added risk",
+      "B": "Approve it for one year, and then review the results",
+      "C": "Approve the removals that save the most, and keep the rest",
+      "D": "Send it back for a case based on the risk to the data"
+    },
+    "answer": "D",
+    "explanation": "Tailoring a baseline is normal, but each change has to rest on risk, and cost is only one part of that. This proposal says nothing about what would be exposed, so nobody can judge it yet. A sponsor cannot meaningfully accept a risk that has not been described. A one-year trial or a partial approval still removes protection from highly sensitive data without knowing the effect.",
+    "distractor_rationales": {
+      "A": "Wrong order: acceptance can be valid, but the risk has to be described before anyone accepts it.",
+      "B": "Wrong order: reviews are useful, but the data would be exposed for a year before the question is asked.",
+      "C": "Wrong basis: a partial change may be reasonable, but savings do not show which controls can go."
+    },
+    "references_topic": "Tailoring must follow risk",
+    "version": "1.0"
+  },
+  {
+    "id": "D2-0100",
+    "domain": 2,
+    "domain_name": "Asset Security",
+    "subtopic": "End-of-life assets",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "Archived records must be kept for 15 years, but they are stored in a format that only an end-of-life application can read. What is the BEST approach?",
+    "options": {
+      "A": "Migrate them to a supported format while preserving integrity and holds",
+      "B": "Keep the old application running on an isolated virtual machine",
+      "C": "Export the records to spreadsheets the business can open",
+      "D": "Print every record and store the paper copies in a warehouse"
+    },
+    "answer": "A",
+    "explanation": "Retention means the data must stay usable. Migrating to a supported format, with integrity checks and existing legal holds intact, keeps records accessible without depending on unsupported software.",
+    "distractor_rationales": {
+      "B": "Isolation only partly mitigates an application that is unsupported and unpatched, and the knowledge to run it over 15 years may be lost.",
+      "C": "Spreadsheets lose formatting and integrity evidence, and they may break legal hold requirements.",
+      "D": "Printing large archives is costly and loses searchability."
+    },
+    "references_topic": "Keeping archived data readable",
+    "version": "1.0"
+  }
+]

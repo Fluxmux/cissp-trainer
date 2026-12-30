@@ -1,0 +1,554 @@
+[
+  {
+    "id": "D4-0011",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Transmission media",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which transmission medium is MOST resistant to electromagnetic interference and hardest to tap without detection?",
+    "options": {
+      "A": "Fiber-optic cable",
+      "B": "Unshielded twisted pair",
+      "C": "Coaxial cable",
+      "D": "Wi-Fi (802.11)"
+    },
+    "answer": "A",
+    "explanation": "Fiber carries light rather than electrical signals, so it is immune to electromagnetic interference, and tapping it requires physical intrusion that causes measurable signal loss.",
+    "distractor_rationales": {
+      "B": "Unshielded twisted pair is susceptible to interference and emits signals that can be intercepted.",
+      "C": "Coaxial cable is shielded and resists interference better than unshielded twisted pair, but it is less resistant than fiber and is still relatively easy to tap.",
+      "D": "Wi-Fi is broadcast radio that anyone in range can receive."
+    },
+    "references_topic": "Transmission media security",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0012",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "What does a stateful firewall do that a simple packet filter does not?",
+    "options": {
+      "A": "Inspect the full application payload of every packet for malware",
+      "B": "Track connections and match return traffic to a known session",
+      "C": "Block traffic based on source and destination port numbers",
+      "D": "Translate private internal addresses to a single public address"
+    },
+    "answer": "B",
+    "explanation": "A stateful firewall keeps a table of current connections. A new connection must match a rule, and return traffic is allowed when it belongs to a connection in the table.",
+    "distractor_rationales": {
+      "A": "Full payload inspection is a feature of next-generation or application-layer firewalls, not the defining feature of stateful inspection.",
+      "C": "Port-based filtering is what a simple packet filter already does.",
+      "D": "Address translation is NAT, not what makes a firewall stateful."
+    },
+    "references_topic": "Stateful inspection firewalls",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0013",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "An attacker convinces a mobile carrier to move a victim's phone number to a SIM card the attacker controls. Which authentication method is MOST directly undermined?",
+    "options": {
+      "A": "Hardware security key (FIDO2)",
+      "B": "Biometric unlock on the phone",
+      "C": "One-time codes sent by SMS",
+      "D": "Smart card with a PIN"
+    },
+    "answer": "C",
+    "explanation": "A SIM swap redirects the victim's calls and texts to the attacker, who then receives any one-time codes sent by SMS.",
+    "distractor_rationales": {
+      "A": "A FIDO2 key is bound to the physical key and the site's origin, not to a phone number.",
+      "B": "The biometric protects the victim's own device, which the attacker does not have.",
+      "D": "A smart card is a physical token unaffected by phone number changes."
+    },
+    "references_topic": "SIM swapping",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0014",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "An online retailer expects huge traffic during a holiday sale and worries about volumetric DDoS attacks. Which service BEST absorbs attack traffic before it reaches the origin servers?",
+    "options": {
+      "A": "Additional web servers placed behind a load balancer",
+      "B": "An on-premises intrusion prevention system",
+      "C": "Rate limiting on the origin web servers",
+      "D": "A content delivery network with DDoS protection"
+    },
+    "answer": "D",
+    "explanation": "A CDN spreads traffic across many edge locations with enormous combined capacity, caches content, and filters attack traffic before it reaches the origin.",
+    "distractor_rationales": {
+      "A": "More servers help normal load, but a volumetric attack saturates the network link before they are reached.",
+      "B": "An on-premises IPS sits behind the link that a volumetric attack floods.",
+      "C": "Origin rate limiting comes too late; the traffic has already filled the connection."
+    },
+    "references_topic": "CDN DDoS absorption",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0015",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "OSI and TCP/IP models",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which protocol maps an IPv4 address to a MAC address on a local network segment?",
+    "options": {
+      "A": "ARP",
+      "B": "DNS",
+      "C": "DHCP",
+      "D": "ICMP"
+    },
+    "answer": "A",
+    "explanation": "ARP resolves IPv4 addresses to MAC addresses within a broadcast domain.",
+    "distractor_rationales": {
+      "B": "DNS maps host names to IP addresses.",
+      "C": "DHCP assigns IP configuration to hosts.",
+      "D": "ICMP carries error and diagnostic messages, such as ping."
+    },
+    "references_topic": "Address Resolution Protocol",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0016",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A partner must upload payroll files to a company server. Which protocol provides encrypted file transfer?",
+    "options": {
+      "A": "TFTP",
+      "B": "SFTP",
+      "C": "FTP",
+      "D": "Telnet"
+    },
+    "answer": "B",
+    "explanation": "SFTP runs over SSH, encrypting both credentials and file contents and authenticating the server.",
+    "distractor_rationales": {
+      "A": "TFTP has no authentication and sends data in cleartext.",
+      "C": "FTP sends credentials and data in cleartext.",
+      "D": "Telnet is a cleartext remote shell, not a file transfer protocol."
+    },
+    "references_topic": "Secure file transfer protocols",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0017",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A company wants each employee to authenticate to Wi-Fi with individual credentials rather than a shared password, so access can be revoked person by person. Which approach should it use?",
+    "options": {
+      "A": "WPA2-Personal with a long passphrase",
+      "B": "WPA3-Personal with a unique passphrase per site",
+      "C": "WPA3-Enterprise with 802.1X and a RADIUS server",
+      "D": "A captive portal that asks for the employee's email"
+    },
+    "answer": "C",
+    "explanation": "Enterprise mode uses 802.1X with EAP, so each user authenticates with their own credentials against a RADIUS server, and any one user's access can be revoked.",
+    "distractor_rationales": {
+      "A": "Personal mode uses a single shared passphrase for everyone.",
+      "B": "A per-site passphrase is still shared by everyone there, so one person cannot be revoked alone.",
+      "D": "A captive portal identifies users weakly and does not encrypt each user's traffic with individual keys."
+    },
+    "references_topic": "802.1X enterprise Wi-Fi",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0018",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "Laptops with missing patches keep joining a company's internal network. The security manager wants them kept off until they are fixed, without a visit to the help desk. What should the company implement?",
+    "options": {
+      "A": "802.1X with certificates issued to the company's laptops",
+      "B": "Weekly scans that report missing patches to laptop owners",
+      "C": "A patch policy that sets update deadlines for laptop users",
+      "D": "Posture checks on laptops at connection, with a repair zone"
+    },
+    "answer": "D",
+    "explanation": "The requirement has two parts: decide at connection time, and let the laptop repair itself. Network access control with posture checks does both by sending unhealthy devices to a repair network. Certificates prove that a laptop belongs to the company, not that it is patched. Weekly scans find problems after the laptop has connected. A policy sets deadlines but blocks nothing.",
+    "distractor_rationales": {
+      "A": "Solves identity, not health: a company laptop with missing patches still gets in.",
+      "B": "Detective in place of preventive: the laptop is already connected when the scan runs.",
+      "C": "Governance without enforcement: a deadline does not keep a laptop off the network."
+    },
+    "references_topic": "NAC posture assessment",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0019",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Transmission media",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A factory runs Ethernet cables alongside heavy electric motors and sees frequent packet errors on those links. Shielding was tried on the worst runs and helped only partly. Which change BEST fixes the problem?",
+    "options": {
+      "A": "Replace the copper runs with fiber-optic cable",
+      "B": "Extend grounded shielded twisted-pair cable to all the runs",
+      "C": "Reroute the cables a few inches farther from the motors",
+      "D": "Lower the link speed on the affected switch ports"
+    },
+    "answer": "A",
+    "explanation": "Motors generate electromagnetic interference that corrupts signals on copper. Fiber is immune to it, while shielding only reduces it.",
+    "distractor_rationales": {
+      "B": "Shielding was already tried and helped only partly. Fiber is immune to the interference, which suits heavy motors best.",
+      "C": "A few inches does little against strong motor fields.",
+      "D": "Slower links tolerate some noise, but the interference keeps corrupting frames."
+    },
+    "references_topic": "EMI and media selection",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0020",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Outside one office, staff phones drop from 5G to 2G for a few minutes each afternoon and then recover. The carrier reports no outage and has no transmitter on that street. Which weakness is MOST likely being used?",
+    "options": {
+      "A": "Carrier signaling links let outsiders redirect messages",
+      "B": "Phones on older networks cannot tell if a tower is genuine",
+      "C": "Store clerks move a number to a new SIM too easily",
+      "D": "Phones join any Wi-Fi network that has a familiar name"
+    },
+    "answer": "B",
+    "explanation": "The forced drop to 2G is the clue. On 2G the network checks the phone, but the phone never checks the network, so a fake base station can pose as the carrier. Signaling attacks work through links between carriers and need no transmitter nearby, so they would not cause a local drop. A sudden local downgrade points to a fake tower.",
+    "distractor_rationales": {
+      "A": "Signaling attacks reach a phone through carrier links from anywhere. They do not push nearby phones down to 2G.",
+      "C": "SIM swapping takes over one number and cuts off its owner. It does not affect a group of phones in one place.",
+      "D": "A fake Wi-Fi network captures Wi-Fi traffic. It does not change the cellular generation a phone uses."
+    },
+    "references_topic": "IMSI catchers",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0021",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company puts its web application behind a CDN that terminates TLS at the edge. Traffic from the CDN to the origin server currently travels over plain HTTP across the internet. What is the BEST improvement?",
+    "options": {
+      "A": "Use TLS to the origin but accept traffic from anywhere",
+      "B": "Encrypt only the login pages between the CDN and origin",
+      "C": "Use TLS to the origin and accept only CDN traffic there",
+      "D": "Add stricter web application firewall rules at the CDN edge"
+    },
+    "answer": "C",
+    "explanation": "Encrypting the CDN-to-origin leg protects data across the internet. Accepting only CDN traffic at the origin stops attackers from bypassing the edge. Other customers share the CDN's addresses, so an address list works best with a check that the request is yours, such as a client certificate or a secret header.",
+    "distractor_rationales": {
+      "A": "Encryption fixes the plaintext leg, but attackers can still reach the origin directly, bypassing the CDN.",
+      "B": "Every page can carry sensitive data. The whole CDN-to-origin path must be encrypted.",
+      "D": "Firewall rules at the edge do nothing for plaintext traffic behind it."
+    },
+    "references_topic": "Securing CDN-to-origin connections",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0022",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company's DNS servers answer recursive queries from any internet address. Attackers send small spoofed queries that trigger large responses aimed at a victim. What is this, and what is the best fix on the company's side?",
+    "options": {
+      "A": "DNS tunneling; block all TXT record lookups at the firewall",
+      "B": "Cache poisoning; deploy DNSSEC on the company's zones",
+      "C": "SYN flood; enable SYN cookies on the DNS servers",
+      "D": "DNS amplification; stop open recursion and rate-limit"
+    },
+    "answer": "D",
+    "explanation": "Open resolvers are abused for reflection and amplification. Restricting recursion to internal clients and enabling response rate limiting stops the servers from being used as weapons.",
+    "distractor_rationales": {
+      "A": "DNS tunneling hides data inside DNS queries. It is not a reflection attack.",
+      "B": "Cache poisoning inserts forged records. It does not describe amplified responses sent to a victim.",
+      "C": "A SYN flood exploits the TCP handshake, not DNS responses."
+    },
+    "references_topic": "DNS amplification",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0023",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network segmentation",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company hosts a public web server that must query an internal customer database. Which architecture BEST limits exposure?",
+    "options": {
+      "A": "Web server in a DMZ, allowed only the database port inward",
+      "B": "Place the web server directly on the internal network",
+      "C": "Move the database into the DMZ alongside the web server",
+      "D": "Web server in a DMZ with a VPN tunnel into the internal network"
+    },
+    "answer": "A",
+    "explanation": "A screened subnet (DMZ) isolates the internet-facing server, and a strict rule allows only the specific database connection from it to the internal database.",
+    "distractor_rationales": {
+      "B": "An internet-facing server on the internal network gives an attacker direct internal access if it is compromised.",
+      "C": "Putting the customer database in the DMZ exposes it to the internet-facing zone.",
+      "D": "A tunnel adds complexity and is unnecessary because the DMZ-to-internal link is already controlled. It would also have to be restricted to the single database port the web server needs."
+    },
+    "references_topic": "DMZ (screened subnet) design",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0024",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "IP networking and addressing",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company believes it runs only IPv4, but a scan shows many hosts with active IPv6 addresses and some IPv6 tunneling interfaces. What should the security team do FIRST?",
+    "options": {
+      "A": "Block all IPv6 traffic at the internet firewall",
+      "B": "Assess IPv6 use and secure or disable it deliberately",
+      "C": "Add the IPv6 addresses to the IPAM system and then move on",
+      "D": "Disable IPv6 on every host by policy right away"
+    },
+    "answer": "B",
+    "explanation": "Unmanaged IPv6 and tunnels can bypass controls that only inspect IPv4. Find where it is used, then either apply equivalent filtering and monitoring or disable it where it is not needed.",
+    "distractor_rationales": {
+      "A": "An edge block misses IPv6 inside the network and in tunnels that hide it in IPv4.",
+      "C": "Recording addresses does not decide whether IPv6 should run or secure it.",
+      "D": "Disabling it everywhere without assessment can break systems that rely on it."
+    },
+    "references_topic": "IPv6 security considerations",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0025",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Secure protocols",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "Customers of a bank are redirected to a fake site because attackers inserted forged records into a resolver's cache. Which technology would let resolvers detect the forged records?",
+    "options": {
+      "A": "DNS over HTTPS",
+      "B": "Split-horizon DNS",
+      "C": "DNSSEC",
+      "D": "DHCP snooping"
+    },
+    "answer": "C",
+    "explanation": "DNSSEC signs DNS records, so validating resolvers can detect and reject forged data.",
+    "distractor_rationales": {
+      "A": "DNS over HTTPS encrypts the connection between client and resolver. It does not prove that records are authentic.",
+      "B": "Split-horizon DNS returns different answers to internal and external clients. It does not validate records.",
+      "D": "DHCP snooping blocks rogue DHCP servers and is unrelated to DNS record integrity."
+    },
+    "references_topic": "DNSSEC",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0026",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Remote access and VPN",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A vendor patches one industrial control server about twice a year. The plant wants the vendor to reach that server alone, during approved work, and it wants to review afterward everything that was done. Which remote access method fits BEST?",
+    "options": {
+      "A": "A site-to-site VPN with firewall rules for that server",
+      "B": "A vendor VPN account that requires MFA at each sign-in",
+      "C": "A remote support agent left running on that server",
+      "D": "A jump host session, enabled per visit and recorded"
+    },
+    "answer": "D",
+    "explanation": "A jump host gives the vendor one controlled path to one server. Staff enable it for each visit and can replay the session later. A filtered site-to-site tunnel limits reach, but it is always on. MFA confirms the person and nothing more. A support agent waits on the server between visits, which is an avoidable risk on a control system.",
+    "distractor_rationales": {
+      "A": "The rules limit where the vendor can go, but the tunnel stays up all year and does not record the work.",
+      "B": "MFA confirms who is connecting. It does not limit the vendor to one server or record the session.",
+      "C": "The agent reaches one server, but it stays open between visits, when nobody should be connecting."
+    },
+    "references_topic": "Third-party remote access",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0027",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Converged and multilayer protocols",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A company's internet phone service already protects call setup with TLS. A tester on the provider's path can still record calls and play the conversations back. Which change BEST closes this gap?",
+    "options": {
+      "A": "Secure RTP for the audio stream between callers",
+      "B": "Longer keys on the TLS signaling certificates",
+      "C": "A separate voice VLAN for all of the office phones",
+      "D": "Caller sign-in before each call is connected"
+    },
+    "answer": "A",
+    "explanation": "TLS covers the signaling: who calls whom, and when. The conversation travels separately over RTP, which has no encryption of its own. Secure RTP (SRTP) encrypts and authenticates that stream. A voice VLAN separates phones inside the office, but the tester is on the provider's path, beyond any VLAN. Protect both halves of a call: the setup and the media.",
+    "distractor_rationales": {
+      "B": "Longer keys strengthen the setup messages, which were not the part exposed.",
+      "C": "A VLAN ends at the company's own switches, and it encrypts nothing.",
+      "D": "Sign-in limits who can place a call. The audio would still cross the path unencrypted."
+    },
+    "references_topic": "Secure RTP",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0028",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network devices and NAC",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "During a firewall review, auditors find 400 rules, many undocumented, and an \"allow any to any\" rule near the bottom. What is the BEST way for the network security manager to fix the rule base?",
+    "options": {
+      "A": "Delete every undocumented rule immediately to reduce the attack surface",
+      "B": "Use hit counts and owners to clean up rules under change control",
+      "C": "Disable the allow-any rule now, outside change control",
+      "D": "Export the rules for the auditors and document them later"
+    },
+    "answer": "B",
+    "explanation": "Use evidence such as rule hit counts and traffic logs, confirm business owners, and then remove unused and overly permissive rules, including the allow-any rule, through change management so that legitimate traffic is not broken.",
+    "distractor_rationales": {
+      "A": "Deleting rules blindly can break business-critical traffic.",
+      "C": "The allow-any rule may be carrying business traffic. Removing it without analysis and change control can cause outages.",
+      "D": "Documentation alone leaves the risky rules in place."
+    },
+    "references_topic": "Firewall rule base review",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0029",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Network attacks",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A web server's connection table fills with half-open TCP connections from spoofed addresses, and legitimate users cannot connect. Which server-side mitigation is MOST effective?",
+    "options": {
+      "A": "Increase the TCP half-open connection timeout",
+      "B": "Block all ICMP traffic at the firewall",
+      "C": "Enable SYN cookies",
+      "D": "Disable HTTP keep-alive"
+    },
+    "answer": "C",
+    "explanation": "This is a SYN flood. SYN cookies encode connection state in the sequence number, so the server keeps no table entry until the handshake completes.",
+    "distractor_rationales": {
+      "A": "A longer timeout makes half-open connections last longer, which worsens the problem.",
+      "B": "ICMP is unrelated to half-open TCP connections.",
+      "D": "Keep-alive affects established HTTP connections, not the TCP handshake."
+    },
+    "references_topic": "SYN flood mitigation",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0030",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Wireless networks",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "At a conference, employees connect to an access point broadcasting the company's SSID, and their credentials are captured. The corporate Wi-Fi uses WPA2-Enterprise with PEAP. What is the BEST long-term fix?",
+    "options": {
+      "A": "Teach staff to check the network name before joining",
+      "B": "Require users to change passwords after each trip",
+      "C": "Switch to WPA2-Personal with a strong shared passphrase",
+      "D": "Enforce server certificate validation, ideally with EAP-TLS"
+    },
+    "answer": "D",
+    "explanation": "The evil twin succeeds because clients do not validate the authentication server's certificate. Enforcing validation, or moving to certificate-based EAP-TLS with mutual authentication, stops clients from handing credentials to an impostor.",
+    "distractor_rationales": {
+      "A": "An evil twin uses the same name, so checking the name does not help.",
+      "B": "New passwords help after the fact, but the next rogue access point captures those too.",
+      "C": "A shared passphrase lets anyone who knows it impersonate the network, which is worse."
+    },
+    "references_topic": "Evil twin and EAP server validation",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0031",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "Cellular and satellite",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A field sales team uses company phones on public 5G networks to reach a cloud CRM. Leadership asks for the BEST way to protect CRM data in transit, regardless of which carrier network is used.",
+    "options": {
+      "A": "Use TLS with certificate validation end to end",
+      "B": "Rely on the carrier's built-in 5G radio encryption",
+      "C": "Use the carrier's private APN for all company phones",
+      "D": "Encrypt the CRM database at rest with customer keys"
+    },
+    "answer": "A",
+    "explanation": "Carrier encryption protects only the radio link and ends inside the carrier network. End-to-end TLS with certificate validation protects the data all the way to the CRM.",
+    "distractor_rationales": {
+      "B": "Radio-link encryption does not protect data beyond the carrier's network.",
+      "C": "A private APN depends on each carrier's network. TLS protects the data on any network.",
+      "D": "Encryption at rest does not protect data in transit."
+    },
+    "references_topic": "End-to-end encryption over mobile networks",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0032",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "SDN, SD-WAN, and virtual networks",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A retailer moves to SD-WAN, and branch stores now send internet-bound traffic directly out of each branch instead of backhauling it through headquarters. Which security change is MOST needed?",
+    "options": {
+      "A": "Send branch traffic logs to HQ for weekly review",
+      "B": "Inspect branch internet traffic locally or in the cloud",
+      "C": "Add more internet bandwidth at headquarters",
+      "D": "Add a backup internet link at every branch store"
+    },
+    "answer": "B",
+    "explanation": "Direct internet breakout bypasses the headquarters security stack. Equivalent inspection must happen at each branch or in a cloud security service.",
+    "distractor_rationales": {
+      "A": "Weekly log review is detective and late. Branch traffic needs inspection as it leaves.",
+      "C": "More headquarters bandwidth does not address the missing inspection of branch internet traffic.",
+      "D": "A backup link improves availability, not inspection of traffic that now bypasses headquarters."
+    },
+    "references_topic": "SD-WAN direct internet access security",
+    "version": "0.2"
+  },
+  {
+    "id": "D4-0033",
+    "domain": 4,
+    "domain_name": "Communication and Network Security",
+    "subtopic": "CDN and edge networks",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A company's website sits behind a CDN with a web application firewall, but attackers are sending exploits directly to the origin server's public IP address, bypassing the WAF. What should the security team do FIRST?",
+    "options": {
+      "A": "Add more signatures to the CDN's WAF rules",
+      "B": "Move the origin to a new public IP and keep it secret",
+      "C": "Allow origin traffic only from the CDN's address ranges",
+      "D": "Add host firewall rules that block known attacker IPs"
+    },
+    "answer": "C",
+    "explanation": "Accepting traffic only from the CDN forces requests through the WAF, and it can be done quickly. Next, change the exposed address and have the origin check a client certificate or a secret header, because other customers of the same CDN share its address ranges.",
+    "distractor_rationales": {
+      "A": "More WAF rules do not help when attackers bypass the WAF entirely.",
+      "B": "A new IP is found again quickly. Origin access must be restricted to the CDN.",
+      "D": "Blocklists chase attackers. Allowing only the CDN closes the bypass."
+    },
+    "references_topic": "Origin lockdown behind a CDN",
+    "version": "0.2"
+  }
+]

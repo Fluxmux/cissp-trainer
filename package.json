@@ -1,0 +1,16 @@
+{
+  "name": "cissp-trainer",
+  "version": "1.0.0",
+  "description": "Self-hosted practice app for the CISSP exam: 1,073 questions, spaced review and an adaptive exam",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:Fluxmux/cissp-trainer",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node server.mjs --local",
+    "start:network": "node server.mjs",
+    "build": "node scripts/build-bank.mjs",
+    "test": "node --test --test-concurrency=4 'test/*.test.mjs'"
+  }
+}

@@ -1,0 +1,21 @@
+# Runs the app in the background on Linux without Docker. See "Start it automatically" in the README.
+[Unit]
+Description=CISSP Trainer web app
+StartLimitIntervalSec=0
+
+[Service]
+# The folder where you cloned the repository. %h is your home folder.
+WorkingDirectory=%h/cissp-trainer
+Environment=PORT=8790 NODE_ENV=production
+# Progress is stored in ~/.local/state/cissp-trainer/cissp.db, outside the project folder.
+StateDirectory=cissp-trainer
+# Remove --local to let other devices connect. There is no login.
+# The install command in the README fills in the full path of node.
+ExecStart=/usr/bin/env node server.mjs --local
+Restart=always
+RestartSec=3
+MemoryMax=512M
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "D8-0011",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Application security testing",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Which testing technique identifies known vulnerabilities in the third-party libraries an application depends on?",
+    "options": {
+      "A": "Static application security testing",
+      "B": "Dynamic application security testing",
+      "C": "Penetration testing",
+      "D": "Software composition analysis"
+    },
+    "answer": "D",
+    "explanation": "Software composition analysis inventories an application's dependencies and matches their versions against vulnerability databases. It often checks licenses as well.",
+    "distractor_rationales": {
+      "A": "SAST looks for insecure patterns in the team's own code rather than inventorying dependency versions.",
+      "B": "DAST probes the running application from outside and does not inventory libraries.",
+      "C": "Penetration testing is broad and largely manual, not a dependency inventory."
+    },
+    "references_topic": "Software composition analysis",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0012",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Change and release management",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "Why should development, test, and production environments be kept separate?",
+    "options": {
+      "A": "To keep untested changes and developer access away from production",
+      "B": "To let each environment use different software licenses",
+      "C": "To make performance testing results more accurate",
+      "D": "To allow developers to test with real customer data"
+    },
+    "answer": "A",
+    "explanation": "Separation protects the integrity of production. Changes must pass through testing and change control, and developers do not need standing access to production data.",
+    "distractor_rationales": {
+      "B": "Licensing is not the reason. Separation protects production from untested changes.",
+      "C": "Accurate performance results depend on the test environment mirroring production, and separation does not guarantee that. The main security reason is keeping untested code away from production data.",
+      "D": "Separation is meant to keep real data out of development, not bring it in."
+    },
+    "references_topic": "Environment separation",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0013",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "easy",
+    "type": "application",
+    "stem": "A form field should accept only a five-digit postal code. Which validation approach is MOST secure?",
+    "options": {
+      "A": "Reject input containing known-bad characters such as quotes",
+      "B": "Allow only input that matches exactly five digits",
+      "C": "Validate the field only in the user's browser",
+      "D": "Strip non-numeric characters, then accept what remains"
+    },
+    "answer": "B",
+    "explanation": "Allow-list (positive) validation on the server accepts only input matching the expected format and rejects everything else.",
+    "distractor_rationales": {
+      "A": "Deny-lists miss alternate encodings and unanticipated characters.",
+      "C": "Browser-side checks are easily bypassed.",
+      "D": "Cleaning input can turn bad input into something accepted. Exact allowlist validation rejects it."
+    },
+    "references_topic": "Allow-list input validation",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0014",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "easy",
+    "type": "knowledge",
+    "stem": "A C program copies user input into a fixed-size array without checking its length, letting attackers overwrite adjacent memory. What is this weakness?",
+    "options": {
+      "A": "SQL injection",
+      "B": "Cross-site scripting",
+      "C": "Buffer overflow",
+      "D": "Race condition"
+    },
+    "answer": "C",
+    "explanation": "Writing past the end of a fixed-size buffer is a buffer overflow. Bounds checking, safe library functions, and memory-safe languages prevent it.",
+    "distractor_rationales": {
+      "A": "SQL injection alters database queries.",
+      "B": "Cross-site scripting injects script into web pages.",
+      "D": "A race condition depends on the timing of operations, not their size."
+    },
+    "references_topic": "Buffer overflows",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0015",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Application security testing",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A company wants developers to fix code-level security flaws as early and cheaply as possible. Where should static analysis (SAST) run?",
+    "options": {
+      "A": "Nightly on the main branch, with a weekly report",
+      "B": "Before each release, run by the security team",
+      "C": "Monthly across all repositories, triaged centrally",
+      "D": "On every pull request, with findings sent to the author"
+    },
+    "answer": "D",
+    "explanation": "Running SAST on each pull request gives developers feedback while the code is fresh in their minds, when fixes are cheapest.",
+    "distractor_rationales": {
+      "A": "Nightly runs find flaws after code is merged, and weekly reports delay fixes.",
+      "B": "Release-time scans find issues late, when fixes are costliest.",
+      "C": "Monthly central triage separates findings from the developer who just wrote the code."
+    },
+    "references_topic": "SAST in the CI pipeline",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0016",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A comment feature displays user-submitted text on a page, and testers inject a script that runs in other users' browsers. What is the PRIMARY fix?",
+    "options": {
+      "A": "Encode user content for its output context when rendering",
+      "B": "Validate that comments contain no angle brackets",
+      "C": "Add a Content Security Policy and change nothing else",
+      "D": "Mark the session cookie HttpOnly so scripts cannot read it"
+    },
+    "answer": "A",
+    "explanation": "This is stored cross-site scripting. Context-aware output encoding makes the browser treat user content as text rather than code. Sanitizing rich text and a content security policy add defense in depth.",
+    "distractor_rationales": {
+      "B": "Blocklists miss other encodings and contexts. Output encoding is the primary fix.",
+      "C": "CSP is valuable defense in depth, but the injection itself remains.",
+      "D": "HttpOnly protects one cookie, but injected scripts can still act as the user."
+    },
+    "references_topic": "Stored XSS prevention",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0017",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Change and release management",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A release that passed testing causes errors in production, and the team spends six hours building a fix while users are affected. Which practice would MOST have reduced the downtime?",
+    "options": {
+      "A": "Adding more automated tests before each release",
+      "B": "A tested rollback plan for every release",
+      "C": "Bundling changes into larger releases made less often",
+      "D": "Running a longer user acceptance testing phase"
+    },
+    "answer": "B",
+    "explanation": "A tested rollback plan restores the previous working version quickly. The team can then build the fix without users waiting.",
+    "distractor_rationales": {
+      "A": "More tests may catch more issues, but this release passed testing. A rollback plan limits downtime when something slips through.",
+      "C": "Larger, rarer releases carry more risk per release.",
+      "D": "Longer UAT delays releases but still cannot catch everything. Rollback limits the impact."
+    },
+    "references_topic": "Release rollback planning",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0018",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Development methodologies",
+    "difficulty": "medium",
+    "type": "knowledge",
+    "stem": "Which statement BEST describes DevSecOps?",
+    "options": {
+      "A": "A dedicated security team reviews code before each release",
+      "B": "Developers run security scans when they have spare time",
+      "C": "Security is automated in the pipeline and shared by all teams",
+      "D": "Security tools are bought for the operations team to run"
+    },
+    "answer": "C",
+    "explanation": "DevSecOps builds security practices such as automated testing, policy checks, and monitoring into the continuous delivery pipeline and makes security a shared responsibility of development, security, and operations.",
+    "distractor_rationales": {
+      "A": "A late review by a separate team is the opposite of shared, automated security.",
+      "B": "Ad hoc scanning is not automated or consistent.",
+      "D": "Handing tools to one team does not make security part of everyone's pipeline."
+    },
+    "references_topic": "DevSecOps",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0019",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "medium",
+    "type": "application",
+    "stem": "A program checks that a user may write to a file and then opens the file a moment later. An attacker swaps the file for a link to a system file between the check and the open. What is this vulnerability?",
+    "options": {
+      "A": "Integer overflow",
+      "B": "Cross-site request forgery (CSRF)",
+      "C": "Format string vulnerability",
+      "D": "A time-of-check to time-of-use (TOCTOU) race condition"
+    },
+    "answer": "D",
+    "explanation": "The state changed between the check and the use. The fix is to make the operation atomic, for example by opening the file first and then checking permissions on the open handle.",
+    "distractor_rationales": {
+      "A": "An integer overflow is arithmetic exceeding a type's range.",
+      "B": "CSRF tricks a browser into sending unwanted requests.",
+      "C": "A format string flaw passes user input as a format specifier."
+    },
+    "references_topic": "TOCTOU race conditions",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0020",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Software composition and supply chain",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A developer wants to add a new open-source package to a production application. What should the team do FIRST?",
+    "options": {
+      "A": "Vet its maintainers, vulnerabilities, license, and exact name",
+      "B": "Pin it to the newest version and add it to the build",
+      "C": "Run the package's own test suite to confirm it works",
+      "D": "Check that it has many downloads and recent commits"
+    },
+    "answer": "A",
+    "explanation": "Vetting catches abandoned or vulnerable packages, license conflicts, and typosquatting impostors before they reach production. Pinning versions and recording the package in the SBOM follow.",
+    "distractor_rationales": {
+      "B": "Pinning helps reproducibility, but nobody has checked whether the package is trustworthy.",
+      "C": "Passing its own tests shows function, not security or provenance.",
+      "D": "Popularity helps, but it does not check vulnerabilities, license, or lookalike names."
+    },
+    "references_topic": "Vetting open-source dependencies",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0021",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "API security",
+    "difficulty": "medium",
+    "type": "managerial_best_first_most",
+    "stem": "A login API receives millions of requests using username and password pairs leaked from other companies' breaches. Which control BEST reduces successful account takeovers without blocking legitimate users?",
+    "options": {
+      "A": "Lock each account after three failed login attempts",
+      "B": "Rate limiting and bot detection on login, plus MFA",
+      "C": "Block the source IP addresses of the attack",
+      "D": "Increase the minimum password length for new accounts"
+    },
+    "answer": "B",
+    "explanation": "Credential stuffing is countered by rate limiting and bot detection at the login endpoint, checks against known breached passwords, and MFA so that a correct password alone is not enough.",
+    "distractor_rationales": {
+      "A": "Lockouts let attackers lock out real users, and stuffing tries each account only once or twice.",
+      "C": "Credential stuffing comes from many addresses, so blocking chases them.",
+      "D": "Reused passwords from other breaches stay valid regardless of new length rules."
+    },
+    "references_topic": "Credential stuffing defenses",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0022",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Acquired software security",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A business unit wants to adopt a SaaS tool that will process customer data, and the vendor offers only a marketing security whitepaper. What should the security manager require BEFORE approval?",
+    "options": {
+      "A": "The vendor's ISO 27001 certificate on its own",
+      "B": "A signed security questionnaire from the vendor",
+      "C": "Independent assurance, a requirements review, and contract terms",
+      "D": "A penetration test of the vendor's production systems by the business unit"
+    },
+    "answer": "C",
+    "explanation": "Due diligence for SaaS means independent assurance (for example a SOC 2 Type II report or equivalent certification), a review against the company's security requirements, and contract terms covering breach notification, data handling, and exit.",
+    "distractor_rationales": {
+      "A": "A certificate helps, but its scope may not cover the tool, and contract terms are still needed.",
+      "B": "A questionnaire is self-reported. Independent assurance and contract terms are needed too.",
+      "D": "Vendors generally do not allow customers to test their multi-tenant production systems, and a business-unit test is no substitute for independent assurance."
+    },
+    "references_topic": "SaaS security due diligence",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0023",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Source code weaknesses",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "A banking site uses session cookies. An attacker's web page makes a victim's browser submit a hidden funds-transfer form to the bank while the victim is logged in. Which defense BEST prevents this?",
+    "options": {
+      "A": "Longer, more random session identifiers in the cookie",
+      "B": "Serving the entire site over HTTPS",
+      "C": "Input validation on the transfer amount field",
+      "D": "Anti-CSRF tokens plus SameSite session cookies"
+    },
+    "answer": "D",
+    "explanation": "This is cross-site request forgery. An unpredictable token tied to the session on every state-changing request, together with SameSite cookie settings, ensures the request really came from the bank's own pages.",
+    "distractor_rationales": {
+      "A": "The browser still sends the cookie automatically, however long it is.",
+      "B": "HTTPS does not stop cross-site form submission.",
+      "C": "Validating the amount does not confirm that the user intended the request."
+    },
+    "references_topic": "Cross-site request forgery",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0024",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "CI/CD and pipeline security",
+    "difficulty": "hard",
+    "type": "managerial_best_first_most",
+    "stem": "A CI/CD pipeline stores long-lived cloud administrator keys as plaintext environment variables, and many contributors can edit the pipeline files. What is the BEST improvement?",
+    "options": {
+      "A": "Use short-lived, scoped credentials via workload identity",
+      "B": "Move the keys into the CI system's encrypted secrets store",
+      "C": "Rotate the keys every 90 days and keep them as they are",
+      "D": "Restrict who can edit the pipeline files and keep the keys"
+    },
+    "answer": "A",
+    "explanation": "Workload identity federation issues short-lived, narrowly scoped credentials to each pipeline run, so there are no long-lived secrets to steal. Restricting who can change pipeline definitions closes the other half of the risk.",
+    "distractor_rationales": {
+      "B": "A secrets store hides the values, but long-lived admin keys remain usable by anyone who can change the pipeline.",
+      "C": "Rotation shortens exposure, but long-lived admin keys are still exposed between rotations.",
+      "D": "Fewer editors help, but long-lived admin keys remain a high-value target."
+    },
+    "references_topic": "Pipeline secrets and workload identity",
+    "version": "0.2"
+  },
+  {
+    "id": "D8-0025",
+    "domain": 8,
+    "domain_name": "Software Development Security",
+    "subtopic": "Secure coding practices",
+    "difficulty": "hard",
+    "type": "application",
+    "stem": "An application accepts serialized objects from clients and reconstructs them on the server. Testers achieve remote code execution by sending a crafted object. What is the BEST fix?",
+    "options": {
+      "A": "Run the deserialization in a lower-privileged process",
+      "B": "Stop native deserialization of untrusted input; use validated JSON",
+      "C": "Scan incoming objects with a WAF signature rule",
+      "D": "Encrypt the objects with a symmetric key that is embedded in the client application"
+    },
+    "answer": "B",
+    "explanation": "Native deserialization of untrusted data can instantiate attacker-chosen objects. Use a data-only format such as JSON with schema validation, or at minimum strict type allow-lists and integrity checks.",
+    "distractor_rationales": {
+      "A": "Lower privilege limits damage, but code execution still happens.",
+      "C": "Signatures miss new gadget chains. Native deserialization of untrusted data must stop.",
+      "D": "A key embedded in the client can be extracted, so attackers can still craft encrypted objects."
+    },
+    "references_topic": "Insecure deserialization",
+    "version": "0.2"
+  }
+]
